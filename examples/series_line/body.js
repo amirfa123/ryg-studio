@@ -12,17 +12,24 @@ C.pctWord=RAWW[WD.indexOf('only')+1].st;
 C.cta=(cue('comment')||cue('hit')).st;
 const NAMES=[...new Set((CFG.names||[]).map(n=>n.replace(/^@/,'')))].slice(0,400);  // [leader, ...new (never shown before), ...already-shown]
 // ---- ROLL CALL PACING (owner 2026-11-25): slow on NEW names so everyone can read theirs, quick whoosh past already-shown ones ----
-const N_NEW=Math.min(NAMES.length,Math.max(1,CFG.nNew??NAMES.length));  // count incl. leader
-const PACE_LEAD=1.4,PACE_NEW=0.36,PACE_OLD=0.07;   // seconds per figure
-const PACE=i=>i===0?PACE_LEAD:(i<N_NEW?PACE_NEW:PACE_OLD);
+// HARD CAP 30 s (owner 2026-11-28: a 1-min version got BLOCKED on YouTube — Shorts > 60 s with a Content ID claim are blocked).
+// Only NEW names (never shown before) are passed in; no recurring names. If too many to fit, the extras wait for tomorrow.
+const MAX_TT=29.5,VOICE_T=CFG.TT;            // CFG.TT = voice length + 0.4
+const PACE_LEAD=1.2,PACE_MIN=0.32,PACE_MAX=0.4;
+const BUDGET=Math.max(PACE_LEAD,MAX_TT-1.6-C.s6-(VOICE_T-Math.min(C.cta,C.hit))-0.35);  // room for leader + roll call
+const FIT=Math.max(1,Math.min(NAMES.length,1+Math.floor((BUDGET-PACE_LEAD)/PACE_MIN)));
+NAMES.length=Math.max(1,Math.min(NAMES.length,FIT));             // extras roll over to the next video
+const N_NEW=NAMES.length;
+const PACE_NEW=N_NEW>1?clamp((BUDGET-PACE_LEAD)/(N_NEW-1),PACE_MIN,PACE_MAX):PACE_MAX,PACE_OLD=PACE_NEW;
+const PACE=i=>i===0?PACE_LEAD:PACE_NEW;
 const ROLL=(()=>{let s=0;for(let i=0;i<Math.max(1,NAMES.length);i++)s+=PACE(i);return s})();
 // ---- CTA AFTER THE ROLL CALL (owner 2026-11-28: silent ending ruined the loop) ----
 // The voice is split at the first CTA word ("Comment…"/"Hit…"); everything from there plays AFTER the roll call,
 // so every video ends on the narrator → clean loop. The mixer must shift the voice the same way (see README / w_mix.sh).
 const VO_SPLIT=Math.min(C.cta,C.hit),VO_DELAY=Math.max(0,C.s6+ROLL+0.35-VO_SPLIT);
 if(VO_DELAY>0){for(const w of RAWW)if(w.st>=VO_SPLIT-0.02){w.st+=VO_DELAY;w.en+=VO_DELAY}for(const c of CH){c.st=c.w[0].st;c.en=c.w[c.w.length-1].en}C.cta+=VO_DELAY;C.hit+=VO_DELAY}
-TT=Math.max(TT+VO_DELAY,C.s6+ROLL+1.6);
-window.TT_OUT=TT;window.SERIES_TIMING={TT,voSplit:VO_SPLIT,voDelay:VO_DELAY,rollStart:C.s6,rollEnd:C.s6+ROLL,nNew:N_NEW,paceNew:PACE_NEW,paceLead:PACE_LEAD};
+TT=Math.min(MAX_TT,Math.max(TT+VO_DELAY,C.s6+ROLL+1.6));
+window.TT_OUT=TT;window.SERIES_TIMING={TT,shown:NAMES.slice(),voSplit:VO_SPLIT,voDelay:VO_DELAY,rollStart:C.s6,rollEnd:C.s6+ROLL,nNew:N_NEW,paceNew:PACE_NEW,paceLead:PACE_LEAD};
 // figure index (float) reached at time tau seconds into the roll call
 function rollIdx(tau){let acc=0;for(let i=0;i<Math.max(1,NAMES.length);i++){const p=PACE(i);if(tau<acc+p)return i+(tau-acc)/p;acc+=p}return Math.max(0,NAMES.length-1)}
 guy.outfit(CFG.outfit||{crown:1,chain:1});const OUT=CFG.outfit||{crown:1};

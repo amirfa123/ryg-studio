@@ -86,3 +86,9 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - The 2nd "+1" pop after "hit" could still be on screen in the very last frame (broke the clean loop). Both "+1" comics are now clamped to end before TT (`Math.min(C.hit+…, TT-…)`).
 - Comparisons: `trench` 1.18, `channel` 0.93, `tower` 1.03 (as Tokyo Skytree) — all render fine. YT backlog cleared: 135 new names → 74 s video.
 - Always diff the FULL Windsor list against the roster: 27 YT commenters from 11-21…11-27 had been missed by earlier runs.
+
+## Changed 2026-11-28 (later) — HARD 30-SECOND CAP (a ~1-min version got BLOCKED on YouTube)
+- YouTube blocks any Short over 60 s that has a Content ID claim, and our music track gets claimed. So: **every series video ≤ 30 s, always.** body.js caps TT at 29.5 s.
+- **Only NEW names** (never shown before) go in `names` — no recurring/already-shown names, no `nNew` needed. body.js fits as many as possible at 0.32–0.40 s each (≈25–35 names); the rest are cut and wait for tomorrow. `node tt.js` JSON includes `shown` = the names actually in the video → add ONLY those to `_featured`.
+- Keep the script SHORT (~30–38 words, voice ≲ 17 s) so there's room for names.
+- CTA-after-roll-call (clean loop) is unchanged.
