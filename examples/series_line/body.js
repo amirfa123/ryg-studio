@@ -10,7 +10,7 @@ C.cmpWord=RAWW[WD.indexOf('and')-1].st;  // last word of the comparison (Manhatt
 C.pctWord=RAWW[WD.indexOf('only')+1].st;
 {const io=WD.indexOf('only');let ia=io;while(ia<WD.length&&WD[ia]!=='around')ia++;C.s6=RAWW[Math.min(ia+1,RAWW.length-1)].st;}  // first word after "...of the way around."
 C.cta=(cue('comment')||cue('hit')).st;
-const NAMES=(CFG.names||[]).slice(-25);  // this platform's newest joiners (join order; NAMES[0] shown at the front)
+const NAMES=(CFG.names||[]).slice(0,26);  // [today's leader, ...up to 25 NEW names]; NAMES[0] shown at the front
 guy.outfit(CFG.outfit||{crown:1,chain:1});const OUT=CFG.outfit||{crown:1};
 // ---------- 3D line scene ----------
 const L=(()=>{const S=new THREE.Scene();lights(S);S.fog=new THREE.Fog(0xCDEBFF,25,150);const o={S};
