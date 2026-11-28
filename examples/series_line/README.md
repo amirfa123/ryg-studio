@@ -92,3 +92,9 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - **Only NEW names** (never shown before) go in `names` — no recurring/already-shown names, no `nNew` needed. body.js fits as many as possible at 0.32–0.40 s each (≈25–35 names); the rest are cut and wait for tomorrow. `node tt.js` JSON includes `shown` = the names actually in the video → add ONLY those to `_featured`.
 - Keep the script SHORT (~30–38 words, voice ≲ 17 s) so there's room for names.
 - CTA-after-roll-call (clean loop) is unchanged.
+
+## REVERTED 2026-11-28 → the Day 3–4 version (best growth: YouTube +443 subs Nov 21, +316 Nov 22)
+- body.js / sfx_line.py restored from commit 9762c0b (Day 4): ~18–25 s, names shown together in tidy rows (nameTags) during the "line leader" part, CTA in normal voice order, standard mix (`./w_mix.sh w_line_<p> <TT>`, no split args). Only additions: Arabic/Thai font loading + `window.TT_OUT`.
+- IGNORE the older notes above about headTags/side-on glide, slow/fast roll call and CTA-after-roll-call — those experiments are retired (growth dropped, and a ~1-min version got blocked on YouTube).
+- `names` = up to 25 NEW people (not in `_featured`), oldest-joined first; extras wait for tomorrow. No recurring names. Add the shown ones to `_featured`.
+- Hard rule: every series video ≤ 30 s.
