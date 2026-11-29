@@ -134,14 +134,19 @@ YouTube demonetizes "generic or repetitive" mass-produced channels. Keep every u
 ## Daily slots (America/New_York)
 Shorts: **8:00, 11:00, 14:00, 17:00, 20:00, 22:00**. Long-form (every other day): **18:00** on YouTube (type video) + Facebook (type POST/REEL as appropriate).
 
-## Long-form (~5 min, 16:9)
-- **Topic choice:** pick the idea most likely to resonate — check Metricool analytics for which shorts got the most views/engagement and go deeper on that theme (or the strongest idea in trends.md). Over time, follow what the audience responds to.
-- **Style:** more in-depth and engaging than shorts: open with the big question, then build with chapter questions and dramatic pauses ("So what happens next? …" with a 1–2 s beat), "guess before I tell you" moments, surprising facts, escalating stakes, and a satisfying final answer.
-- **Audio: narration + sound effects, NO music.** Same SFX approach and levels as shorts (voice 1.0, SFX 0.35), just drop the music input from the mix.
+## Long-form (~4–5 min, 16:9) — REWORKED 2026-11-28 (owner: "too much dead space — make it flashier, more clicky, more animation")
+- **Topic choice:** pick the idea most likely to resonate — check Metricool analytics for which shorts got the most views/engagement and go deeper on that theme (or the strongest idea in trends.md / ideas.md).
+- **ZERO dead space:**
+  - Script is fast and punchy: short sentences, no "dramatic pause" beats, no "…" pauses. A new fact, joke or twist every few seconds. ~650–750 words.
+  - After generating the voice, run `./w_tighten.sh vo_raw.mp3 vo.mp3` (cuts every pause > 0.3 s down to 0.15 s) BEFORE transcribing, so timings match.
+  - Never hold a static shot: something moves, pops or changes at least every **2–3 seconds** (camera push/whip/orbit, new prop, counter, diagram, character action, outfit swap, cutaway).
+- **Flashy / clicky look:** big kinetic text pops for key numbers and words, emoji-free comic words, progress bar + chapter cards ("PART 2: THE SCARY PART"), animated counters, side-by-side comparisons, zoom-punches on reveals, quick flashes between scenes, Round Yellow Guy reacting (shocked, laughing, running) with fitting outfits, and a "but wait…" hook every ~30–40 s to keep people watching.
+- **Audio (copyright-free only — no claims, no strikes):** narration + LOTS of SFX (incl. meme SFX) + **background music from `assets/music_original/` only** (my own synthesized tracks — zero copyright). NEVER use `assets/music_funny.m4a` (the TikTok-sourced track) in long-form. Switch to a different original track every chapter (short crossfade), music at a constant 0.12, SFX 0.35, voice 1.0.
+- **Clickable packaging:** title = a curiosity hook ≤ 70 characters (e.g. "I Tried To Survive GTA 6 In Real Life"), plus a thumbnail still: Round Yellow Guy with a big shocked/excited face, 2–4 huge words, bright contrasting colors, one clear focal object. Pass it as `videoThumbnailUrl` (YouTube; only if accepted — otherwise omit).
 - 1920×1080: build with `W=1920,H=1080` (edit those consts in the built page) and render with `VW=1920 VH=1080 node cap.js ...`. Camera aspect follows W/H.
-- Script ≈ 700–750 words: a deeper "What would happen if…" told in 6–10 chapters, each with its own scene, same character, same style. Still opens with the question. Ends with a short natural outro (no loop needed).
-- Split into chapter pages (one body per chapter, each ≤ ~40 s), render each to its own mp4, concat with the ffmpeg concat demuxer (`-c copy`), then mix the full voice + SFX. Use one voice generation for the whole script (or per chapter if > 5,000 chars).
-- Captions smaller and lower for 16:9. Thumbnail: render a still with big title text; pass via `videoThumbnailUrl` only if channel supports it, otherwise omit.
+- Split into chapter pages (one body per chapter, each ≤ ~40 s), render each to its own mp4, concat with the ffmpeg concat demuxer (`-c copy`), then mix. Use one voice generation for the whole script (or per chapter if > 5,000 chars).
+- Captions smaller and lower for 16:9.
+- Before posting, watch-check: pull a frame every 3 s across the whole video into contact sheets and READ them — if any 6-second stretch looks the same, add motion/cuts there.
 
 ## If ElevenLabs (or another service) is down
 - Don't give up on the first failure: retry the connection every ~5 minutes for up to ~45 minutes while preparing scenes/scripts in the meantime.
