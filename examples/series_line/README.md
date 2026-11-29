@@ -98,3 +98,9 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - IGNORE the older notes above about headTags/side-on glide, slow/fast roll call and CTA-after-roll-call — those experiments are retired (growth dropped, and a ~1-min version got blocked on YouTube).
 - `names` = up to 25 NEW people (not in `_featured`), oldest-joined first; extras wait for tomorrow. No recurring names. Add the shown ones to `_featured`.
 - Hard rule: every series video ≤ 30 s.
+
+## Day 11 (2026-11-29)
+- `channel` now takes `chL`/`chR` labels (default ENGLAND/FRANCE) — used as SPAIN/MOROCCO for the Strait of Gibraltar.
+- The two "+1" pops after "hit" are clamped to end before TT again (the revert had lost the Day 10 fix; the last frame showed a "+1").
+- Few-names mode: the leader's collision box now includes the crown (extra FS*3.6), so a 2nd name can't sit between the crown and "FRONT OF THE LINE".
+- `everest` used for Mauna Kea (×3.03), `obelisk` ×3.87 — render fine.
