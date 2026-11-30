@@ -1,243 +1,269 @@
-# Trends — week of 2026-11-23
+# Trends — week of 2026-11-30
 
-Written by the weekly trend-scout run on **Sunday 2026-11-22**.
+Written by the weekly trend-scout run on **Sunday 2026-11-29**.
 
 - Daily runs: take the pop-culture slot (and ideally others) from the idea list below, and mark used ideas with ✅.
-- Next refresh: ~2026-11-29.
-- GTA 6 spotlight is still active until Dec 6 (see PLAYBOOK).
+- Next refresh: ~2026-12-06.
+- GTA 6 spotlight is still active until Dec 6 (see PLAYBOOK). After that, GTA drops to "use when it fits".
+- Verify every number with a quick search before scripting (PLAYBOOK rule 6). Numbers marked "verify" are rough.
 
 ## Top 10 trends right now (13–24 crowd)
 
-1. **GTA 6 broke every record.**
-   - About $3.8B in day-one sales (Take-Two calls it the biggest entertainment launch ever) and a 99 Metascore.
-   - 61% of active US PS5 players played it on launch day, averaging 8.5 hours each.
-   - Feeds will be GTA for weeks.
-2. **GTA 6 animals are the meme of the week.**
-   - The sunglasses "Cool Dog" rescues stranded players by jet ski.
-   - A cat mauls people who try to steal its car.
-   - Alligators keep eating Jason, there's a pet snake that eats mice, and people claim Bigfoot sightings.
-   - Animal + science = perfect for us.
-3. **GTA 6 physics glitches.**
-   - A scooter that takes off like a plane, a truck launched hundreds of feet into the sky, a player falling through the floor into the void.
-   - These are "here's what's really going on" bait, and that format gets about 17× normal views right now.
-4. **Record streams.**
-   - 7.9M peak live viewers (more than 4× the old record) and 125M hours watched in 24 hours.
-   - Kai Cenat is going for 100% completion and IShowSpeed is streaming ~10 h a day.
-   - The ~210 GB download pushed UK broadband traffic to an all-time high.
-5. **Hunger Games: Sunrise on the Reaping opened to about $120M US / $225M worldwide**, roughly double the forecasts. Teens are all over it, and our Hunger Games short was our most-shared reel.
-6. **Wembanyama scored 50 (with 18 rebounds and 5 blocks)** and said he had to "show out" with a celebrity courtside. Other NBA records the same week:
-   - Harden passed Kobe for 3rd-most 50-point games.
-   - Luka set a 15-game stat record.
-   - Rookie Darius Acuff Jr. is the first since Jordan to average 25+ points through 15 games.
-7. **SpaceX caught Starship's upper stage with the tower's "chopsticks" for the first time** (Nov 14, after 14 orbits). Rocket-catch clips are everywhere.
-8. **Thanksgiving (Nov 26) and Black Friday (Nov 27)** are coming, plus the full "Christmas switch". Mariah's "All I Want for Christmas" is back on top of TikTok (16M+ videos), and Friendsgiving content is rising. Food, cold-weather and earworm topics land well.
-9. **TikTok trends right now:**
-   - "My Moon My Man" couple and soft-launch montages (+217% in a week).
-   - "POV: You're the Villain But…" (+8,600%).
-   - SNL/Druski's "He wanna pay full price" audio.
-   - Pink Floyd "Time" then-vs-now recreations.
+1. **GTA 6 is still the biggest thing online.** An analyst estimate (Alinea, Nov 27) puts week one at about 53M copies and about $4.7B. Launch-week streams hit 420M hours watched, nearly 3× the old record. GTA is still the safest hook we have.
+2. **GTA 6 easter eggs and glitches.** Players climb a radio tower and throw a painted egg, which triggers a cutscene of it hitting a windscreen. People are also sharing a respawning-loot money glitch, Dexter's apartment and boat, and the animals (Cool Dog on a jet ski, a car-guarding cat, gators, 170+ species). "Is that realistic?" answers keep working.
+3. **Streamer marathons.** IShowSpeed played GTA 6 for about 52–55 hours without sleep, then said he "slept for 20 hours straight." Kai Cenat is going for 100% completion. Sleep and endurance body questions ride this.
+4. **Avengers: Doomsday (Dec 18).** The final trailer was Disney's most-watched trailer ever in its first 24 hours, and presales are over $100M. **Dune: Part Three** opens the same day. December's movie hype is Marvel plus Dune.
+5. **Hunger Games: Sunrise on the Reaping** made $83.6M over Thanksgiving and is at $431.7M worldwide. It's still the #1 movie for teens. Disney's *Hexed* flopped.
+6. **Fortnite live event on Dec 5.** It unmasks Captain X and launches **Chapter 8**. **The Game Awards are Dec 10**; GTA VI is up for Game of the Year. Gaming feeds will spike all week.
+7. **Ragdoll and physics games are taking over Roblox.** Four new crash-physics games had 174K players combined. Steal An Egg is #1 with 454K. Silly-physics "what would really happen" questions fit this.
+8. **Sports moments:**
+   - NFL Thanksgiving: Bears 39–35 Lions on a TD with 3 s left, and a turkey-costume TD celebration went viral. Eagles came back from 21 down to beat the Cowboys 39–38. Butker missed a 46-yarder in wind and rain in Bills 13–10 Chiefs.
+   - NBA Cup quarterfinals Dec 4–5 (Spurs, Mavs, Celtics…). Cooper Flagg had a 34-point stat-sheet game, and Wemby + Castle beat the Lakers after being 20 down.
+   - Premier League: Arsenal 2–2 Man City, Haaland scored again, plus a VAR handball row.
+9. **TikTok formats this week:**
+   - **Numbered animated "Part 1/2/3" stories that end on a question** (e.g. second-person zombie survival). This is the closest trend to us.
+   - POV, "Day 1 vs later" and expectation-vs-reality are peaking.
+   - Sounds: "In this town everybody goes out partying except me", "Saxophones getting louder", "The Night We Met" POVs.
+   - The Christmas switch: Mariah's "All I Want for Christmas" is in about 16.4M videos.
+   - "My Moon My Man" is fading.
 10. **Anime:**
-    - Dragon Ball Super: Beerus is hitting the Golden Frieza arc, with Super Saiyan God vs Frieza in the trailers.
-    - Cyberpunk: Edgerunners S2 is still airing.
-    - Black Clover S2 is also airing.
-    - Tamon's B-side S2 was announced Nov 21.
-    - Also coming: Fortnite's Chapter 7 finale event on Dec 5.
+    - *Ranma 1/2* S3 has been #1 on AniTrendz for 5 weeks; *Apothecary Diaries* S3 is #2.
+    - *JoJo: Steel Ball Run* is back on the chart. It's a horse race across America.
+    - Plus winter-season announcements. Seasonal hooks: the Geminids (peak night Dec 13–14, up to ~120/hr), the solstice Dec 21, a Christmas Eve supermoon, and snow and cold.
 
-Skip anything mocking real people, politics, or tragedy.
+Skip anything mocking real people, politics, or tragedy. Real people are facts only and never drawn.
 
-## What worked on our channel (Metricool, Nov 16 → Nov 22)
+## What worked on our channel (Metricool, Nov 16 → Nov 29)
 
-### Instagram: our best network now
+### Instagram: still our main network, but it has flattened
 
-Reels went from ~500–800 views in week 1 to a steady 1.9k–4.2k.
+Almost every reel now lands at **1.7k–2.9k views**. Week 1 had a few 3–4k GTA spikes; that ceiling is gone.
 
-Top reels:
-
-| Reel | Views | Notes |
-|---|---|---|
-| Jump out of a moving car like GTA | 4,177 | |
-| GTA download on bad Wi-Fi | 4,114 | 103 interactions |
-| Escape a sinking car like GTA | 3,632 | |
-| Stay up all night playing GTA 6 | 3,553 | |
-| Thumbs after 10 h of GTA | 3,512 | |
-| Hunger Games survival | 3,426 | 19 shares, our most shared ever |
-| Brain waited 13 years | 3,314 | |
-| Skyscraper into ocean like GTA | 3,211 | |
-
-Lowest reels:
+Top reels of the last 7 days:
 
 | Reel | Views |
 |---|---|
-| Jupiter | 401 |
-| Elon money | 630 |
-| Brain freeze | 676 |
-| Space skydive | 816 |
+| Dragon Ball 100× gravity | 2,926 |
+| Ice melt | 2,713 |
+| Gravity doubled | 2,698 |
+| GTA hold breath | 2,639 |
+| GTA map walk | 2,563 |
+| GTA motion sick | 2,524 |
+| GTA eyes | 2,476 |
+| Hunger Games arrow | 2,475 |
+| GTA car loop | 2,460 |
+| Foot asleep | 2,441 |
 
-Notes:
-- Long-form recuts aren't on IG.
-- Highest average watch time: ramp jump (17.2 s).
-- Skip rate sits around 30–40%.
+Most interactions (shares, saves, likes):
+
+| Reel | Interactions |
+|---|---|
+| Line series | 49–84 per day, plus most comments |
+| Earworm | 70 |
+| Cat knead | 64, 5 shares |
+| Shiver | 60 |
+| Nose run | 53 |
+
+**Flops (~350–550 views) were all pure space:**
+
+| Reel | Views |
+|---|---|
+| Moon crash | 357 |
+| Shooting star | 541 |
+| Starship chopsticks | 548 |
+
+These follow Jupiter (448), black hole (456) and space skydive (830). Big Earth-based what-ifs did well (ice melt, gravity doubled), but "out in space" topics keep dying in the first seconds (skip rates of 45–57% vs ~30–36% normally).
+
+Watch time: the best average watch times were GTA million weight, hold breath, motion sick, ice melt and gravity (all ~12.5–13.6 s). The lowest skip rates (~29–31%) went to GTA eyes, scooter, gator bite, dunk and motion sick.
 
 ### YouTube Shorts
 
-Every short gets 1.2k–2.3k views (data lags to Nov 21).
+Data lags to about Nov 26.
 
-Top shorts:
+**The follower-line series is our YouTube engine:**
 
-| Short | Views | Notes |
+| Line day | Views | Comments |
 |---|---|---|
-| GTA download | 2,344 | |
-| Skyscraper into ocean | 2,252 | |
-| All-night GTA | 2,232 | |
-| Day 1 follower line | 2,217 | 38 likes, the most |
+| Day 2 | 7,335 | 142 |
+| Day 3 | 4,370 | 89 |
+| Day 1 | 3,719 | |
+| Day 5 | 2,375 | 42 |
 
-Notes:
-- The **line series is the only thing that gets comments** (Day 2: 19 comments; most shorts get 0).
-- **YouTube long-forms are flopping**: GTA stunts 6 views, Before GTA 6 5, Godzilla 31.
+Best regular shorts:
+
+| Short | Views |
+|---|---|
+| Alligator bite (GTA) | **4,227** |
+| GTA car loop | 3,688 |
+| Car explode (GTA) | 2,600 |
+| Polar bear | 2,550 |
+| Skyscraper dive | 2,589 |
+
+GTA animal and physics hooks are the best regular shorts. The weakest were gator outrun (221) and Moon crash (978).
+
+**Long-forms are still dead on YouTube** (5–13 views each, Dragon Ball long 5).
 
 ### Facebook
 
-Top reels:
+Small numbers. Reels mostly get 40–150 views.
 
 | Reel | Views |
 |---|---|
-| Skyscraper into ocean | 1,023 |
-| Swallow gum | 939 |
-| GTA download | 791 |
-| Fall through Earth | 542 |
-| Sinking car | 383 |
+| Foot asleep | 151 |
+| Thanksgiving stomach | 148 |
+| Starship | 138 (a space topic that did fine on FB only) |
+| Buying stuff | 128 |
+| Penguin | 115 |
+| Polar bear | 114 |
 
-Notes:
-- FB long-forms do OK: Godzilla 280, GTA stunts 231, Before GTA 194.
-- Posts from Nov 20 onward show tiny numbers (8–150), probably data lag.
+FB long-forms are dropping:
 
-### ⚠️ TikTok: something is wrong
+| Long-form | Views |
+|---|---|
+| Godzilla | 280 |
+| GTA stunts | 234 |
+| Hunger Games long | 61 |
+| Dragon Ball long | 28 |
 
-- Nov 19 posts got ~255–285 views each.
-- **Every post since Nov 20 shows 0–18 views.**
-- Nov 17–18 already alternated between ~180–290 and 1–4 views.
-- That pattern looks like posts being held back or restricted, or the views not syncing. It doesn't look like normal weak content.
-- **Owner: check TikTok Studio for "under review" or "ineligible for For You" flags.** A likely cause is posting 6 near-identical captions a day from a brand-new account.
+### TikTok: still restricted
 
-### Patterns
+- Most posts get 0–18 views.
+- A handful break through to ~250–300 (robot arm 283, GTA motion sick 304, turkey 128, gator bite 94).
+- Nov 28–29 shows a couple of ~300s, which may mean it's slowly recovering, but it's not fixed.
+- **Owner: still worth checking TikTok Studio for "ineligible for For You" flags.**
 
-- **GTA hooks dominate IG and YouTube.** Keep 2/day through the spotlight, but rotate angles (animals, glitches, body effects), not just cars.
-- **Big, relatable pop-culture hooks get shared** (Hunger Games had the most shares).
-- **Body/everyday questions perform steadily mid-pack.** Anger (16 shares) and Thanksgiving sleepy (46 interactions) did well on IG.
-- **Abstract space what-ifs underperformed on IG** (Jupiter, space skydive). Pair space with something relatable or trending (e.g. the Starship catch) or a personal "could YOU…" angle.
-- **Long-form:** prioritize Facebook, and give YouTube long-forms a stronger, clickable title and thumbnail. Or put that effort into shorts until the channel grows.
-- **The series format drives comments.** Ideas that invite answers (e.g. "comment what you'd do") could help, without breaking the loop rule.
+### Patterns → what to do this week
+
+- **GTA still wins, but rotate to fresh angles:** easter eggs (the egg drop), money math (the 53M copies), animals and real-physics checks. Avoid more car-stunt clones; we've done ~10.
+- **Big Earth-based what-ifs work** (ice melt, gravity). **Avoid pure-space topics on IG**: three flops this week. If you do space, make it about Earth or YOU, and lean on FB/YT for it.
+- **Relatable body questions get the most shares and saves** (earworm, shiver, nose, cat knead). Cold-weather and winter body topics fit December.
+- **Pop culture with a strong fan base works** (Dragon Ball was the #1 reel, Hunger Games was #8). Next up: Avengers/Dune (Dec 18), Fortnite Chapter 8 (Dec 5), anime.
+- **Comments only come from the line series.** The TikTok "Part 1/Part 2 ending on a question" trend suggests trying a mini-series (e.g. "Could you survive GTA 6's Leonida, part 1: the swamp"), while keeping the loop rule.
+- **Long-form:** stop spending effort on YouTube long-forms until shorts grow, or go all in on a GTA/Dragon Ball-level hook with a strong thumbnail. Facebook is the only place they get views.
 
 ## Video ideas for this week (all new; none in topics.md)
 
-Format: question — category (#topic) — science hook. Verify any non-obvious number with a quick search before scripting.
+Format: question — category (#topic) — science hook.
 
 ### Pop culture / trending
-1. ✅ **Could a dog really rescue you at sea like in GTA 6?** — pop culture + GTA 6 (#gta6)
-   - Real lifeguard dogs (big water breeds like Newfoundlands) are trained to tow swimmers to shore.
-   - In Italy they even jump from helicopters.
-   - Stand-in: a generic dog with shades.
-2. ✅ **What would it take for a scooter to fly like the GTA 6 glitch?** — pop culture + GTA 6 (#gta6)
-   - Lift needs speed and wing area.
-   - To lift ~150 kg at 50 km/h, you'd need a wing roughly the size of a hang glider (~12 m²).
-3. ✅ **How long is 125 million hours (the time people spent watching GTA 6 streams in one day)?** — pop culture + GTA 6 (#gta6)
-   - That's about 14,000 years of non-stop watching, back to the end of the last Ice Age.
-4. ✅ **Do snakes really unhinge their jaws, like the GTA 6 pet snake?** — pop culture + GTA 6 / animals (#gta6)
-   - They don't unhinge them.
-   - The two halves of the lower jaw aren't fused, so they stretch apart on a stretchy ligament and "walk" the prey in.
-5. ✅ **How strong is an alligator's bite (the thing eating everyone in GTA 6)?** — pop culture + GTA 6 / animals (#gta6)
-   - Around 2,000+ psi, one of the strongest bites measured.
-   - But the muscles that OPEN the jaw are so weak that a rubber band can hold it shut.
-6. ✅ **How far could you really shoot an arrow in the Hunger Games?** — pop culture (#hungergames)
-   - A modern bow fires an arrow at ~90–100 m/s.
-   - Olympic targets are at 70 m, but the flight record (with a foot bow) is over 1.8 km.
-7. ✅ **What would happen if you trained in 100× gravity like in Dragon Ball?** — pop culture (#dragonball)
-   - A 70 kg person would weigh 7 tonnes.
-   - Your heart couldn't pump blood up to your brain; untrained people black out at around 5 g.
-   - Stand-in: generic spiky-haired fighter, no copied designs.
-8. ✅ **How tall do you have to be to dunk without jumping?** — pop culture (#nba, rides Wemby's 50)
-   - The rim is 3.05 m.
-   - A 2.24 m player's standing reach is close to 3 m, so he's almost there flat-footed. Verify the reach.
-   - Unnamed player, plain jersey.
-9. ✅ **How do you catch a falling rocket with giant chopsticks?** — pop culture / space (#starship)
-   - The ship falls from orbit at ~27,000 km/h.
-   - The air does most of the braking, then the engines slow it to near-hover right beside the tower.
-   - Generic rocket and tower, no logos.
+1. **Could an egg thrown off a tower really smash a car windshield, like the GTA 6 easter egg?** — pop culture + GTA 6 (#gta6)
+   - A falling egg hits terminal velocity fast. Verify its speed.
+   - Windshields are laminated glass with a plastic layer sandwiched inside, so the egg splats and the glass usually just chips.
+   - Stand-ins: a generic radio tower, a bird nest and an original car.
+2. **How tall would a stack of every GTA 6 copy sold in week one be?** — pop culture + GTA 6 / money (#gta6)
+   - About 53M copies (analyst estimate) × a ~1.2 cm game case ≈ 600+ km. That's higher than the ISS (~400 km). Say "if every copy were a disc".
+   - Add the money: ~$4.7B as cash stacks.
+3. **What happens to your body if you sleep 20 hours straight?** — body/everyday (#sleep, rides IShowSpeed's 55-hour GTA marathon)
+   - You can't "bank" lost sleep in one go.
+   - Oversleeping causes sleep inertia (grogginess), headaches from caffeine withdrawal and dehydration, and a scrambled body clock.
+   - Don't draw Speed; just say "a streamer stayed up 55 hours".
+4. **Could a real shield stop a bullet like Captain America's?** — pop culture (#avengers, Doomsday Dec 18)
+   - Real ballistic shields use layers of Kevlar or UHMWPE that catch and spread the bullet's energy.
+   - But the recoil and impulse would still slam your arm. Verify the numbers.
+   - Plain round shield with no star or stripes design.
+5. **Could a sandworm as big as Dune's really exist?** — pop culture / what-if (#dune, Dune: Part Three Dec 18)
+   - The book worms are up to ~400 m. Verify.
+   - Square-cube law: weight grows faster than strength.
+   - Burrowing through sand takes enormous force.
+   - The real giant worms, Australia's giant earthworm, reach ~3 m. Verify.
+   - Original worm design.
+6. **How long would it take to ride a horse across America, like in JoJo's Steel Ball Run?** — pop culture / anime (#jojo)
+   - The story's race is ~6,000 km.
+   - A horse can sustain roughly 40–80 km a day; endurance horses do 160 km in one day, but not every day. Verify.
+   - That comes to months. Show it as a map with a moving "YOU" marker.
+7. **What really happens to your body when you get splashed with ice-cold water, like in Ranma?** — body + anime (#ranma)
+   - The cold-shock response: an involuntary gasp, your heart rate spikes and you hyperventilate. That's why cold plunges are dangerous.
+   - You don't turn into anything, sadly.
+8. **Why do NFL kickers miss in wind and rain?** — pop culture / sports (#nfl, Butker's 46-yard miss in Bills–Chiefs)
+   - A crosswind pushes the ball sideways the whole time it's in the air.
+   - A wet ball is heavier and slicker.
+   - From 46 yards, a small push means missing the uprights (5.6 m apart).
+9. **What would happen if the NBA raised the rim to 12 feet?** — pop culture / what-if (#nba, NBA Cup quarterfinals Dec 4–5)
+   - Shots need a steeper arc and more speed, and dunks become almost impossible except for 7-footers like Wemby. Verify standing reaches.
+   - Unnamed players, plain jerseys.
+10. **How hard can a footballer actually kick a ball?** — pop culture / sports (#football, Haaland vs Arsenal)
+    - The fastest recorded shots are around 210 km/h. Verify.
+    - The ball squashes about a third of its size on contact.
+    - Catching a shot that fast is like being hit by... (a comparison you verify).
+11. **Could you really build a house in seconds like in Fortnite?** — pop culture / gaming (#fortnite, Chapter 8 launches Dec 5)
+    - Real record builds: 3D-printed homes in about a day. Verify.
+    - A wooden wall weighs ~100 kg or more.
+    - Building like Fortnite would mean placing a ton of material per second.
 
 ### Body / everyday
-10. ✅ **Why do your eyes hurt after gaming all day?** — body + GTA 6 tie-in (#eyes)
-    - When you stare at a screen, your blinking drops by about half, so your eyes dry out.
-    - Focusing at one distance for hours also tires the focusing muscles.
-11. ✅ **Why do songs get stuck in your head?** — body (#earworm, rides the Mariah Christmas takeover)
-    - Over 90% of people get an "earworm" at least weekly.
-    - Your brain replays unfinished, catchy loops.
-12. ✅ **Why do you always have room for dessert?** — body (#thanksgiving)
-    - "Sensory-specific satiety": you get bored of one flavor, but a new taste resets your appetite.
-13. ✅ **Why does your nose run when it's cold?** — body (#cold)
-    - Your nose warms and wets cold, dry air.
-    - It overproduces mucus, and warm breath condenses at the tip.
-14. ✅ **Why do you get butterflies in your stomach?** — body (#butterflies, rides "My Moon My Man")
-    - Adrenaline pulls blood away from your gut toward your muscles.
-    - Your stomach "flutters" and slows down.
+12. **Why do your lips get chapped in winter?** — body (#winter)
+    - Lips have no oil glands and very thin skin.
+    - Cold air holds little water, so lips dry fast, and licking them makes it worse (saliva evaporates and takes moisture with it).
+13. **Why do you get more static shocks in winter?** — body/everyday (#static)
+    - Dry winter air lets charge build up on you (up to thousands of volts) instead of leaking away.
+    - Touch a doorknob: zap. It's harmless because the current is tiny.
+14. **Why do your fingers go numb in the cold?** — body (#cold)
+    - Your body narrows the blood vessels in your hands and feet to protect your core (vasoconstriction).
+    - Cold nerves send signals more slowly.
+    - Different from the shiver short: this one is about blood flow.
 
-### Crazy "what would happen if…"
-15. ✅ **What would happen if you went to space without a spacesuit?** — what-if (#space)
-    - You'd stay conscious for about 10–15 s.
-    - You wouldn't explode, but your saliva would boil and you'd swell.
-    - The "could YOU" angle helps space do better.
-16. ✅ **What would happen if Earth had rings like Saturn?** — what-if (#saturn)
-    - They'd arc across the sky as a giant bright band.
-    - Their shadow would make some places noticeably colder in winter.
-17. ✅ **What would happen if the Moon crashed into Earth?** — what-if (#moon)
-    - It would break apart before touching us (the Roche limit, ~18,000 km).
-    - Earth would get a ring, then a rain of molten rock.
+### Crazy "what would happen if…" (Earth-based. Space has been flopping.)
+15. **What would happen if gravity switched off for 5 seconds?** — what-if (#gravity, follows our strong "gravity doubled" reel)
+    - Everything keeps moving with Earth's spin (~1,600 km/h at the equator) and drifts up.
+    - The air and oceans start lifting.
+    - Then everything crashes back down.
+16. **What would happen if all the oceans suddenly drained?** — what-if (#ocean, follows "ice melt" at 2,713)
+    - Exposed seafloor with mountains taller than Everest (Mauna Kea from its base).
+    - The water cycle stops, and the climate goes wild.
+    - You could walk to the Mariana Trench.
+17. **What would happen if it snowed everywhere on Earth at once?** — what-if (#snow, Christmas season)
+    - Snow reflects ~80–90% of sunlight. Verify.
+    - A white Earth could cool itself into a "snowball Earth", which really happened ~700M years ago.
+18. **What would happen if a tiny black hole passed right through Earth?** — what-if (#blackhole, rides the "Phoebe" primordial black hole news)
+    - An asteroid-mass black hole is smaller than an atom.
+    - It would zip through in minutes and barely notice us.
+    - Keep it Earth- and YOU-focused, and consider it for YouTube/FB rather than IG.
 
 ### Wildcard
-18. ✅ **Can a turkey actually fly?** — wildcard/animals (#turkey, Thanksgiving week)
-    - Wild turkeys can burst-fly at around 80–90 km/h.
-    - Farm turkeys are bred too heavy to get off the ground.
-19. ✅ **Why can you see your breath in winter?** — wildcard/everyday (#winter)
-    - Your breath is full of warm water vapor.
-    - Cold air makes it condense into a tiny cloud, the same way clouds form.
-20. ✅ **How much would it cost to buy everything on Black Friday?** — wildcard/money (#blackfriday)
-    - US shoppers spend around $10B+ online in a single day. Verify the 2026 figure.
-    - Cash-stack comparison against buildings.
-    - Keep it light, no store logos.
-21. ✅ **Why do cats knead you with their paws?** — wildcard/animals (#cat, the cats short did well on FB)
-    - It's leftover kitten behavior from nursing.
-    - Scent glands in their paws mark you as "theirs".
+19. **What happens if you lick a frozen pole?** — wildcard/winter (#winter)
+    - Metal pulls heat out of your tongue so fast that the saliva freezes in a split second, gluing it on.
+    - The fix: warm water, never pull.
+20. **What would happen if you lived to 194, like the world's oldest tortoise?** — wildcard/animals (#tortoise)
+    - Jonathan the tortoise was born around 1832.
+    - Scientists are studying his DNA for anti-aging clues.
+    - Slow metabolism helps him live long.
+    - Show what a human would have lived through since the 1830s.
+21. **What is a narwhal's tusk actually for?** — wildcard/animals (#narwhal)
+    - It's a tooth that grows through the lip, in a spiral, up to ~3 m long.
+    - It's packed with millions of nerve endings that may sense the water. Verify.
+    - A new study (Nov 27) explains how its spiral is engineered.
 
 ### Long-form ideas (~5 min, 16:9)
 
-Prioritize Facebook. Give YouTube a punchy title and thumbnail.
+Facebook first. YouTube needs a big hook plus a thumbnail.
 
-- ✅ **A. Could the animals of GTA 6 actually kill you?** (long-form 2026-11-23) Real Florida wildlife science. Rides trend #2. Chapters:
-  1. Alligators: bite force vs. the weak jaw-opening muscles, and how fast they are on land.
-  2. Pythons: the Everglades invasion and how constriction works.
-  3. Sharks.
-  4. Could a house cat really fight off a carjacker?
-  5. Lifeguard dogs.
-  6. Bigfoot: why there's no evidence.
+- **A. Could you survive a week in GTA 6's Leonida for real?** Florida science day by day. Chapters:
+  1. Swamp night: gators and mosquitoes.
+  2. Heat and humidity: the 35 °C "wet bulb" limit.
+  3. Hurricanes.
+  4. The python invasion.
+  5. Sharks at the beach.
+  6. The real dangers (sunburn, dehydration).
   7. Verdict.
 
-  Original animals and generic swamp/city only.
-- ✅ **B. What would happen if you trained like a Dragon Ball fighter?** (long-form 2026-11-25) Chapters:
-  1. 100× gravity rooms.
-  2. How strong humans can really get.
-  3. Max punch speed.
-  4. Could you fly?
-  5. What "energy blasts" would need.
+  Different angle from the animals long-form: survival over time. Can be cut into a "Part 1/2/3" shorts series.
+- **B. Could real superheroes exist? The science of Avengers: Doomsday** (post around Dec 15–18). Chapters:
+  1. Super strength (the square-cube law).
+  2. A bulletproof shield.
+  3. Flying suits (real jetpacks).
+  4. A hammer only one person can lift (magnets).
+  5. Shrinking.
   6. Verdict.
 
-  Generic fighter stand-in.
-- **C. What would happen if you jumped from the edge of space?** Carried over; it extends our best-retention journey format. Chapters:
-  1. The balloon ride up.
-  2. Boiling blood without a suit.
-  3. The jump.
-  4. Breaking the sound barrier.
-  5. The flat spin.
-  6. The parachute.
-  7. Landing.
+  Original stand-ins only.
+- **C. What would happen if gravity changed?** Chapters:
+  1. Doubled.
+  2. Halved.
+  3. Switched off for 5 seconds.
+  4. Reversed.
+  5. Moon gravity forever.
+
+  It extends our best-performing what-if theme (gravity doubled, Dragon Ball gravity).
 
 ### IP reminder
-Name the show/team/game in the question, captions and hashtags. Visuals use original stand-ins only: no copyrighted characters, crests, kits, logos or real-player likenesses. No SpaceX or Rockstar logos either.
+Name the show/team/game in the question, captions and hashtags. Visuals use original stand-ins only: no copyrighted characters, crests, kits, logos, star-shield designs, or real-player/streamer likenesses. No Rockstar, Marvel, Epic or SpaceX logos either.
