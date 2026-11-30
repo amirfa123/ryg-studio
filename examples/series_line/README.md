@@ -104,3 +104,7 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - The two "+1" pops after "hit" are clamped to end before TT again (the revert had lost the Day 10 fix; the last frame showed a "+1").
 - Few-names mode: the leader's collision box now includes the crown (extra FS*3.6), so a 2nd name can't sit between the crown and "FRONT OF THE LINE".
 - `everest` used for Mauna Kea (×3.03), `obelisk` ×3.87 — render fine.
+
+## Day 12 (2026-11-30)
+- `tower` now takes `towerStyle:'needle'` → simple original concrete needle tower (tapered shaft, pod ~62%, red antenna) for CN-Tower-type comparisons (the default lattice looks like the Eiffel Tower).
+- Comparisons: `everest` as Mount Fuji ×3.42, `sky` jet as Concorde altitude ×1.69, `tower` needle ×1.18 — all render fine.

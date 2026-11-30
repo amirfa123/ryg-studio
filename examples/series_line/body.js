@@ -193,6 +193,17 @@ function cmpTower(t,k){// vertical: simple original lattice tower (330 m); line 
   for(let i=0;i<5;i++){const cx2=120+i*230+20*Math.sin(t*0.3+i),cy2=340+hash(i*3)*160;g.fillStyle='rgba(255,255,255,0.85)';g.beginPath();g.ellipse(cx2,cy2,70,26,0,0,7);g.ellipse(cx2+40,cy2-14,46,22,0,0,7);g.fill()}
   g.fillStyle='#6CC25A';g.fillRect(0,y0,W,H-y0);
   const half=f=>{const u=f;return bw/2*Math.pow(1-u,2.2)+bw*0.012};// half-width at fraction f of height
+  if(CFG.towerStyle==='needle'){// simple original concrete needle tower (CN-Tower-like proportions): tapered shaft, pod at ~62%, antenna above ~81%
+    const sw=f=>hT*(0.045*(1-f)+0.012);g.fillStyle='#D9D4CC';g.strokeStyle='#111';g.lineWidth=5;
+    g.beginPath();g.moveTo(cx-hT*0.11,y0);g.lineTo(cx-sw(0.05),y0-hT*0.05);g.lineTo(cx-sw(0.81),y0-hT*0.81);g.lineTo(cx+sw(0.81),y0-hT*0.81);g.lineTo(cx+sw(0.05),y0-hT*0.05);g.lineTo(cx+hT*0.11,y0);g.closePath();g.fill();g.stroke();
+    g.fillStyle='#B9B2A8';g.fillRect(cx+2,y0-hT*0.8,sw(0.4)*0.7,hT*0.75);
+    const py=y0-hT*0.62,pw=hT*0.075;g.fillStyle='#E9E4DC';g.beginPath();g.ellipse(cx,py,pw,hT*0.028,0,0,7);g.fill();g.stroke();g.fillStyle='#5A7CA8';g.fillRect(cx-pw*0.9,py-4,pw*1.8,8);
+    g.fillStyle='#E9E4DC';g.beginPath();g.ellipse(cx,y0-hT*0.79,hT*0.025,hT*0.012,0,0,7);g.fill();g.stroke();
+    g.lineWidth=6;g.strokeStyle='#C23B32';g.beginPath();g.moveTo(cx,y0-hT*0.81);g.lineTo(cx,y0-hT);g.stroke();
+    g.strokeStyle='#111';g.lineWidth=6;g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
+    for(let i=0;i<5;i++){const tx=60+i*90+(i>1?560:0);if(tx>W-40)continue;g.fillStyle='#8A5A2B';g.fillRect(tx-6,y0-30,12,30);g.fillStyle='#2E9E5B';g.strokeStyle='#111';g.lineWidth=4;g.beginPath();g.arc(tx,y0-46,26,0,7);g.fill();g.stroke()}
+    g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hT);g.lineTo(960,y0-hT);g.stroke();g.setLineDash([]);txt('TOP',cx+170,y0-hT-30,38,{sw:9});g.restore();
+    climb(t,k,930,y0,hT,10);return}
   g.fillStyle='#8B6A4E';g.strokeStyle='#111';g.lineWidth=5;g.beginPath();g.moveTo(cx-half(0),y0);for(let f=0;f<=0.92;f+=0.02)g.lineTo(cx-half(f),y0-hT*f);g.lineTo(cx,y0-hT);for(let f=0.92;f>=0;f-=0.02)g.lineTo(cx+half(f),y0-hT*f);g.closePath();g.fill();g.stroke();
   g.fillStyle='#86CCFF';g.beginPath();g.moveTo(cx-half(0)*0.72,y0);g.quadraticCurveTo(cx,y0-hT*0.2,cx+half(0)*0.72,y0);g.closePath();g.fill();g.stroke();
   g.strokeStyle='rgba(60,40,25,0.7)';g.lineWidth=2.5;for(let f=0.14;f<0.88;f+=0.045){const a=half(f),b=half(f+0.045);g.beginPath();g.moveTo(cx-a,y0-hT*f);g.lineTo(cx+b,y0-hT*(f+0.045));g.moveTo(cx+a,y0-hT*f);g.lineTo(cx-b,y0-hT*(f+0.045));g.stroke()}
