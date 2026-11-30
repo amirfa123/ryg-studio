@@ -185,7 +185,7 @@ Format: question — category (#topic) — science hook.
     - The fastest recorded shots are around 210 km/h. Verify.
     - The ball squashes about a third of its size on contact.
     - Catching a shot that fast is like being hit by... (a comparison you verify).
-11. **Could you really build a house in seconds like in Fortnite?** — pop culture / gaming (#fortnite, Chapter 8 launches Dec 5)
+11. ✅ **Could you really build a house in seconds like in Fortnite?** — pop culture / gaming (#fortnite, Chapter 8 launches Dec 5)
     - Real record builds: 3D-printed homes in about a day. Verify.
     - A wooden wall weighs ~100 kg or more.
     - Building like Fortnite would mean placing a ton of material per second.
