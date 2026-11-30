@@ -43,10 +43,15 @@ Owner's growth series — runs every day from its own scheduled task. **One sepa
 
 ## Topic mix (rotate every day — never 6 of the same kind)
 Every short still OPENS WITH A QUESTION and loops. Per day of 6, aim for roughly:
-- **2 × body / everyday "what happens / why"** — e.g. "What happens when you crack your knuckles?", "Why do you yawn?", "What happens if you hold in a sneeze?"
-- **2 × crazy "What would happen if…" scenarios** — e.g. jump through the Earth, shrink to ant size, Moon disappears.
-- **1 × pop culture / trending** — anime, games, movies, sports, memes that are trending NOW (do a quick web search each run for what's trending). Answer with real science/facts, played for laughs. E.g. "What would happen if Attack on Titan was real?" (square-cube law: a 15 m human would collapse under its own weight), "What if Man United played on the Moon?". Keep jokes light and good-natured — no mocking real people, no politics, nothing mean.
-- **1 × wildcard** (food, animals, space, history "what if") — whatever fits the day.
+- **2 × SCENARIO videos (NEW 2026-11-30, owner request — "situations you might find yourself in")**:
+  - **1 × helpful scenario** — real situations with real, fact-checked advice, e.g. "What should you do if you get stuck in an elevator?", "What do you do if a dog charges at you?", "What if your phone dies and you're lost?", "What should you do if you're caught in a rip current?". Fact-check every step against reliable sources (Red Cross, NWS/NOAA, CDC, official safety agencies) — never give advice that could get someone hurt; when the honest answer is "call 911 / get help", say it. Play it for laughs with Round Yellow Guy doing it WRONG first (meme SFX), then RIGHT.
+  - **1 × dramatic / exaggerated scenario** — over-the-top relatable or absurd situations, e.g. "What would you do if you woke up and everyone vanished?", "What if you accidentally sent a text to the wrong person?", "What if you had 24 hours left on Earth?", "What if you got locked in a mall overnight?". Big drama: dundun/vineboom stings, multiple locations, an escalating chain of events, a twist ending. Still ground it in a few real facts.
+  - Rotate scenario settings (school, home, outdoors, city, travel, online/social). Outfits fit the setting.
+- **1 × body / everyday "what happens / why"** — e.g. "What happens when you crack your knuckles?"
+- **1 × crazy "What would happen if…" science** — e.g. jump through the Earth, Moon disappears.
+- **1 × pop culture / trending** (GTA 6 spotlight counts here) — anime, games, movies, sports, memes trending NOW (quick web search each run). Real science/facts, played for laughs. Keep jokes light — no mocking real people, no politics, nothing mean.
+- **1 × flex slot** — another scenario (helpful or dramatic), body, or wildcard (food, animals, space, history) — whatever fits the day best.
+Owner ideas in ideas.md still come first. Scenario videos are good YouTube "best 3" candidates when well made.
 Log the category next to each topic in `topics.md`.
 
 ### Pop culture & IP rules (strict)
