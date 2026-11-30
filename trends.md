@@ -146,7 +146,7 @@ FB long-forms are dropping:
 Format: question — category (#topic) — science hook.
 
 ### Pop culture / trending
-1. **Could an egg thrown off a tower really smash a car windshield, like the GTA 6 easter egg?** — pop culture + GTA 6 (#gta6)
+1. ✅ **Could an egg thrown off a tower really smash a car windshield, like the GTA 6 easter egg?** — pop culture + GTA 6 (#gta6)
    - A falling egg hits terminal velocity fast. Verify its speed.
    - Windshields are laminated glass with a plastic layer sandwiched inside, so the egg splats and the glass usually just chips.
    - Stand-ins: a generic radio tower, a bird nest and an original car.
@@ -194,7 +194,7 @@ Format: question — category (#topic) — science hook.
 12. **Why do your lips get chapped in winter?** — body (#winter)
     - Lips have no oil glands and very thin skin.
     - Cold air holds little water, so lips dry fast, and licking them makes it worse (saliva evaporates and takes moisture with it).
-13. **Why do you get more static shocks in winter?** — body/everyday (#static)
+13. ✅ **Why do you get more static shocks in winter?** — body/everyday (#static)
     - Dry winter air lets charge build up on you (up to thousands of volts) instead of leaking away.
     - Touch a doorknob: zap. It's harmless because the current is tiny.
 14. **Why do your fingers go numb in the cold?** — body (#cold)
@@ -203,7 +203,7 @@ Format: question — category (#topic) — science hook.
     - Different from the shiver short: this one is about blood flow.
 
 ### Crazy "what would happen if…" (Earth-based. Space has been flopping.)
-15. **What would happen if gravity switched off for 5 seconds?** — what-if (#gravity, follows our strong "gravity doubled" reel)
+15. ✅ **What would happen if gravity switched off for 5 seconds?** — what-if (#gravity, follows our strong "gravity doubled" reel)
     - Everything keeps moving with Earth's spin (~1,600 km/h at the equator) and drifts up.
     - The air and oceans start lifting.
     - Then everything crashes back down.
