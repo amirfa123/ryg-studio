@@ -29,7 +29,7 @@ export function makeYRG(){
   function reach(a,T3,pole){const s=a.userData.s,S=a.position.clone(),d=T3.clone().sub(S);let D=Math.min(d.length(),L1+L2E-0.004);const dir=d.clone().normalize();const x=(L1*L1+D*D-L2E*L2E)/(2*D),hh=Math.sqrt(Math.max(0,L1*L1-x*x));
     const p=new THREE.Vector3(...(pole||[s,-0.1,-0.15]));p.sub(dir.clone().multiplyScalar(p.dot(dir))).normalize();const E=S.clone().add(dir.clone().multiplyScalar(x)).add(p.multiplyScalar(hh));
     a.quaternion.setFromUnitVectors(DOWN,E.clone().sub(S).normalize());const fd=S.clone().add(dir.multiplyScalar(D)).sub(E).normalize().applyQuaternion(a.quaternion.clone().invert());a.userData.el.quaternion.setFromUnitVectors(DOWN,fd)}
-  const h=new THREE.Group();h.position.set(0,1.8,0);up.add(h);
+  const h=new THREE.Group();h.position.set(0,1.86,0);up.add(h);
   part(h,SPH,Y,[0,0,0],[0.27,0.28,0.27]);part(h,SPH,Y,[0,-0.11,0.02],[0.26,0.2,0.25],[0,0,0],0.014);for(const s of [-1,1])part(h,SPH,Y,[s*0.27,-0.01,0],[0.045,0.065,0.04]);
   part(h,new THREE.SphereGeometry(1,32,16,0,Math.PI*2,0,Math.PI/2),H,[0,0.09,-0.035],[0.285,0.215,0.285],[-0.3,0,0]);for(const s of [-1,1])part(h,SPH,H,[s*0.245,0.08,-0.04],[0.05,0.09,0.12],[0,0,0],0.01);
   const eyes=[];for(const s of [-1,1]){const e=new THREE.Group();e.position.set(s*0.105,0.045,0.232);e.rotation.y=s*0.2;h.add(e);part(e,SPH,wh,[0,0,0],[0.055,0.06,0.02],[0,0,0],0);const pu=part(e,SPH,dk,[0,0,0.016],[0.024,0.024,0.008],[0,0,0],0);
@@ -38,9 +38,9 @@ export function makeYRG(){
   const brows=[];for(const s of [-1,1])brows.push(part(h,cap(0.024,0.09),dk,[s*0.105,0.185,0.222],[1,1,1],[0,0,Math.PI/2-s*0.15],0));
   part(h,SPH,N,[0,-0.035,0.275],[0.06,0.052,0.06],[0,0,0],0.01);
   for(const s of [-1,1])part(h,SPH,H,[s*0.068,-0.105,0.255],[0.085,0.036,0.04],[0,0,s*-0.28],0.008);
-  const mouths={smile:part(h,new THREE.TorusGeometry(0.06,0.013,8,20,Math.PI),dk,[0,-0.175,0.236],[1,0.55,1],[-0.35,0,Math.PI],0),o:part(h,SPH,mo,[0,-0.21,0.232],[0.06,0.075,0.03],[-0.4,0,0],0.007),
-    grin:part(h,new THREE.CircleGeometry(0.085,24,Math.PI,Math.PI),mo,[0,-0.155,0.24],[1,1,1],[-0.38,0,0],0)};part(mouths.grin,new THREE.CircleGeometry(0.066,24,Math.PI,Math.PI),wh,[0,-0.003,0.002],[1,0.3,1],[0,0,0],0);
-  const tg=new THREE.Group();tg.position.set(0,-0.205,0.232);tg.rotation.x=-0.4;h.add(tg);mouths.teeth=tg;mouths.frown=part(h,new THREE.TorusGeometry(0.045,0.013,8,20,Math.PI),dk,[0,-0.225,0.232],[1.1,0.7,1],[0.45,0,0],0);part(tg,new THREE.CircleGeometry(1,24),dk,[0,0,0],[0.082,0.052,1],[0,0,0],0);part(tg,new THREE.CircleGeometry(1,24),mo,[0,0,0.001],[0.074,0.044,1],[0,0,0],0);
+  const mouths={smile:part(h,new THREE.TorusGeometry(0.06,0.013,8,20,Math.PI),dk,[0,-0.16,0.24],[1,0.55,1],[-0.3,0,Math.PI],0),o:part(h,SPH,mo,[0,-0.195,0.236],[0.06,0.075,0.03],[-0.4,0,0],0.007),
+    grin:part(h,new THREE.CircleGeometry(0.085,24,Math.PI,Math.PI),mo,[0,-0.145,0.242],[1,1,1],[-0.35,0,0],0)};part(mouths.grin,new THREE.CircleGeometry(0.066,24,Math.PI,Math.PI),wh,[0,-0.003,0.002],[1,0.3,1],[0,0,0],0);
+  const tg=new THREE.Group();tg.position.set(0,-0.19,0.236);tg.rotation.x=-0.4;h.add(tg);mouths.teeth=tg;mouths.frown=part(h,new THREE.TorusGeometry(0.045,0.013,8,20,Math.PI),dk,[0,-0.205,0.238],[1.1,0.7,1],[0.45,0,0],0);part(tg,new THREE.CircleGeometry(1,24),dk,[0,0,0],[0.082,0.052,1],[0,0,0],0);part(tg,new THREE.CircleGeometry(1,24),mo,[0,0,0.001],[0.074,0.044,1],[0,0,0],0);
   const tU=part(tg,new THREE.PlaneGeometry(0.11,0.03),wh,[0,0.016,0.002],[1,1,1],[0,0,0],0),tL=part(tg,new THREE.PlaneGeometry(0.1,0.028),wh,[0,-0.016,0.002],[1,1,1],[0,0,0],0);for(const x of [-0.028,0,0.028]){part(tU,new THREE.PlaneGeometry(0.004,0.03),dk,[x,0,0.001],[1,1,1],[0,0,0],0);part(tL,new THREE.PlaneGeometry(0.004,0.028),dk,[x,0,0.001],[1,1,1],[0,0,0],0)}
 
   // ---------- OUTFITS / ACCESSORIES (toggle with api.outfit({...})) ----------
@@ -73,7 +73,7 @@ export function makeYRG(){
     confused:{mouth:'frown',browTilt:-0.3,look:-0.4},determined:{mouth:'smile',browTilt:0.35,brow:-0.015},
     relieved:{mouth:'smile',blink:true,browTilt:-0.2},sleepy:{mouth:'o',mouthSize:0.35,blink:true},panic:{mouth:'o',mouthSize:1.4,wide:true,browTilt:-0.45}};
   const api={root,up,arms,legs,head:h,belly,outfit,accessories:acc,
-    pose(o={}){if(o.expr)o={...(EXPR[o.expr]||{}),...o};const m=o.mouth||'smile';for(const k in mouths)mouths[k].visible=(k===m);if(m==='teeth'){const gp=(o.teethGap||0);tU.position.y=0.014+gp*0.006;tL.position.y=-0.014-gp*0.012}if(m==='o')mouths.o.scale.set(0.06,0.075*(o.mouthSize||1),0.03);
+    pose(o={}){if(o.expr)o={...(EXPR[o.expr]||{}),...o};const m=o.mouth||'smile';for(const k in mouths)mouths[k].visible=(k===m);if(m==='teeth'){const gp=(o.teethGap||0);tU.position.y=0.014+gp*0.006;tL.position.y=-0.014-gp*0.012}if(m==='o')mouths.o.scale.set(0.06,0.058*(o.mouthSize||1),0.03);
       for(const {e,pu} of eyes){e.children[0].scale.y=o.blink?0.006:0.06;pu.visible=!o.blink;pu.position.x=(o.look||0)*0.018;pu.position.y=(o.lookY||0)*0.018;pu.scale.setScalar(1);pu.scale.set(o.wide?0.018:0.024,o.wide?0.018:0.024,0.008)}
       brows.forEach((b,i)=>{const sd=i?1:-1;b.position.y=0.185+(o.brow||0)+(o.wide?0.035:0);b.rotation.z=Math.PI/2-sd*0.15+sd*(o.browTilt||0)});
       const aL=o.armL||[0.28,0],aR=o.armR||[0.28,0];arms.L.userData.el.rotation.set(-(o.bendL??0.35),0,0);arms.R.userData.el.rotation.set(-(o.bendR??0.35),0,0);arms.L.rotation.set(aL[1]||0,0,aL[0]);arms.R.rotation.set(aR[1]||0,0,-aR[0]);
