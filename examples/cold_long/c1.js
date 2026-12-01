@@ -1,0 +1,22 @@
+// ===== Chapter 1: +10°C, the body fights back (global 21.061 - 58.685) =====
+const T0=21.061,TT=37.624;
+window.render=function(tl){const t=tl,tg=t+T0;base();
+  runShots(t,[
+  [2.4,(t,a,b)=>{const S=scene('snow');const x=lerp(-3,-0.6,seg(t,0,2.4));putGuy(S.S,x,0,0.5,PI/2);guy.pose({...walk(t,6),...guy.life(t),expr:'happy'});const k=ease(seg(t,a,b));S.shot([lerp(-3,1,k),1.5,8],[x-1.2,1.5,0.5],'day',t,0.3);
+    chSlam(t,0,1.0,'+10°C','PART 1','#7FD3FF');chCard(t,1.0,2.35,'PART 1','THE BODY FIGHTS BACK','#7FD3FF')}],
+  [4.0,(t,a,b)=>{clear3d();setBG('blue');thermoBig(W*0.35,H*0.62,1.0*zoomPunch(t,a,0.08),10,-20,40);bigWord('= 50°F',W*0.66,H*0.48,130,t,a+0.6,YEL);flake(W*0.82,H*0.2,0.8,t,'#fff')}],
+  [6.8,(t,a,b)=>{clear3d();setBG('ice');bodyHeat(W*0.38,H*0.52,1.2*pop(t,a),0,t);heart(W*0.38,H*0.43,0.6*(1+0.1*Math.sin(t*8)));bigWord('37°C',W*0.68,H*0.42,170,t,a+1.5,'#FF6A3D');pill('INSIDE YOU',W*0.68,H*0.66,62,'#fff','#111',t,a+0.2,b)}],
+  [8.4,(t,a,b)=>{const St=scene('stage');setBG('red');putGuy(St.S,0,-1.1,0,0);guy.pose({...ANGRY(t),...guy.life(t),expr:'determined',mouth:'teeth'});const k=ease(seg(t,a,b));shotZ(St,[0,0.7,lerp(8,6.5,k)],[0,0.5,0],zoomPunch(t,7.3,0.08));comic('FIGHT!',W*0.7,H*0.3,150,t,7.35,{life:1.0,rot:-0.1,fill:YEL});pill('KEEP IT AT 37°',W*0.3,H*0.2,60,'#FF4A4A','#fff',t,a+0.1,b)}],
+  [10.1,(t,a,b)=>{const S=scene('snow');putGuy(S.S,0,0,0,0.1);guy.pose(COLDF(t,{expr:'scared'}));const k=ease(seg(t,a,b));S.shot([lerp(0.6,0.2,k),1.75,lerp(3.2,2.4,k)],[0,1.55,0],'day',t,0.6);pill('MOVE 1: GOOSEBUMPS',W/2,H*0.15,70,'#7FD3FF','#111',t,a+0.05,b)}],
+  [12.3,(t,a,b)=>{clear3d();setBG('pink');const k=ease(seg(t,a+0.3,b-0.4));skin2D(W/2,H*0.5,1.3,k,t);pill('TINY MUSCLES',W*0.3,H*0.85,56,'#C2337A','#fff',t,a+0.2,b);if(t>11.6)comic('YANK!',W*0.78,H*0.2,110,t,11.6,{life:0.7,fill:YEL})}],
+  [15.3,(t,a,b)=>{clear3d();setBG('gold');const k=ease(seg(t,a+1.4,a+2.4));furball2D(W*0.36,H*0.5,1.6,k,t);pill('FURRY ANCESTOR',W*0.36,H*0.15,60,'#B07A4A','#fff',t,a+0.1,b);if(t>14.4)bigWord('PUFF!',W*0.72,H*0.42,140,t,14.5,YEL);if(t>14.9)pill('WARM COAT',W*0.72,H*0.66,62,'#FF8A1F','#111',t,14.9,b)}],
+  [17.2,(t,a,b)=>{const S=scene('snow');putGuy(S.S,0,0,0,0);guy.pose(P(t,t<15.9?'confused':'sad',{...SHRUG(t),expr:t<15.9?'confused':'sad'}));S.shot([0.8,1.6,lerp(4.6,4.0,seg(t,a,b))],[0,1.3,0],'day',t,0.6);bigWord('USELESS',W*0.7,H*0.3,130,t,16.5,'#9AA0AA',0.08);if(t<16.4)comic('ON YOU?',W*0.3,H*0.25,100,t,a+0.1,{life:1.1,fill:'#fff'})}],
+  [20.5,(t,a,b)=>{clear3d();setBG('ice');const k=ease(seg(t,19.6,20.4));vessel2D(W/2,H*0.5,1.5,k,t);pill('MOVE 2: SQUEEZE',W/2,H*0.14,70,'#FF4A4A','#fff',t,a+0.05,b);if(t>19.7)comic('SQUEEZE!',W*0.8,H*0.75,90,t,19.7,{life:0.8,fill:CYAN})}],
+  [23.8,(t,a,b)=>{clear3d();setBG('blue');const k=ease(seg(t,a+0.3,a+1.6));bodyHeat(W*0.4,H*0.52,1.25,k,t);pill('HANDS: COLD',W*0.75,H*0.35,58,'#2E86DE','#fff',t,a+0.8,b);pill('HEART + BRAIN: WARM',W*0.75,H*0.6,58,'#FF4A4A','#fff',t,22.0,b)}],
+  [26.6,(t,a,b)=>{const S=scene('snow');putGuy(S.S,0,0,0,0);guy.pose(P(t,'angry',{armL:[1.3,0.25],armR:[1.3,-0.25],bendL:1.4,bendR:1.4,curlL:0,curlR:0,headPitch:0.25,lookY:-0.4}));const k=ease(seg(t,a,b));S.shot([lerp(-0.8,0.8,k),1.7,4.6],[0,1.25,0],'day',t,0.6);comic('RUDE!',W*0.72,H*0.3,130,t,25.7,{life:0.9,rot:0.1,fill:'#FF4A4A'});pill('ORGANS > HANDS',W*0.3,H*0.18,60,YEL,'#111',t,a+0.2,b)}],
+  [28.1,(t,a,b)=>{const S=scene('snow');putGuy(S.S,0,0,0,0);guy.pose(COLDF(t*1.5));const [sx,sy]=shake(t,a,0.05,1.5);S.shot([sx,1.5+sy,4.5],[0,1.2,0],'storm',t,1,0.6);pill('MOVE 3: SHIVER',W/2,H*0.15,70,'#FF8A1F','#111',t,a+0.05,b);comic('BRRRRR',W*0.8,H*0.5,100,t,27.4,{life:0.7,fill:CYAN})}],
+  [32.8,(t,a,b)=>{clear3d();setBG('warm');const v=lerp(1,5,ease(seg(t,a+0.5,32.1)));heatMul(W*0.5,H*0.5,1.5*zoomPunch(t,32.0,0.1),v,t);if(t>32.0)bigWord('×5',W*0.85,H*0.25,170,t,32.0,YEL,-0.1);pill('TWITCH TWITCH',W*0.2,H*0.2,50,'#fff','#111',t,a+0.2,b)}],
+  [35.3,(t,a,b)=>{clear3d();setBG('red');bigWord('BUT WAIT...',W/2,H*0.2,120,t,a+0.02,'#fff');const f=lerp(1,0.12,ease(seg(t,33.6,35.0)));fuel2D(W/2,H*0.6,1.4,f,t);if(t>34.7)comic('EMPTY!',W*0.8,H*0.6,90,t,34.7,{life:0.6,fill:'#FF4A4A'})}],
+  [TT,(t,a,b)=>{const S=scene('snow');putGuy(S.S,3.2,0,4.2,PI*0.85);guy.pose(COLDF(t,{expr:'scared'}));const k=ease(seg(t,a,b));S.shot([lerp(1.5,-0.5,k),lerp(2.0,4.0,k),lerp(8.5,11,k)],[5,0.5,0.5],'dusk',t,0.5);pill('NEXT: 0°C',W*0.7,H*0.2,70,CYAN,'#111',t,36.0,b)}],
+  ]);
+  vignette();hud(tg);cap16(tg)};

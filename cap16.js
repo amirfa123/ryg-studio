@@ -5,7 +5,7 @@ const srv=http.createServer((q,s)=>{const f=path.join(__dirname,decodeURICompone
   const [pg,mode,a,b]=process.argv.slice(2);const port=srv.address().port;
   const br=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
   const p=await br.newPage({viewport:{width:+(process.env.VW||1920),height:+(process.env.VH||1080)}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>{if(m.type()==='error'||m.type()==='warning')console.log('LOG',m.text())});
-  await p.goto(`http://127.0.0.1:${port}/${pg}`);await p.waitForFunction('window.READY===true',{timeout:90000});const miss=await p.evaluate('window.MISS');if(miss&&miss.length)console.log('MISSING',JSON.stringify(miss));
+  await p.goto(`http://127.0.0.1:${port}/${pg}`);await p.waitForFunction('window.READY===true',null,{timeout:240000});const miss=await p.evaluate('window.MISS');if(miss&&miss.length)console.log('MISSING',JSON.stringify(miss));
   const shot=async t=>{await p.evaluate(t=>render(t),t);return p.screenshot({type:'jpeg',quality:92})};
   if(mode==='stills'){for(const t of a.split(',').map(Number))fs.writeFileSync(`${b||'still'}_${t}.jpg`,await shot(t))}
   else{const tmp=a.replace(/\.mp4$/,'.part.mp4');const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',tmp],{stdio:['pipe','inherit','inherit']});
