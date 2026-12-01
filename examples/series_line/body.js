@@ -220,10 +220,10 @@ function tagPill(s,x,y,fs,o={}){g.save();g.font=`800 ${fs}px Inter, NotoAr, Noto
   g.fillStyle='rgba(0,0,0,0.28)';rr(x-w/2+3,y-h/2+6,w,h,h/2);g.fill();g.fillStyle=o.bg||'#fff';rr(x-w/2,y-h/2,w,h,h/2);g.fill();g.strokeStyle=o.edge||'#111';g.lineWidth=3;if(o.dash)g.setLineDash([8,6]);g.stroke();g.setLineDash([]);
   g.fillStyle=o.fg||'#14141c';g.textAlign='center';g.textBaseline='middle';g.fillText(s,x,y+fs*0.05);g.restore();return w}
 function nameTags(t,a,yTop){if(a<=0)return;const list=NAMES.length?NAMES.map(n=>'@'+n.replace(/^@/,'')):[null];g.save();g.globalAlpha=Math.min(1,a);
-  const items=[],placed=[],FS=46;list.forEach((s,i)=>{const fi=i+1;if(fi>=L.N)return;const [x,z]=L.pos(fi);_v3.set(x,0.9,z).project(L.cam);if(!(list.length>6&&yTop)&&(_v3.z>1||Math.abs(_v3.x)>1.1||_v3.y>0.9))return;if(_v3.z>1){_v3.x=-_v3.x;_v3.y=-1}
+  const items=[],placed=[],FS=46;list.forEach((s,i)=>{const fi=i+1;if(fi>=L.N)return;const [x,z]=L.pos(fi);_v3.set(x,0.9,z).project(L.cam);if(!(list.length>=(CFG.rowsMin||7)&&yTop)&&(_v3.z>1||Math.abs(_v3.x)>1.1||_v3.y>0.9))return;if(_v3.z>1){_v3.x=-_v3.x;_v3.y=-1}
     items.push({s,i,hx:(_v3.x+1)/2*W,hy:(1-_v3.y)/2*H})});
   const pop=backOut(clamp(a*1.2));
-  if(items.length>6&&yTop){// many joiners: tidy rows (round-robin by screen x so leader lines stay short), smaller pills
+  if(items.length>=(CFG.rowsMin||7)&&yTop){// many joiners: tidy rows (round-robin by screen x so leader lines stay short), smaller pills
     let fs=38,rh,R,rows;items.sort((p,q)=>p.hx-q.hx);
     for(;fs>=26;fs-=2){g.font=`800 ${fs}px Inter, NotoAr, NotoThai`;items.forEach(it=>it.w=g.measureText(it.s).width+fs*1.0);
       const tot=items.reduce((a2,it)=>a2+it.w+16,0);rh=fs*1.6+14;R=Math.max(1,Math.ceil(tot/(W-120)));for(;;){rows=[...Array(R)].map(()=>[]);items.forEach((it,k)=>rows[k%R].push(it));if(rows.every(rw=>rw.reduce((a2,it)=>a2+it.w+12,0)<=W-50)||R>14)break;R++}

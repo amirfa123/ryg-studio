@@ -108,3 +108,7 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 ## Day 12 (2026-11-30)
 - `tower` now takes `towerStyle:'needle'` → simple original concrete needle tower (tapered shaft, pod ~62%, red antenna) for CN-Tower-type comparisons (the default lattice looks like the Eiffel Tower).
 - Comparisons: `everest` as Mount Fuji ×3.42, `sky` jet as Concorde altitude ×1.69, `tower` needle ×1.18 — all render fine.
+
+## Day 13 (2026-12-01)
+- New optional `cfg.rowsMin` (default 7): number of names at which S6 switches to the tidy rows layout. With 5 names the few-names mode had stems crossing pills, so YT used `rowsMin:5` — rows look clean from ~5 names up.
+- Comparisons: `everest` as Mont Blanc ×2.69 and Denali ×5.0, `pyramid` ×5.67 — render fine.
