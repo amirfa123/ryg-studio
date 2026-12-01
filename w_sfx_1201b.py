@@ -1,0 +1,60 @@
+import sys;sys.path.insert(0,'.')
+from sfxlib import *
+def thud():x=tt(0.4);return (lp(nz(0.4),6)*1.2+np.sin(2*np.pi*70*x))*env(0.4,0.001,14)
+def knock():x=tt(0.18);return (lp(nz(0.18),10)*0.8+np.sin(2*np.pi*180*x))*env(0.18,0.001,30)
+def meow(d=0.6):x=tt(d);f=520+380*np.sin(np.pi*x/d)**0.7;ph=2*np.pi*np.cumsum(f)/SR;return (np.sin(ph)+0.5*np.sin(2*ph)+0.25*np.sin(3*ph))*np.sin(np.pi*x/d)**1.5*0.5
+def hiss(d=1.0):x=tt(d);return (nz(d)-lp(nz(d),40))*np.minimum(1,x/0.05)*np.minimum(1,(d-x)/0.25)*0.9
+def purr(d=1.2):x=tt(d);return lp(nz(d),2)*(0.5+0.5*np.sin(2*np.pi*24*x))*np.minimum(1,x/0.2)*np.minimum(1,(d-x)/0.2)*1.4
+def step():return lp(nz(0.12),4)*env(0.12,0.003,30)*0.9
+def bark():x=tt(0.25);f=420-200*x/0.25;ph=2*np.pi*np.cumsum(f)/SR;return (np.sign(np.sin(ph))*0.4+lp(nz(0.25),12)*0.6)*env(0.25,0.004,12)
+def chomp():return thud()*0.6+lp(nz(0.15),20)[:len(thud())] if False else (lp(nz(0.2),20)*env(0.2,0.001,25)+thud()[:int(0.2*SR)]*0.5)
+def paw():return lp(nz(0.06),6)*env(0.06,0.002,60)*0.8
+def drip():return bloop(1.6)*0.6
+def lick():x=tt(0.25);return lp(nz(0.25),14)*np.sin(np.pi*x/0.25)**2*(0.6+0.4*np.sin(2*np.pi*12*x))
+def hum(d):x=tt(d);return (np.sin(2*np.pi*60*x)*0.3+lp(nz(d),4)*0.5)*np.minimum(1,x/0.3)*np.minimum(1,(d-x)/0.3)
+w=sys.argv[1]
+if w=='cat':
+    T=19.8;m=Mix(T,1311)
+    m.put(pop(700),0.2,0.15);m.put(meow(0.5),0.7,0.18);m.put(bruhnote(),1.25,0.12);m.put(pop(760),1.9,0.12)
+    m.put(whoosh(0.5),3.7,0.45);m.put(pop(760),3.85,0.15)
+    m.put(slidewhistle(True,0.6),5.3,0.12);m.put(pop(800),5.35,0.12);m.put(hiss(0.8),5.4,0.12)
+    m.put(hiss(1.1),7.15,0.22);m.put(vineboom(),7.85,0.3);m.put(pop(820),7.95,0.12)
+    m.put(whoosh(0.5),8.75,0.45);m.put(recordscratch(),8.8,0.15);m.put(pop(760),8.95,0.12);m.put(ding(1318),10.3,0.1);m.put(bonk(),10.45,0.14)
+    m.put(whoosh(0.5),11.3,0.45);m.put(shimmer(0.8),11.5,0.1);m.put(purr(1.3),12.0,0.3);m.put(pop(760),11.5,0.12)
+    m.put(whoosh(0.5),13.25,0.45);m.put(wind(2.9),13.3,0.15);m.put(pop(760),13.35,0.12)
+    for tk in [14.46,14.78,15.09,15.40,15.71]:m.put(knock(),tk,0.4)
+    m.put(whoosh(0.5),16.25,0.45);m.put(boing(),16.8,0.12);m.put(meow(0.55),16.85,0.25);m.put(ooh(),17.3,0.1)
+    m.put(whoosh(0.5),18.0,0.45)
+    m.save('w_cat/sfx.wav')
+if w=='dog':
+    T=18.55;m=Mix(T,1312)
+    for k in range(4):m.put(bark(),0.6+k*0.7,0.25)
+    m.put(pop(700),0.2,0.15);m.put(dundun(),1.6,0.15)
+    m.put(whoosh(0.5),2.62,0.45);m.put(recordscratch(),2.62,0.14);m.put(bonk(),2.75,0.13)
+    for k in range(14):m.put(step(),2.8+k*0.26,0.22)
+    for k in range(20):m.put(paw(),2.9+k*0.2,0.18)
+    m.put(pop(760),3.8,0.12);m.put(whoosh(0.4),4.0,0.3);m.put(bark(),5.5,0.25);m.put(sadtrombone(),6.2,0.13)
+    m.put(whoosh(0.5),7.3,0.45);m.put(pop(760),7.35,0.12);m.put(pop(800),7.45,0.12)
+    for k in range(8):m.put(paw(),7.4+k*0.2,0.16)
+    m.put(ding(1318),8.8,0.1);m.put(ding(1397),9.6,0.1);m.put(ding(1568),10.45,0.1);m.put(lick(),9.7,0.15)
+    m.put(whoosh(0.5),11.45,0.45);m.put(pop(760),11.5,0.12);m.put(bark(),12.0,0.25);m.put(chomp(),12.55,0.4);m.put(vineboom(),12.6,0.28);m.put(pop(800),13.05,0.12)
+    m.put(whoosh(0.5),14.2,0.45);m.put(thud(),14.25,0.35);m.put(pop(760),14.6,0.12);m.put(ooh(),15.3,0.1);m.put(pop(760),15.1,0.12)
+    m.put(whoosh(0.5),16.95,0.45)
+    m.save('w_dog/sfx.wav')
+if w=='lips':
+    T=18.85;m=Mix(T,1313)
+    m.put(wind(2.4),0,0.06);m.put(pop(700),0.2,0.15);m.put(pop(760),0.7,0.12);m.put(bonk(),1.2,0.12)
+    m.put(whoosh(0.5),2.42,0.45);m.put(pop(760),2.47,0.12);m.put(shimmer(0.6),2.9,0.08);m.put(recordscratch(),4.6,0.12);m.put(bonk(),5.0,0.12)
+    m.put(whoosh(0.5),5.65,0.45);m.put(pop(760),5.7,0.12)
+    for k in range(8):m.put(paw()*0.6,5.9+k*0.1,0.15)
+    m.put(vineboom(),6.95,0.28)
+    m.put(whoosh(0.5),7.75,0.45);m.put(wind(1.5),7.8,0.15)
+    for k in range(5):m.put(drip(),8.0+k*0.25,0.1)
+    m.put(whoosh(0.5),9.2,0.45);m.put(hum(2.4),9.25,0.1);m.put(pop(760),9.4,0.12)
+    for k in range(5):m.put(drip(),9.7+k*0.35,0.08)
+    m.put(slidewhistle(False,0.8),10.3,0.1)
+    m.put(whoosh(0.5),11.68,0.45);m.put(lick(),11.85,0.3);m.put(lick(),12.5,0.3);m.put(lick(),13.0,0.25)
+    m.put(stretch(0.6) if False else shimmer(0.5),12.4,0.06);m.put(sadtrombone(),13.7,0.13);m.put(pop(760),13.68,0.12)
+    m.put(whoosh(0.5),15.45,0.45);m.put(pop(760),15.55,0.12);m.put(shimmer(0.9),15.7,0.12);m.put(ding(1568),16.0,0.12);m.put(chaching(),16.3,0.1)
+    m.put(whoosh(0.5),17.1,0.45);m.put(wind(1.7),17.15,0.05)
+    m.save('w_lips/sfx.wav')

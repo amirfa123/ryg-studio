@@ -191,7 +191,7 @@ Format: question — category (#topic) — science hook.
     - Building like Fortnite would mean placing a ton of material per second.
 
 ### Body / everyday
-12. **Why do your lips get chapped in winter?** — body (#winter)
+12. ✅ **Why do your lips get chapped in winter?** — body (#winter)
     - Lips have no oil glands and very thin skin.
     - Cold air holds little water, so lips dry fast, and licking them makes it worse (saliva evaporates and takes moisture with it).
 13. ✅ **Why do you get more static shocks in winter?** — body/everyday (#static)
