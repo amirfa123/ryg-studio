@@ -47,14 +47,16 @@ Owner's growth series — runs every day from its own scheduled task. **One sepa
 
 ## Topic mix (rotate every day — never 6 of the same kind)
 Every short still OPENS WITH A QUESTION and loops. Per day of 6, aim for roughly:
-- **2 × SCENARIO videos (NEW 2026-11-30, owner request — "situations you might find yourself in")**:
-  - **1 × helpful scenario** — real situations with real, fact-checked advice, e.g. "What should you do if you get stuck in an elevator?", "What do you do if a dog charges at you?", "What if your phone dies and you're lost?", "What should you do if you're caught in a rip current?". Fact-check every step against reliable sources (Red Cross, NWS/NOAA, CDC, official safety agencies) — never give advice that could get someone hurt; when the honest answer is "call 911 / get help", say it. Play it for laughs with Round Yellow Guy doing it WRONG first (meme SFX), then RIGHT.
-  - **1 × dramatic / exaggerated scenario** — over-the-top relatable or absurd situations, e.g. "What would you do if you woke up and everyone vanished?", "What if you accidentally sent a text to the wrong person?", "What if you had 24 hours left on Earth?", "What if you got locked in a mall overnight?". Big drama: dundun/vineboom stings, multiple locations, an escalating chain of events, a twist ending. Still ground it in a few real facts.
-  - Rotate scenario settings (school, home, outdoors, city, travel, online/social). Outfits fit the setting.
+- **2 × USEFUL SCENARIO videos (owner, updated 2026-11-30 night: "actually useful — this is what you should do")**: common, real-life situations with practical, fact-checked steps. Mostly COMMON everyday ones, sometimes high-stakes ones:
+  - Common: "What should you do if you forgot to study and the test is tomorrow?", "...if you get lost in a new city with a dead phone?", "...if you lock yourself out?", "...if you're nervous before a presentation?", "...if your friend is choking?", "...if you burn your hand cooking?", "...if someone's being bullied?", "...if you get scammed online?"
+  - Danger / high-stakes: "...if someone is following or chasing you?", "...if you're caught in a rip current?", "...if a dog charges at you?", "...if you're in a car that goes into water?", "...if there's a fire in your house?"
+  - Fact-check every step against reliable sources (Red Cross, NWS/NOAA, CDC, police/fire safety guides). Never give advice that could get someone hurt; when the right answer is "call 911 / get help / tell an adult", say it. No content on cheating, breaking rules or anything illegal — reframe to the honest useful version (e.g. last-minute study tricks, not cheating).
+  - Format: Round Yellow Guy does it WRONG first (meme SFX, funny), then the RIGHT steps (clear numbered on-screen steps 1-2-3). Dramatic/exaggerated staging is great, but the advice is real.
+  - Pure dramatic "what would you do" fantasy scenarios (locked in a mall, everyone vanished) only occasionally in the flex slot.
 - **1 × body / everyday "what happens / why"** — e.g. "What happens when you crack your knuckles?"
 - **1 × crazy "What would happen if…" science** — e.g. jump through the Earth, Moon disappears.
 - **1 × pop culture / trending** (GTA 6 spotlight counts here) — anime, games, movies, sports, memes trending NOW (quick web search each run). Real science/facts, played for laughs. Keep jokes light — no mocking real people, no politics, nothing mean.
-- **1 × flex slot** — another scenario (helpful or dramatic), body, or wildcard (food, animals, space, history) — whatever fits the day best.
+- **1 × flex slot** — another useful scenario (preferred), an occasional dramatic one, body, or wildcard (food, animals, space, history) — whatever fits the day best.
 Owner ideas in ideas.md still come first. Scenario videos are good YouTube "best 3" candidates when well made.
 Log the category next to each topic in `topics.md`.
 
@@ -67,6 +69,10 @@ Log the category next to each topic in `topics.md`.
 - LOVED: the hole-through-the-Earth video — clear journey with several distinct scenes, the character's whole body acting (jumping, flailing, floating, popping out), big readable 2D cutaway diagram with a moving "YOU" marker, speedometer/counter overlays, comic words, tons of fitting SFX, satisfying physical payoff (pops out, hangs, falls back).
 - DISLIKED: the black hole video — stretching/squashing the character with non-uniform scale looked wrong, and long stretches of one static setup. **Never deform/stretch the character's body.** Show physical effects with props, diagrams, arrows, side-by-side comparisons, or a cutaway instead.
 - Every short needs **4–6 scene changes** (new camera, location or diagram roughly every 3–4 s), the character doing something physical in most of them, and at least one clear "wow" visual moment.
+- **NO "AI slop" look (owner, 2026-11-30 — mall video: head inside the wall, fingers never bent, elbows never bent, no facial expressions):**
+  - **Facial acting every beat:** call `guy.pose({...guy.life(t), expr:'<name>', ...})` every frame. `expr` presets in yrg3d.js: neutral, happy, excited, shocked, scared, angry, sad, smug, thinking, confused, determined, relieved, sleepy, panic. Match the expression to what's being said; change it at least every scene; use ≥ 4 different expressions per short. `guy.life(t)` adds automatic blinks and eye darts — never leave the face frozen.
+  - **Elbows & fingers:** the rig now defaults to relaxed bent elbows (`bendL/R` 0.35), slightly curled fingers (`curlL/R` 0.3) and palms facing the body. For gestures use bends of 0.6–1.8; fists `curl:1`; open hand (`curl:0`) only for waving/pointing/presenting. No stiff straight arms held for a whole scene. Ease all motion in/out (no linear robot moves); add a small idle sway.
+  - **No clipping:** nothing may pass through anything — head/arms/body never inside walls, beds, tables, floors or props. Keep ≥ 0.3 m clearance from walls. Lying down = on TOP of the mattress, head on the pillow. Before the full render, take stills at the start, middle and end of EVERY scene from the shot camera AND a side angle; if anything intersects, restage it.
 - Prefer real staging over awkward poses: put things on tables, have him sit/stand/walk/fall/run, use IK reaches for contact. If a shot looks awkward in the stills check, restage it rather than ship it.
 
 ## Outfits (match the video's vibe — owner loves this)

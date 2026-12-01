@@ -35,12 +35,12 @@ export function makeYRG(){
   const eyes=[];for(const s of [-1,1]){const e=new THREE.Group();e.position.set(s*0.105,0.045,0.232);e.rotation.y=s*0.2;h.add(e);part(e,SPH,wh,[0,0,0],[0.055,0.06,0.02],[0,0,0],0);const pu=part(e,SPH,dk,[0,0,0.016],[0.024,0.024,0.008],[0,0,0],0);
     part(e,new THREE.TorusGeometry(0.082,0.011,10,28),dk,[0,0,0.03],[1,1,1],[0,0,0],0);eyes.push({e,pu})}
   part(h,cap(0.01,0.05),dk,[0,0.05,0.268],[1,1,1],[0,0,Math.PI/2],0);
-  const brows=[];for(const s of [-1,1])brows.push(part(h,cap(0.016,0.07),dk,[s*0.105,0.165,0.225],[1,1,1],[0,0,Math.PI/2-s*0.15],0));
+  const brows=[];for(const s of [-1,1])brows.push(part(h,cap(0.024,0.09),dk,[s*0.105,0.185,0.222],[1,1,1],[0,0,Math.PI/2-s*0.15],0));
   part(h,SPH,N,[0,-0.035,0.275],[0.06,0.052,0.06],[0,0,0],0.01);
   for(const s of [-1,1])part(h,SPH,H,[s*0.068,-0.105,0.255],[0.085,0.036,0.04],[0,0,s*-0.28],0.008);
-  const mouths={smile:part(h,new THREE.TorusGeometry(0.055,0.01,8,20,Math.PI),dk,[0,-0.15,0.232],[1,0.5,1],[-0.2,0,Math.PI],0),o:part(h,SPH,mo,[0,-0.185,0.228],[0.04,0.05,0.02],[-0.2,0,0],0.007),
-    grin:part(h,new THREE.CircleGeometry(0.075,24,Math.PI,Math.PI),mo,[0,-0.14,0.236],[1,0.9,1],[-0.2,0,0],0)};part(mouths.grin,new THREE.CircleGeometry(0.066,24,Math.PI,Math.PI),wh,[0,-0.003,0.002],[1,0.3,1],[0,0,0],0);
-  const tg=new THREE.Group();tg.position.set(0,-0.172,0.236);tg.rotation.x=-0.2;h.add(tg);mouths.teeth=tg;part(tg,new THREE.CircleGeometry(1,24),dk,[0,0,0],[0.082,0.052,1],[0,0,0],0);part(tg,new THREE.CircleGeometry(1,24),mo,[0,0,0.001],[0.074,0.044,1],[0,0,0],0);
+  const mouths={smile:part(h,new THREE.TorusGeometry(0.06,0.013,8,20,Math.PI),dk,[0,-0.175,0.236],[1,0.55,1],[-0.35,0,Math.PI],0),o:part(h,SPH,mo,[0,-0.21,0.232],[0.06,0.075,0.03],[-0.4,0,0],0.007),
+    grin:part(h,new THREE.CircleGeometry(0.085,24,Math.PI,Math.PI),mo,[0,-0.155,0.24],[1,1,1],[-0.38,0,0],0)};part(mouths.grin,new THREE.CircleGeometry(0.066,24,Math.PI,Math.PI),wh,[0,-0.003,0.002],[1,0.3,1],[0,0,0],0);
+  const tg=new THREE.Group();tg.position.set(0,-0.205,0.232);tg.rotation.x=-0.4;h.add(tg);mouths.teeth=tg;mouths.frown=part(h,new THREE.TorusGeometry(0.045,0.013,8,20,Math.PI),dk,[0,-0.225,0.232],[1.1,0.7,1],[0.45,0,0],0);part(tg,new THREE.CircleGeometry(1,24),dk,[0,0,0],[0.082,0.052,1],[0,0,0],0);part(tg,new THREE.CircleGeometry(1,24),mo,[0,0,0.001],[0.074,0.044,1],[0,0,0],0);
   const tU=part(tg,new THREE.PlaneGeometry(0.11,0.03),wh,[0,0.016,0.002],[1,1,1],[0,0,0],0),tL=part(tg,new THREE.PlaneGeometry(0.1,0.028),wh,[0,-0.016,0.002],[1,1,1],[0,0,0],0);for(const x of [-0.028,0,0.028]){part(tU,new THREE.PlaneGeometry(0.004,0.03),dk,[x,0,0.001],[1,1,1],[0,0,0],0);part(tL,new THREE.PlaneGeometry(0.004,0.028),dk,[x,0,0.001],[1,1,1],[0,0,0],0)}
 
   // ---------- OUTFITS / ACCESSORIES (toggle with api.outfit({...})) ----------
@@ -65,14 +65,24 @@ export function makeYRG(){
   function outfit(o={}){const want=new Set();for(const k in o)if(o[k])want.add(k);for(const k in acc)acc[k].visible=want.has(k);
     if(o.capColor!==undefined)acc.snapback.userData.mats[0].material=toon(o.capColor);}
   const UP=new THREE.Vector3(0,1,0);
+  // Facial expression presets: guy.pose({expr:'scared', ...}) — explicit keys still override.
+  const EXPR={neutral:{mouth:'smile'},happy:{mouth:'grin',brow:0.01,browTilt:-0.05},excited:{mouth:'grin',wide:true,brow:0.03},
+    shocked:{mouth:'o',mouthSize:1.25,wide:true,brow:0.03},scared:{mouth:'teeth',teethGap:1,wide:true,browTilt:-0.4},
+    angry:{mouth:'teeth',teethGap:0.2,brow:-0.025,browTilt:0.5},sad:{mouth:'frown',brow:-0.01,browTilt:-0.45,lookY:-0.5},
+    smug:{mouth:'smile',browTilt:0.2,look:0.6},thinking:{mouth:'o',mouthSize:0.35,look:0.6,lookY:0.8,browTilt:-0.15},
+    confused:{mouth:'frown',browTilt:-0.3,look:-0.4},determined:{mouth:'smile',browTilt:0.35,brow:-0.015},
+    relieved:{mouth:'smile',blink:true,browTilt:-0.2},sleepy:{mouth:'o',mouthSize:0.35,blink:true},panic:{mouth:'o',mouthSize:1.4,wide:true,browTilt:-0.45}};
   const api={root,up,arms,legs,head:h,belly,outfit,accessories:acc,
-    pose(o={}){const m=o.mouth||'smile';for(const k in mouths)mouths[k].visible=(k===m);if(m==='teeth'){const gp=(o.teethGap||0);tU.position.y=0.014+gp*0.006;tL.position.y=-0.014-gp*0.012}if(m==='o')mouths.o.scale.set(0.04,0.05*(o.mouthSize||1),0.02);
+    pose(o={}){if(o.expr)o={...(EXPR[o.expr]||{}),...o};const m=o.mouth||'smile';for(const k in mouths)mouths[k].visible=(k===m);if(m==='teeth'){const gp=(o.teethGap||0);tU.position.y=0.014+gp*0.006;tL.position.y=-0.014-gp*0.012}if(m==='o')mouths.o.scale.set(0.06,0.075*(o.mouthSize||1),0.03);
       for(const {e,pu} of eyes){e.children[0].scale.y=o.blink?0.006:0.06;pu.visible=!o.blink;pu.position.x=(o.look||0)*0.018;pu.position.y=(o.lookY||0)*0.018;pu.scale.setScalar(1);pu.scale.set(o.wide?0.018:0.024,o.wide?0.018:0.024,0.008)}
-      brows.forEach(b=>b.position.y=0.165+(o.brow||0)+(o.wide?0.035:0));
-      const aL=o.armL||[0.28,0],aR=o.armR||[0.28,0];arms.L.userData.el.rotation.set(-(o.bendL||0),0,0);arms.R.userData.el.rotation.set(-(o.bendR||0),0,0);arms.L.rotation.set(aL[1]||0,0,aL[0]);arms.R.rotation.set(aR[1]||0,0,-aR[0]);
-      arms.L.userData.hd.rotation.set(0,o.twistL||0,0);arms.R.userData.hd.rotation.set(0,o.twistR||0,0);
+      brows.forEach((b,i)=>{const sd=i?1:-1;b.position.y=0.185+(o.brow||0)+(o.wide?0.035:0);b.rotation.z=Math.PI/2-sd*0.15+sd*(o.browTilt||0)});
+      const aL=o.armL||[0.28,0],aR=o.armR||[0.28,0];arms.L.userData.el.rotation.set(-(o.bendL??0.35),0,0);arms.R.userData.el.rotation.set(-(o.bendR??0.35),0,0);arms.L.rotation.set(aL[1]||0,0,aL[0]);arms.R.rotation.set(aR[1]||0,0,-aR[0]);
+      arms.L.userData.hd.rotation.set(0,o.twistL??-1.2,0);arms.R.userData.hd.rotation.set(0,o.twistR??1.2,0);
       if(o.reachL)reach(arms.L,new THREE.Vector3(...o.reachL),o.poleL);if(o.reachR)reach(arms.R,new THREE.Vector3(...o.reachR),o.poleR);
-      h.rotation.set(o.headPitch||0,o.headYaw||0,o.headRoll||0);for(const [k,on] of [['L',o.sleeveL],['R',o.sleeveR]]){const u=arms[k].userData;u.bare.visible=!!on;for(const m of u.slv)m.visible=!on;if(on){const e=o.armHair||0;for(const {hg,d,bp} of u.ah){hg.quaternion.setFromUnitVectors(UP,new THREE.Vector3(d.x*lerp1(0.35,1,e),-lerp1(1,0.05,e),d.z*lerp1(0.35,1,e)).normalize());bp.scale.setScalar(0.003+0.007*e)}}}for(const [k,c] of [['L',o.curlL||0],['R',o.curlR||0]])for(const [f,f2] of arms[k].userData.fs){f.rotation.x=c*1.3;f2.rotation.x=c*1.5}const sq=o.squash||0;up.scale.set(1+sq*0.4,1-sq,1+sq*0.4);g.position.y=(o.jump||0)+(o.sitY||0);for(const [k,lp] of [['L',o.legL],['R',o.legR]]){const L=legs[k],v=lp||[0,0,0];L.hip.rotation.set(-(v[0]||0),0,v[3]||0);L.kn.rotation.set(v[1]||0,0,0);L.ft.rotation.set(v[2]||0,0,0)}g.rotation.z=o.tilt||0;root.rotation.y=o.yaw||0;
+      h.rotation.set(o.headPitch||0,o.headYaw||0,o.headRoll||0);for(const [k,on] of [['L',o.sleeveL],['R',o.sleeveR]]){const u=arms[k].userData;u.bare.visible=!!on;for(const m of u.slv)m.visible=!on;if(on){const e=o.armHair||0;for(const {hg,d,bp} of u.ah){hg.quaternion.setFromUnitVectors(UP,new THREE.Vector3(d.x*lerp1(0.35,1,e),-lerp1(1,0.05,e),d.z*lerp1(0.35,1,e)).normalize());bp.scale.setScalar(0.003+0.007*e)}}}for(const [k,c] of [['L',o.curlL??0.3],['R',o.curlR??0.3]])for(const [f,f2] of arms[k].userData.fs){f.rotation.x=c*1.3;f2.rotation.x=c*1.5}const sq=0;/* owner rule: never stretch/squash the character */up.scale.set(1+sq*0.4,1-sq,1+sq*0.4);g.position.y=(o.jump||0)+(o.sitY||0);for(const [k,lp] of [['L',o.legL],['R',o.legR]]){const L=legs[k],v=lp||[0,0,0];L.hip.rotation.set(-(v[0]||0),0,v[3]||0);L.kn.rotation.set(v[1]||0,0,0);L.ft.rotation.set(v[2]||0,0,0)}g.rotation.z=o.tilt||0;root.rotation.y=o.yaw||0;
       belly.scale.set(0.53*(1+(o.bellyPuff||0)),0.4,0.48*(1+(o.bellyPuff||0)))}};
+  api.EXPR=EXPR;
+  // Natural idle life: spread into pose() every frame -> auto-blinks + small eye darts. guy.pose({...guy.life(t), expr:'happy', ...})
+  api.life=(t,seed=0)=>{const c=(t+seed*1.7)%3.6;const blink=c>3.45;const k=Math.floor((t+seed)/1.3);const r=x=>Math.sin(x*12.9898+seed)*43758.5453%1;return{blink,look:(r(k)-0.5)*0.5,lookY:(r(k+7)-0.5)*0.3}};
   api.bellyPoint=(dx,dy,dz,puff=0,off=0.05)=>{const rx=0.53*(1+puff),ry=0.4,rz=0.48*(1+puff),n=Math.hypot(dx,dy,dz);dx/=n;dy/=n;dz/=n;const k=1/Math.sqrt((dx/rx)**2+(dy/ry)**2+(dz/rz)**2)+off;return[dx*k,1.08+dy*k,0.03+dz*k]};
   api.pose();return api}
