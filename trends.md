@@ -150,7 +150,7 @@ Format: question — category (#topic) — science hook.
    - A falling egg hits terminal velocity fast. Verify its speed.
    - Windshields are laminated glass with a plastic layer sandwiched inside, so the egg splats and the glass usually just chips.
    - Stand-ins: a generic radio tower, a bird nest and an original car.
-2. **How tall would a stack of every GTA 6 copy sold in week one be?** — pop culture + GTA 6 / money (#gta6)
+2. ✅ **How tall would a stack of every GTA 6 copy sold in week one be?** — pop culture + GTA 6 / money (#gta6)
    - About 53M copies (analyst estimate) × a ~1.2 cm game case ≈ 600+ km. That's higher than the ISS (~400 km). Say "if every copy were a disc".
    - Add the money: ~$4.7B as cash stacks.
 3. **What happens to your body if you sleep 20 hours straight?** — body/everyday (#sleep, rides IShowSpeed's 55-hour GTA marathon)
