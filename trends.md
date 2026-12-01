@@ -207,7 +207,7 @@ Format: question — category (#topic) — science hook.
     - Everything keeps moving with Earth's spin (~1,600 km/h at the equator) and drifts up.
     - The air and oceans start lifting.
     - Then everything crashes back down.
-16. **What would happen if all the oceans suddenly drained?** — what-if (#ocean, follows "ice melt" at 2,713)
+16. ✅ **What would happen if all the oceans suddenly drained?** — what-if (#ocean, follows "ice melt" at 2,713)
     - Exposed seafloor with mountains taller than Everest (Mauna Kea from its base).
     - The water cycle stops, and the climate goes wild.
     - You could walk to the Mariana Trench.
