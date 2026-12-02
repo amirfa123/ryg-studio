@@ -161,7 +161,7 @@ Format: question — category (#topic) — science hook.
    - Real ballistic shields use layers of Kevlar or UHMWPE that catch and spread the bullet's energy.
    - But the recoil and impulse would still slam your arm. Verify the numbers.
    - Plain round shield with no star or stripes design.
-5. **Could a sandworm as big as Dune's really exist?** — pop culture / what-if (#dune, Dune: Part Three Dec 18)
+5. ✅ **Could a sandworm as big as Dune's really exist?** — pop culture / what-if (#dune, Dune: Part Three Dec 18)
    - The book worms are up to ~400 m. Verify.
    - Square-cube law: weight grows faster than strength.
    - Burrowing through sand takes enormous force.
