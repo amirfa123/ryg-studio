@@ -112,3 +112,9 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 ## Day 13 (2026-12-01)
 - New optional `cfg.rowsMin` (default 7): number of names at which S6 switches to the tidy rows layout. With 5 names the few-names mode had stems crossing pills, so YT used `rowsMin:5` — rows look clean from ~5 names up.
 - Comparisons: `everest` as Mont Blanc ×2.69 and Denali ×5.0, `pyramid` ×5.67 — render fine.
+
+## Day 14 (2026-12-02)
+- `pyramid` with cmpFrac > 20 now draws a "1 PYRAMID (ZOOMED IN!)" inset (the real-scale pyramid is a speck) and hides the sun so the leader marker doesn't overlap it.
+- New optional `cfg.popX` / `cfg.popY` to move the comparison pop word (FB used 640/430 so "WHOA!" clears the inset).
+- Comparisons: `everest` as Matterhorn ×2.89, `pyramid` ×223, `tower` (lattice) as Eiffel ×2.45 — render fine.
+- The speech generation result already includes per-word timings (`words`), used directly as words_raw.json.

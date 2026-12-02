@@ -95,8 +95,16 @@ function cmpPyramid(t,k){setBG('linear-gradient(#FFB869,#FFE3B3)');const y0=1250
   g.fillStyle='#C9963F';g.beginPath();g.moveTo(cx,y0-hP);g.lineTo(cx+bw/2,y0);g.lineTo(cx+bw*0.12,y0);g.closePath();g.fill();
   g.strokeStyle='rgba(120,80,30,0.45)';g.lineWidth=3;for(let i=1;i<14;i++){const y=y0-hP*i/14,hw=bw/2*(1-i/14);g.beginPath();g.moveTo(cx-hw,y);g.lineTo(cx+hw,y);g.stroke()}
   g.strokeStyle='#111';g.lineWidth=7;g.beginPath();g.moveTo(cx-bw/2,y0);g.lineTo(cx,y0-hP);g.lineTo(cx+bw/2,y0);g.stroke();g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
-  g.fillStyle='rgba(255,250,220,0.9)';g.beginPath();g.arc(880,330,60,0,7);g.fill();
+  if(CFG.cmpFrac<=20){g.fillStyle='rgba(255,250,220,0.9)';g.beginPath();g.arc(880,330,60,0,7);g.fill();}
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hP);g.lineTo(960,y0-hP);g.stroke();g.setLineDash([]);txt('TOP',cx+150,y0-hP-30,38,{sw:9});g.restore();
+  if(CFG.cmpFrac>20){// huge ratio: the real-scale pyramid is a speck -> zoom inset so people can see it (added Day 14)
+    const a=easeOut(seg(t,C.thats+0.3,C.thats+0.8));if(a>0){g.save();g.globalAlpha=a;const ix=380,iy=780,R=230;
+      g.strokeStyle='#111';g.lineWidth=5;g.setLineDash([12,10]);g.beginPath();g.moveTo(ix+R*0.5,iy+R*0.87);g.lineTo(cx,y0-4);g.stroke();g.setLineDash([]);
+      g.fillStyle='#FFE3B3';g.beginPath();g.arc(ix,iy,R,0,7);g.fill();g.save();g.beginPath();g.arc(ix,iy,R,0,7);g.clip();
+      const by=iy+R*0.45,ph=R*0.95,pw=ph*1.57;g.fillStyle='#F2C86B';g.fillRect(ix-R,by,2*R,R);g.fillStyle='#E7B85A';g.beginPath();g.moveTo(ix-pw/2,by);g.lineTo(ix,by-ph);g.lineTo(ix+pw/2,by);g.closePath();g.fill();
+      g.fillStyle='#C9963F';g.beginPath();g.moveTo(ix,by-ph);g.lineTo(ix+pw/2,by);g.lineTo(ix+pw*0.12,by);g.closePath();g.fill();g.strokeStyle='rgba(120,80,30,0.45)';g.lineWidth=3;for(let i=1;i<10;i++){const yy=by-ph*i/10,hw=pw/2*(1-i/10);g.beginPath();g.moveTo(ix-hw,yy);g.lineTo(ix+hw,yy);g.stroke()}
+      g.strokeStyle='#111';g.lineWidth=6;g.beginPath();g.moveTo(ix-pw/2,by);g.lineTo(ix,by-ph);g.lineTo(ix+pw/2,by);g.stroke();g.restore();
+      g.strokeStyle='#111';g.lineWidth=8;g.beginPath();g.arc(ix,iy,R,0,7);g.stroke();txt('1 PYRAMID',ix,iy-R-40,44,{sw:10});txt('(ZOOMED IN!)',ix,iy+R+40,34,{sw:8,fill:'#FFD23F'});g.restore()}}
   climb(t,k,930,y0,hP,10)}
 function cmpChannel(t,k){setBG('linear-gradient(#2E86D6,#1D63AE)');g.save();const L0=200,R0=880,y=820;
   g.strokeStyle='rgba(255,255,255,0.25)';g.lineWidth=4;for(let i=0;i<16;i++){const yy=330+i*62,o=(t*40+i*37)%120;g.beginPath();g.moveTo(L0+20+o,yy);g.lineTo(L0+70+o,yy);g.moveTo(L0+300-o,yy+28);g.lineTo(L0+350-o,yy+28);g.stroke()}
@@ -283,7 +291,7 @@ window.render=function(t){g.clearRect(0,0,W,H);hideProps();
   else if(t<C.and){// S4: comparison
     clear3d();flash(t,C.thats,0.15);const k=easeOut(seg(t,C.thats+0.2,C.cmpWord+0.3));CMP[CFG.cmp](t,k);
     g.save();const s=backOut(seg(t,C.thats,C.thats+0.35));g.translate(W/2,175);g.scale(s,s);panel(0,0,960,150);{g.font='900 78px Inter';const fs=Math.min(78,78*880/g.measureText(CFG.cmpTitle).width);txt(CFG.cmpTitle,0,0,fs,{stroke:0,fill:'#FFD23F'})};g.restore();
-    pill(CFG.cmpRef,W/2,1300,46,'#fff','#111',t,C.cmpWord,C.and);comic(CFG.cmpPop,['everest','pyramid','obelisk','sky','tower'].includes(CFG.cmp)?(CFG.cmp==='sky'?W*0.3:W*0.24):(CFG.cmpPop.length>6?W*0.62:W*0.74),CFG.cmp==='sky'?1010:CFG.cmp==='tower'?700:['everest','pyramid','obelisk'].includes(CFG.cmp)?520:470,CFG.cmpPop.length>6?78:96,t,C.cmpWord+0.15,{life:1.2,rot:0.1,fill:'#fff'})}
+    pill(CFG.cmpRef,W/2,1300,46,'#fff','#111',t,C.cmpWord,C.and);comic(CFG.cmpPop,CFG.popX||(['everest','pyramid','obelisk','sky','tower'].includes(CFG.cmp)?(CFG.cmp==='sky'?W*0.3:W*0.24):(CFG.cmpPop.length>6?W*0.62:W*0.74)),CFG.popY||(CFG.cmp==='sky'?1010:CFG.cmp==='tower'?700:['everest','pyramid','obelisk'].includes(CFG.cmp)?520:470),CFG.cmpPop.length>6?78:96,t,C.cmpWord+0.15,{life:1.2,rot:0.1,fill:'#fff'})}
   else if(t<C.s6){// S5: globe + % bar
     clear3d();setBG('space');flash(t,C.and,0.15);globe(t,1,seg(t,C.pctWord,C.pctWord+1.4));
     const a=easeOut(seg(t,C.pctWord,C.pctWord+0.3));g.save();g.globalAlpha=a;const s=backOut(seg(t,C.pctWord,C.pctWord+0.35));g.translate(W/2,250);g.scale(s,s);panel(0,0,700,170,'rgba(10,12,25,0.88)','#FFD23F');txt(CFG.pctText,0,-14,104,{stroke:0,fill:'#FFD23F'});txt('OF THE WAY AROUND',0,58,36,{stroke:0});g.restore();
