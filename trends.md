@@ -153,7 +153,7 @@ Format: question — category (#topic) — science hook.
 2. ✅ **How tall would a stack of every GTA 6 copy sold in week one be?** — pop culture + GTA 6 / money (#gta6)
    - About 53M copies (analyst estimate) × a ~1.2 cm game case ≈ 600+ km. That's higher than the ISS (~400 km). Say "if every copy were a disc".
    - Add the money: ~$4.7B as cash stacks.
-3. **What happens to your body if you sleep 20 hours straight?** — body/everyday (#sleep, rides IShowSpeed's 55-hour GTA marathon)
+3. ✅ **What happens to your body if you sleep 20 hours straight?** — body/everyday (#sleep, rides IShowSpeed's 55-hour GTA marathon)
    - You can't "bank" lost sleep in one go.
    - Oversleeping causes sleep inertia (grogginess), headaches from caffeine withdrawal and dehydration, and a scrambled body clock.
    - Don't draw Speed; just say "a streamer stayed up 55 hours".
@@ -211,7 +211,7 @@ Format: question — category (#topic) — science hook.
     - Exposed seafloor with mountains taller than Everest (Mauna Kea from its base).
     - The water cycle stops, and the climate goes wild.
     - You could walk to the Mariana Trench.
-17. **What would happen if it snowed everywhere on Earth at once?** — what-if (#snow, Christmas season)
+17. ✅ **What would happen if it snowed everywhere on Earth at once?** — what-if (#snow, Christmas season)
     - Snow reflects ~80–90% of sunlight. Verify.
     - A white Earth could cool itself into a "snowball Earth", which really happened ~700M years ago.
 18. **What would happen if a tiny black hole passed right through Earth?** — what-if (#blackhole, rides the "Phoebe" primordial black hole news)
