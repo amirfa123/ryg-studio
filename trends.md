@@ -220,7 +220,7 @@ Format: question — category (#topic) — science hook.
     - Keep it Earth- and YOU-focused, and consider it for YouTube/FB rather than IG.
 
 ### Wildcard
-19. **What happens if you lick a frozen pole?** — wildcard/winter (#winter)
+19. ✅ **What happens if you lick a frozen pole?** — wildcard/winter (#winter)
     - Metal pulls heat out of your tongue so fast that the saliva freezes in a split second, gluing it on.
     - The fix: warm water, never pull.
 20. **What would happen if you lived to 194, like the world's oldest tortoise?** — wildcard/animals (#tortoise)
