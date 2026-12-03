@@ -221,7 +221,19 @@ function cmpTower(t,k){// vertical: simple original lattice tower (330 m); line 
   for(let i=0;i<5;i++){const tx=60+i*90+(i>1?560:0);if(tx>W-40)continue;g.fillStyle='#8A5A2B';g.fillRect(tx-6,y0-30,12,30);g.fillStyle='#2E9E5B';g.strokeStyle='#111';g.lineWidth=4;g.beginPath();g.arc(tx,y0-46,26,0,7);g.fill();g.stroke()}
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hT);g.lineTo(960,y0-hT);g.stroke();g.setLineDash([]);txt('TOP',cx+170,y0-hT-30,38,{sw:9});g.restore();
   climb(t,k,930,y0,hT,10)}
-const CMP={tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
+function cmpSkyscraper(t,k){// vertical: simple original stepped supertall (828 m); line = cmpFrac × building height (added Day 15)
+  setBG('linear-gradient(#FFB46B,#FFE6C2)');const y0=1250,hB=Math.min(820,880/Math.max(1,CFG.cmpFrac)),cx=460,bw=hB*0.2;g.save();
+  for(let i=0;i<5;i++){const cx2=120+i*230+20*Math.sin(t*0.3+i),cy2=340+hash(i*3)*160;g.fillStyle='rgba(255,255,255,0.8)';g.beginPath();g.ellipse(cx2,cy2,70,26,0,0,7);g.ellipse(cx2+40,cy2-14,46,22,0,0,7);g.fill()}
+  g.fillStyle='#E8C98E';g.fillRect(0,y0,W,H-y0);
+  for(let i=0;i<8;i++){const hx=40+i*125+(i>2&&i<5?220:0);if(hx>W-60)continue;const hh=50+hash(i*4.1)*90;g.fillStyle=['#B9C4D6','#9FAFC6','#C9D2E0'][i%3];g.strokeStyle='#111';g.lineWidth=4;g.fillRect(hx,y0-hh,70,hh);g.strokeRect(hx,y0-hh,70,hh)}
+  const tiers=[[0,1],[0.22,0.8],[0.42,0.6],[0.6,0.42],[0.74,0.26]];g.strokeStyle='#111';g.lineWidth=5;
+  tiers.forEach(([f,wf],i)=>{const top=i<tiers.length-1?tiers[i+1][0]:0.84;const w=bw*wf,yb=y0-hB*f,yt=y0-hB*top;g.fillStyle='#CFE3F2';g.fillRect(cx-w/2,yt,w,yb-yt);g.fillStyle='#A9C6DE';g.fillRect(cx,yt,w/2,yb-yt);g.strokeRect(cx-w/2,yt,w,yb-yt);
+    g.strokeStyle='rgba(40,70,110,0.35)';g.lineWidth=2;for(let yy=yb-10;yy>yt+4;yy-=14){g.beginPath();g.moveTo(cx-w/2+3,yy);g.lineTo(cx+w/2-3,yy);g.stroke()}g.strokeStyle='#111';g.lineWidth=5});
+  g.beginPath();g.moveTo(cx-bw*0.06,y0-hB*0.84);g.lineTo(cx,y0-hB);g.lineTo(cx+bw*0.06,y0-hB*0.84);g.closePath();g.fillStyle='#D8E6F0';g.fill();g.stroke();
+  g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
+  g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hB);g.lineTo(960,y0-hB);g.stroke();g.setLineDash([]);txt('TOP',cx+170,y0-hB-30,38,{sw:9});g.restore();
+  climb(t,k,930,y0,hB,10)}
+const CMP={skyscraper:cmpSkyscraper,tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
 // --- commenter name tags above the 3D line (this platform's commenters only) ---
 const _v3=new THREE.Vector3();
 function tagPill(s,x,y,fs,o={}){g.save();g.font=`800 ${fs}px Inter, NotoAr, NotoThai`;const w=g.measureText(s).width+fs*1.0,h=fs*1.6;
@@ -291,7 +303,7 @@ window.render=function(t){g.clearRect(0,0,W,H);hideProps();
   else if(t<C.and){// S4: comparison
     clear3d();flash(t,C.thats,0.15);const k=easeOut(seg(t,C.thats+0.2,C.cmpWord+0.3));CMP[CFG.cmp](t,k);
     g.save();const s=backOut(seg(t,C.thats,C.thats+0.35));g.translate(W/2,175);g.scale(s,s);panel(0,0,960,150);{g.font='900 78px Inter';const fs=Math.min(78,78*880/g.measureText(CFG.cmpTitle).width);txt(CFG.cmpTitle,0,0,fs,{stroke:0,fill:'#FFD23F'})};g.restore();
-    pill(CFG.cmpRef,W/2,1300,46,'#fff','#111',t,C.cmpWord,C.and);comic(CFG.cmpPop,CFG.popX||(['everest','pyramid','obelisk','sky','tower'].includes(CFG.cmp)?(CFG.cmp==='sky'?W*0.3:W*0.24):(CFG.cmpPop.length>6?W*0.62:W*0.74)),CFG.popY||(CFG.cmp==='sky'?1010:CFG.cmp==='tower'?700:['everest','pyramid','obelisk'].includes(CFG.cmp)?520:470),CFG.cmpPop.length>6?78:96,t,C.cmpWord+0.15,{life:1.2,rot:0.1,fill:'#fff'})}
+    pill(CFG.cmpRef,W/2,1300,46,'#fff','#111',t,C.cmpWord,C.and);comic(CFG.cmpPop,CFG.popX||(['everest','pyramid','obelisk','sky','tower','skyscraper'].includes(CFG.cmp)?(CFG.cmp==='sky'?W*0.3:W*0.24):(CFG.cmpPop.length>6?W*0.62:W*0.74)),CFG.popY||(CFG.cmp==='sky'?1010:CFG.cmp==='tower'?700:['everest','pyramid','obelisk','skyscraper'].includes(CFG.cmp)?520:470),CFG.cmpPop.length>6?78:96,t,C.cmpWord+0.15,{life:1.2,rot:0.1,fill:'#fff'})}
   else if(t<C.s6){// S5: globe + % bar
     clear3d();setBG('space');flash(t,C.and,0.15);globe(t,1,seg(t,C.pctWord,C.pctWord+1.4));
     const a=easeOut(seg(t,C.pctWord,C.pctWord+0.3));g.save();g.globalAlpha=a;const s=backOut(seg(t,C.pctWord,C.pctWord+0.35));g.translate(W/2,250);g.scale(s,s);panel(0,0,700,170,'rgba(10,12,25,0.88)','#FFD23F');txt(CFG.pctText,0,-14,104,{stroke:0,fill:'#FFD23F'});txt('OF THE WAY AROUND',0,58,36,{stroke:0});g.restore();

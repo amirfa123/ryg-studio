@@ -118,3 +118,8 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - New optional `cfg.popX` / `cfg.popY` to move the comparison pop word (FB used 640/430 so "WHOA!" clears the inset).
 - Comparisons: `everest` as Matterhorn ×2.89, `pyramid` ×223, `tower` (lattice) as Eiffel ×2.45 — render fine.
 - The speech generation result already includes per-word timings (`words`), used directly as words_raw.json.
+
+## Day 15 (2026-12-03)
+- New comparison: `skyscraper` (simple original stepped supertall + spire; cmpFrac = line/828 m) — pop word placed like the other vertical ones.
+- `sky` balloon works with cmpFrac < 1 (FB: ¾ of the highest skydive ~41.4 km).
+- Digit-word fix: don't apply it when the next word is a genuinely long word (e.g. "2 Aconcaguas") — only for the TTS lag after big numbers.
