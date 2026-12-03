@@ -157,7 +157,7 @@ Format: question — category (#topic) — science hook.
    - You can't "bank" lost sleep in one go.
    - Oversleeping causes sleep inertia (grogginess), headaches from caffeine withdrawal and dehydration, and a scrambled body clock.
    - Don't draw Speed; just say "a streamer stayed up 55 hours".
-4. **Could a real shield stop a bullet like Captain America's?** — pop culture (#avengers, Doomsday Dec 18)
+4. ✅ **Could a real shield stop a bullet like Captain America's?** — pop culture (#avengers, Doomsday Dec 18)
    - Real ballistic shields use layers of Kevlar or UHMWPE that catch and spread the bullet's energy.
    - But the recoil and impulse would still slam your arm. Verify the numbers.
    - Plain round shield with no star or stripes design.
