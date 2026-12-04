@@ -335,7 +335,8 @@
   "romzelectrician8264",
   "Tactoiz",
   "bananaut_YA",
-  "sarawalsh5315"
+  "sarawalsh5315",
+  "Naoya-Nay"
  ],
  "instagram": [
   "amii.ne_op",
@@ -442,7 +443,13 @@
   "g.s.t.n__flynem",
   "jimjim3844",
   "alimhanna3199",
-  "dw_vishnu"
+  "dw_vishnu",
+  "the_neigbhour_who_uses_wifi",
+  "1yungkio",
+  "suleoj9134",
+  "liebenberg_20000",
+  "cana.diancivilian",
+  "ky.0.alexx"
  ],
  "tiktok": [],
  "facebook": [],
@@ -458,6 +465,12 @@
    "handle": "2ndSTRONGEST_GOONER_IN_HISTORY",
    "date": "2026-12-02",
    "reason": "handle contains a word with an explicit sexual slang meaning ('gooner') - skipped to be safe"
+  },
+  {
+   "platform": "instagram",
+   "handle": "femboy_over_18",
+   "date": "2026-12-04",
+   "reason": "handle with sexual/adult connotation ('over_18') - skipped to be safe"
   }
  ],
  "_leaders": {
@@ -517,6 +530,11 @@
     "date": "2026-12-03",
     "handle": "bananaut_YA",
     "why": "first comment on Day 14 (jICNO6Qe-bY)"
+   },
+   {
+    "date": "2026-12-04",
+    "handle": "Naoya-Nay",
+    "why": "fallback: no comments on Day 15 (T7C5jmBIGzs); newest commenter, never led"
    }
   ],
   "instagram": [
@@ -574,6 +592,11 @@
     "date": "2026-12-03",
     "handle": "alimhanna3199",
     "why": "first comment on Day 14"
+   },
+   {
+    "date": "2026-12-04",
+    "handle": "1yungkio",
+    "why": "first comment on Day 15"
    }
   ],
   "tiktok": [],
@@ -914,7 +937,8 @@
    "romzelectrician8264",
    "Tactoiz",
    "bananaut_YA",
-   "sarawalsh5315"
+   "sarawalsh5315",
+   "Naoya-Nay"
   ],
   "instagram": [
    "juice_carter26",
@@ -1021,7 +1045,13 @@
    "g.s.t.n__flynem",
    "jimjim3844",
    "alimhanna3199",
-   "dw_vishnu"
+   "dw_vishnu",
+   "1yungkio",
+   "the_neigbhour_who_uses_wifi",
+   "suleoj9134",
+   "liebenberg_20000",
+   "cana.diancivilian",
+   "ky.0.alexx"
   ],
   "tiktok": [],
   "facebook": []
