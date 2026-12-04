@@ -178,7 +178,7 @@ Format: question — category (#topic) — science hook.
    - A crosswind pushes the ball sideways the whole time it's in the air.
    - A wet ball is heavier and slicker.
    - From 46 yards, a small push means missing the uprights (5.6 m apart).
-9. **What would happen if the NBA raised the rim to 12 feet?** — pop culture / what-if (#nba, NBA Cup quarterfinals Dec 4–5)
+9. ✅ **What would happen if the NBA raised the rim to 12 feet?** — pop culture / what-if (#nba, NBA Cup quarterfinals Dec 4–5)
    - Shots need a steeper arc and more speed, and dunks become almost impossible except for 7-footers like Wemby. Verify standing reaches.
    - Unnamed players, plain jerseys.
 10. **How hard can a footballer actually kick a ball?** — pop culture / sports (#football, Haaland vs Arsenal)
@@ -197,7 +197,7 @@ Format: question — category (#topic) — science hook.
 13. ✅ **Why do you get more static shocks in winter?** — body/everyday (#static)
     - Dry winter air lets charge build up on you (up to thousands of volts) instead of leaking away.
     - Touch a doorknob: zap. It's harmless because the current is tiny.
-14. **Why do your fingers go numb in the cold?** — body (#cold)
+14. ✅ **Why do your fingers go numb in the cold?** — body (#cold)
     - Your body narrows the blood vessels in your hands and feet to protect your core (vasoconstriction).
     - Cold nerves send signals more slowly.
     - Different from the shiver short: this one is about blood flow.
