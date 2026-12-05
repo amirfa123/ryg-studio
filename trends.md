@@ -167,7 +167,7 @@ Format: question — category (#topic) — science hook.
    - Burrowing through sand takes enormous force.
    - The real giant worms, Australia's giant earthworm, reach ~3 m. Verify.
    - Original worm design.
-6. **How long would it take to ride a horse across America, like in JoJo's Steel Ball Run?** — pop culture / anime (#jojo)
+6. ✅ **How long would it take to ride a horse across America, like in JoJo's Steel Ball Run?** — pop culture / anime (#jojo)
    - The story's race is ~6,000 km.
    - A horse can sustain roughly 40–80 km a day; endurance horses do 160 km in one day, but not every day. Verify.
    - That comes to months. Show it as a map with a moving "YOU" marker.
