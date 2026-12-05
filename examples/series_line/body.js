@@ -83,11 +83,11 @@ function cmpIsland(t,k){setBG('linear-gradient(#2E78C6,#1F5FA8)');g.save();g.fil
   const axis=[[540,1315],[600,1150],[660,990],[720,830],[780,670],[830,520],[860,380]];const q=dotsAlong(axis,CFG.cmpFrac*k,t,9);if(k>0.02)leader(q[0],q[1]-36,0.95)}
 // vertical helper: dots climb a column from base y0; object height hObj px; line = CFG.cmpFrac*hObj
 function climb(t,k,x,y0,hObj,r0=11){const q=dotsAlong([[x,y0],[x,y0-hObj*CFG.cmpFrac]],k,t,r0);if(k>0.02)leader(q[0],q[1]-40,1.0)}
-function cmpEverest(t,k){setBG('linear-gradient(#7EC8FF,#E3F4FF)');const y0=1250,hM=Math.min(820,880/CFG.cmpFrac),cx=430,pk=y0-hM;g.save();
-  g.fillStyle='#9AA7B8';g.beginPath();g.moveTo(-40,y0);g.lineTo(160,y0-hM*0.55);g.lineTo(260,y0-hM*0.42);g.lineTo(cx,pk);g.lineTo(600,y0-hM*0.5);g.lineTo(700,y0-hM*0.38);g.lineTo(880,y0);g.closePath();g.fill();g.strokeStyle='#111';g.lineWidth=7;g.stroke();
-  g.fillStyle='#7D8A9C';g.beginPath();g.moveTo(cx,pk);g.lineTo(600,y0-hM*0.5);g.lineTo(700,y0-hM*0.38);g.lineTo(880,y0);g.lineTo(520,y0);g.closePath();g.fill();
-  g.fillStyle='#fff';g.beginPath();g.moveTo(cx,pk);g.lineTo(cx-95,pk+hM*0.2);g.lineTo(cx-45,pk+hM*0.16);g.lineTo(cx-5,pk+hM*0.22);g.lineTo(cx+40,pk+hM*0.15);g.lineTo(cx+80,pk+hM*0.19);g.closePath();g.fill();g.stroke();
-  g.fillStyle='#5FB55A';g.fillRect(0,y0,W,H-y0);g.strokeStyle='#111';g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
+function cmpEverest(t,k){const MR=CFG.mars;setBG(MR?'linear-gradient(#E9A27A,#F6D3B5)':'linear-gradient(#7EC8FF,#E3F4FF)');const y0=1250,hM=Math.min(820,880/CFG.cmpFrac),cx=430,pk=y0-hM;g.save();
+  g.fillStyle=MR?'#B5603F':'#9AA7B8';g.beginPath();g.moveTo(-40,y0);g.lineTo(160,y0-hM*0.55);g.lineTo(260,y0-hM*0.42);g.lineTo(cx,pk);g.lineTo(600,y0-hM*0.5);g.lineTo(700,y0-hM*0.38);g.lineTo(880,y0);g.closePath();g.fill();g.strokeStyle='#111';g.lineWidth=7;g.stroke();
+  g.fillStyle=MR?'#8E4428':'#7D8A9C';g.beginPath();g.moveTo(cx,pk);g.lineTo(600,y0-hM*0.5);g.lineTo(700,y0-hM*0.38);g.lineTo(880,y0);g.lineTo(520,y0);g.closePath();g.fill();
+  if(!MR){g.fillStyle='#fff';g.beginPath();g.moveTo(cx,pk);g.lineTo(cx-95,pk+hM*0.2);g.lineTo(cx-45,pk+hM*0.16);g.lineTo(cx-5,pk+hM*0.22);g.lineTo(cx+40,pk+hM*0.15);g.lineTo(cx+80,pk+hM*0.19);g.closePath();g.fill();g.stroke();}
+  g.fillStyle=MR?'#C8724A':'#5FB55A';g.fillRect(0,y0,W,H-y0);g.strokeStyle='#111';g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,pk);g.lineTo(940,pk);g.stroke();g.setLineDash([]);txt('PEAK',cx+150,pk-30,38,{sw:9});g.restore();
   climb(t,k,900,y0,hM,10)}
 function cmpPyramid(t,k){setBG('linear-gradient(#FFB869,#FFE3B3)');const y0=1250,hP=Math.min(820,880/Math.max(1,CFG.cmpFrac)),cx=440,bw=hP*1.57;g.save();
@@ -138,7 +138,7 @@ function cmpTrench(t,k){// ocean cross-section; dots dive DOWN from the surface 
   const sx=180+30*Math.sin(t*0.8),sy=fl-80;g.fillStyle='#FFD23F';g.strokeStyle='#111';g.lineWidth=4;g.beginPath();g.ellipse(sx,sy,60,26,0,0,7);g.fill();g.stroke();g.fillRect(sx-12,sy-44,24,20);g.strokeRect(sx-12,sy-44,24,20);g.fillStyle='#9FE3FF';g.beginPath();g.arc(sx+24,sy,9,0,7);g.fill();g.stroke();
   for(let i=0;i<5;i++){const fx=(hash(i*5)*W+t*(40+i*10))%W,fy=y0+60+hash(i*9)*(fl-y0-120);g.fillStyle='#FF8A3D';g.beginPath();g.ellipse(fx,fy,16,9,0,0,7);g.fill();g.beginPath();g.moveTo(fx-14,fy);g.lineTo(fx-28,fy-9);g.lineTo(fx-28,fy+9);g.closePath();g.fill()}
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,bot);g.lineTo(960,bot);g.stroke();g.setLineDash([]);txt('DEEPEST POINT',cx+230,bot+44,36,{sw:9});
-  txt('SEA LEVEL',170,y0-34,34,{sw:8});g.restore();
+  txt(CFG.trSurf||'SEA LEVEL',CFG.trSurf?230:170,y0-34,34,{sw:8});g.restore();
   const q=dotsAlong([[900,y0],[900,y0+hT*CFG.cmpFrac]],k,t,10);if(k>0.02)leader(q[0],q[1]+52,1.0)}
 function busDraw(x,y,w){const h=w*0.36;g.save();g.translate(x,y);g.strokeStyle='#111';g.lineWidth=6;
   g.fillStyle='#FFC21A';rr(0,-h,w,h,20);g.fill();g.stroke();g.fillStyle='#FFC21A';rr(w-6,-h*0.55,w*0.1,h*0.55,10);g.fill();g.stroke();

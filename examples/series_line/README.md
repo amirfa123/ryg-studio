@@ -123,3 +123,8 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - New comparison: `skyscraper` (simple original stepped supertall + spire; cmpFrac = line/828 m) — pop word placed like the other vertical ones.
 - `sky` balloon works with cmpFrac < 1 (FB: ¾ of the highest skydive ~41.4 km).
 - Digit-word fix: don't apply it when the next word is a genuinely long word (e.g. "2 Aconcaguas") — only for the TTS lag after big numbers.
+
+## Day 17 (2026-12-05)
+- `everest` takes `mars:1` → reddish Mars sky/ground/mountain and no snow cap (used for Olympus Mons ×1.41).
+- `trench` takes `trSurf` (surface label, default 'SEA LEVEL') — used 'LAKE SURFACE' for Lake Baikal ×0.496.
+- `channel` with chL RUSSIA / chR ALASKA (Bering Strait ×0.157) renders fine.
