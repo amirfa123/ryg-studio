@@ -171,10 +171,10 @@ Format: question — category (#topic) — science hook.
    - The story's race is ~6,000 km.
    - A horse can sustain roughly 40–80 km a day; endurance horses do 160 km in one day, but not every day. Verify.
    - That comes to months. Show it as a map with a moving "YOU" marker.
-7. **What really happens to your body when you get splashed with ice-cold water, like in Ranma?** — body + anime (#ranma)
+7. ✅ **What really happens to your body when you get splashed with ice-cold water, like in Ranma?** — body + anime (#ranma)
    - The cold-shock response: an involuntary gasp, your heart rate spikes and you hyperventilate. That's why cold plunges are dangerous.
    - You don't turn into anything, sadly.
-8. **Why do NFL kickers miss in wind and rain?** — pop culture / sports (#nfl, Butker's 46-yard miss in Bills–Chiefs)
+8. ✅ **Why do NFL kickers miss in wind and rain?** — pop culture / sports (#nfl, Butker's 46-yard miss in Bills–Chiefs)
    - A crosswind pushes the ball sideways the whole time it's in the air.
    - A wet ball is heavier and slicker.
    - From 46 yards, a small push means missing the uprights (5.6 m apart).
