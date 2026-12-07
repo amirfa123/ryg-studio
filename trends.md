@@ -190,7 +190,7 @@ Format: question — category (#topic) — science hook.
 4. **How much electricity did 19 million people use watching Fortnite's finale?** — pop culture / gaming (#fortnite)
    - A console or gaming PC plus TV draws ~150–300 W each, so the total is several gigawatts, about a few nuclear power plants' worth for 10 minutes. Verify the per-device watts.
    - Mention it was a record event (Drake reveal). Don't draw Drake or Fortnite characters.
-5. **How tall would a wall need to be to stop real giants, like Fortnite's new wall and Attack on Titan?** — pop culture / what-if (#attackontitan)
+5. ✅ 2026-12-07 (as "Could a real giant climb over a wall, like in Attack on Titan?") **How tall would a wall need to be to stop real giants, like Fortnite's new wall and Attack on Titan?** — pop culture / what-if (#attackontitan)
    - The anime's walls are ~50 m; the Great Wall is mostly ~6–8 m. Verify both.
    - Square-cube law: a 15 m giant would weigh ~3,400× a human, so it might not even be able to climb.
    - Original giant and wall only.
@@ -221,7 +221,7 @@ Format: question — category (#topic) — science hook.
     - Sleep beats an all-nighter (memory consolidates during sleep).
     - Prioritize the high-value topics.
     - Do it wrong first (all-nighter, energy drinks), then right.
-13. **What should you do if your car gets stuck in a snowstorm?** — useful scenario (#winter)
+13. ✅ 2026-12-07 **What should you do if your car gets stuck in a snowstorm?** — useful scenario (#winter)
     - Stay with the car. Keep the exhaust pipe clear of snow (carbon monoxide). Run the engine ~10 min an hour. Put up a bright flag and keep moving to stay warm. Check with NWS/Ready.gov.
 14. ✅ 2026-12-07 **What should you do if your friend is choking?** — useful scenario (#firstaid)
     - Ask "can you cough or speak?" Then call 911, give 5 back blows and 5 abdominal thrusts (Red Cross), and repeat.
@@ -233,7 +233,7 @@ Format: question — category (#topic) — science hook.
     - The wrong way is the funny bit. The right way: give it to staff or police; for a phone, wait for the owner to call, or use the emergency info on the lock screen.
 
 ### Body / everyday
-17. **Why does your brain love listening to the same song on repeat?** — body/everyday (#spotifywrapped)
+17. ✅ 2026-12-07 **Why does your brain love listening to the same song on repeat?** — body/everyday (#spotifywrapped)
     - The mere-exposure effect: dopamine release peaks right before a part you know is coming. Verify the study.
     - Not the earworm short; this one is about the replay loop.
 18. **Why does time feel like it slows down in a clutch moment?** — body/everyday (#football, Utah's 2-second walk-off)
