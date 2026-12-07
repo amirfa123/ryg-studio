@@ -254,7 +254,7 @@ Carryovers from last week that are still unused: tiny black hole through Earth (
 
 Facebook first. YouTube only with a huge hook and thumbnail.
 
-- **A. What if everyone on Earth did the same thing at once?** It builds on our 18.6k jump short. Chapters:
+- ✅ 2026-12-07 (long-form) **A. What if everyone on Earth did the same thing at once?** It builds on our 18.6k jump short. Chapters:
   1. Jump (recap).
   2. Scream.
   3. Flush.
