@@ -128,3 +128,6 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 - `everest` takes `mars:1` → reddish Mars sky/ground/mountain and no snow cap (used for Olympus Mons ×1.41).
 - `trench` takes `trSurf` (surface label, default 'SEA LEVEL') — used 'LAKE SURFACE' for Lake Baikal ×0.496.
 - `channel` with chL RUSSIA / chR ALASKA (Bering Strait ×0.157) renders fine.
+
+## Day 19 (2026-12-07)
+- New comparison: `hole` (ground cross-section, thin drilled shaft + simple original drill rig, "BOTTOM OF THE HOLE"; cmpFrac = line / 12,262 m for the Kola Superdeep Borehole). Dots run DOWN at x=900; scale capped so the line ends above the cmpRef pill (y 1300). Use `popX:680,popY:400` so the pop word sits in the sky next to the rig.

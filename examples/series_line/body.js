@@ -140,6 +140,20 @@ function cmpTrench(t,k){// ocean cross-section; dots dive DOWN from the surface 
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,bot);g.lineTo(960,bot);g.stroke();g.setLineDash([]);txt('DEEPEST POINT',cx+230,bot+44,36,{sw:9});
   txt(CFG.trSurf||'SEA LEVEL',CFG.trSurf?230:170,y0-34,34,{sw:8});g.restore();
   const q=dotsAlong([[900,y0],[900,y0+hT*CFG.cmpFrac]],k,t,10);if(k>0.02)leader(q[0],q[1]+52,1.0)}
+function cmpHole(t,k){// ground cross-section with the deepest drilled hole (Kola-type borehole); dots go DOWN (cmpFrac = line / hole depth)
+  const y0=490,hT=Math.min(620,680/Math.max(1,CFG.cmpFrac)),hx=430,bot=y0+hT;setBG('linear-gradient(#8FD3FF,#E3F5FF)');g.save();
+  const lg=g.createLinearGradient(0,y0,0,H);lg.addColorStop(0,'#8B6A45');lg.addColorStop(0.35,'#6E5236');lg.addColorStop(0.7,'#5A3F2B');lg.addColorStop(1,'#3B2618');g.fillStyle=lg;g.fillRect(0,y0,W,H-y0);
+  g.fillStyle='#6FBF5A';g.fillRect(0,y0-18,W,22);g.strokeStyle='#111';g.lineWidth=7;g.beginPath();g.moveTo(0,y0-18);g.lineTo(W,y0-18);g.stroke();
+  g.strokeStyle='rgba(0,0,0,0.22)';g.lineWidth=5;for(let i=1;i<7;i++){const yy=y0+i*150;g.beginPath();for(let x=0;x<=W;x+=30)g.lineTo(x,yy+10*Math.sin(x*0.012+i));g.stroke()}
+  g.fillStyle='rgba(0,0,0,0.18)';for(let i=0;i<16;i++){g.beginPath();g.ellipse(hash(i*3.3)*W,y0+60+hash(i*7.1)*(H-y0-80),14+hash(i)*24,7+hash(i*2)*7,0,0,7);g.fill()}
+  // the drilled hole: thin dark shaft
+  g.fillStyle='#120A05';g.fillRect(hx-9,y0-4,18,hT+4);g.strokeStyle='#FFD23F';g.lineWidth=3;g.strokeRect(hx-9,y0-4,18,hT+4);
+  // simple original drill rig on the surface
+  g.strokeStyle='#111';g.lineWidth=6;g.fillStyle='#E2483D';g.beginPath();g.moveTo(hx-70,y0-18);g.lineTo(hx,y0-200);g.lineTo(hx+70,y0-18);g.stroke();
+  g.beginPath();g.moveTo(hx-46,y0-80);g.lineTo(hx+46,y0-80);g.moveTo(hx-24,y0-140);g.lineTo(hx+24,y0-140);g.stroke();g.fillRect(hx-14,y0-216,28,22);g.strokeRect(hx-14,y0-216,28,22);
+  g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(hx,bot);g.lineTo(960,bot);g.stroke();g.setLineDash([]);txt("BOTTOM OF THE HOLE",hx+170,bot-30,34,{sw:9});
+  txt('GROUND',170,y0-60,34,{sw:8});g.restore();
+  const q=dotsAlong([[900,y0],[900,y0+hT*CFG.cmpFrac]],k,t,10);if(k>0.02)leader(q[0],q[1]+52,1.0)}
 function busDraw(x,y,w){const h=w*0.36;g.save();g.translate(x,y);g.strokeStyle='#111';g.lineWidth=6;
   g.fillStyle='#FFC21A';rr(0,-h,w,h,20);g.fill();g.stroke();g.fillStyle='#FFC21A';rr(w-6,-h*0.55,w*0.1,h*0.55,10);g.fill();g.stroke();
   g.fillStyle='#111';g.fillRect(4,-h*0.36,w+w*0.08,8);g.fillRect(4,-h*0.22,w+w*0.08,5);
@@ -233,7 +247,7 @@ function cmpSkyscraper(t,k){// vertical: simple original stepped supertall (828 
   g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hB);g.lineTo(960,y0-hB);g.stroke();g.setLineDash([]);txt('TOP',cx+170,y0-hB-30,38,{sw:9});g.restore();
   climb(t,k,930,y0,hB,10)}
-const CMP={skyscraper:cmpSkyscraper,tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
+const CMP={hole:cmpHole,skyscraper:cmpSkyscraper,tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
 // --- commenter name tags above the 3D line (this platform's commenters only) ---
 const _v3=new THREE.Vector3();
 function tagPill(s,x,y,fs,o={}){g.save();g.font=`800 ${fs}px Inter, NotoAr, NotoThai`;const w=g.measureText(s).width+fs*1.0,h=fs*1.6;
