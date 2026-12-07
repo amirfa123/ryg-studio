@@ -175,7 +175,7 @@ There's no sign of recovery. **Owner: TikTok Studio → check "ineligible for Fo
 Format: question — category (#topic) — science hook.
 
 ### Crazy "what would happen if…": the "everyone on Earth" family (our 18.6k format)
-1. **Could every person on Earth fit inside one city?** — crazy what-if (#earth)
+1. ✅ 2026-12-07 **Could every person on Earth fit inside one city?** — crazy what-if (#earth)
    - ~8.2 billion people at ~0.25 m² each (shoulder to shoulder) ≈ ~2,000 km², roughly the size of one big metro area. Verify the area and the city comparison.
    - Then the twist: where do you put the bathrooms?
 2. **What would happen if everyone on Earth screamed at the same time?** — crazy what-if (#sound)
@@ -204,7 +204,7 @@ Format: question — category (#topic) — science hook.
    - In extreme heat you can sweat ~1–1.5 L an hour, and losing ~10% of body water is a medical emergency. Verify.
    - Realistically you'd last a day or two with no water.
    - Original desert, no Dune designs.
-9. **Could you ever block a Wembanyama shot?** — pop culture / NBA (#nba, Wemby 40 pts vs Flagg)
+9. ✅ 2026-12-07 **Could you ever block a Wembanyama shot?** — pop culture / NBA (#nba, Wemby 40 pts vs Flagg)
    - He's ~7'4" (2.24 m) with an ~8-ft wingspan, a standing reach near ~9'9", roughly a hand below the rim. Verify all three.
    - Your reach is ~7'6" plus a ~16–20 in vertical, so you'd lose by about a foot.
    - Unnamed player in a plain jersey.
@@ -223,7 +223,7 @@ Format: question — category (#topic) — science hook.
     - Do it wrong first (all-nighter, energy drinks), then right.
 13. **What should you do if your car gets stuck in a snowstorm?** — useful scenario (#winter)
     - Stay with the car. Keep the exhaust pipe clear of snow (carbon monoxide). Run the engine ~10 min an hour. Put up a bright flag and keep moving to stay warm. Check with NWS/Ready.gov.
-14. **What should you do if your friend is choking?** — useful scenario (#firstaid)
+14. ✅ 2026-12-07 **What should you do if your friend is choking?** — useful scenario (#firstaid)
     - Ask "can you cough or speak?" Then call 911, give 5 back blows and 5 abdominal thrusts (Red Cross), and repeat.
     - Never do blind finger sweeps.
 15. **What should you do if someone is following you?** — useful scenario (#safety)
