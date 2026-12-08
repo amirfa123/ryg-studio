@@ -197,7 +197,7 @@ Format: question — category (#topic) — science hook.
 6. **Is it possible to rewind time, like in Fortnite's finale?** — pop culture / what-if (#fortnite)
    - Physics laws mostly work both ways, but entropy (eggs don't unscramble) gives time a one-way arrow.
    - Real "time travel": GPS clocks run ~38 µs/day fast compared with Earth's surface because of relativity. Verify.
-7. **Could a real person fly with an Iron Man-style jet suit?** — pop culture (#avengers, Doomsday Dec 18)
+7. ✅ 2026-12-08 **Could a real person fly with an Iron Man-style jet suit?** — pop culture (#avengers, Doomsday Dec 18)
    - Real jet suits exist: 5 small jet engines, ~1,000+ hp, a speed record ~136 km/h, only a few minutes of fuel. Verify.
    - Original suit, no Marvel design.
 8. **How long could you survive in Dune's desert without a stillsuit?** — pop culture + body (#dune, Dec 18)
@@ -216,7 +216,7 @@ Format: question — category (#topic) — science hook.
     - People have survived weeks without food, but only with water. Verify.
 
 ### Useful scenarios (finals and winter season)
-12. **What should you do if you forgot to study and the test is tomorrow?** — useful scenario (#finals)
+12. ✅ 2026-12-08 **What should you do if you forgot to study and the test is tomorrow?** — useful scenario (#finals)
     - Active recall and self-testing beat rereading.
     - Sleep beats an all-nighter (memory consolidates during sleep).
     - Prioritize the high-value topics.
@@ -236,7 +236,7 @@ Format: question — category (#topic) — science hook.
 17. ✅ 2026-12-07 **Why does your brain love listening to the same song on repeat?** — body/everyday (#spotifywrapped)
     - The mere-exposure effect: dopamine release peaks right before a part you know is coming. Verify the study.
     - Not the earworm short; this one is about the replay loop.
-18. **Why does time feel like it slows down in a clutch moment?** — body/everyday (#football, Utah's 2-second walk-off)
+18. ✅ 2026-12-08 (as "Why does time feel slower in a clutch moment?") **Why does time feel like it slows down in a clutch moment?** — body/everyday (#football, Utah's 2-second walk-off)
     - The adrenaline and fear response. Research suggests your brain records denser memories, so it *feels* slower when you look back. Verify (e.g. the free-fall experiment).
 
 ### Wildcard
