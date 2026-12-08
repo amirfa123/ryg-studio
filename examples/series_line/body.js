@@ -247,7 +247,20 @@ function cmpSkyscraper(t,k){// vertical: simple original stepped supertall (828 
   g.beginPath();g.moveTo(0,y0);g.lineTo(W,y0);g.stroke();
   g.setLineDash([16,12]);g.strokeStyle='rgba(255,255,255,0.95)';g.lineWidth=5;g.beginPath();g.moveTo(cx,y0-hB);g.lineTo(960,y0-hB);g.stroke();g.setLineDash([]);txt('TOP',cx+170,y0-hB-30,38,{sw:9});g.restore();
   climb(t,k,930,y0,hB,10)}
-const CMP={hole:cmpHole,skyscraper:cmpSkyscraper,tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
+function cmpStrait(t,k){// (Day 20) a strait seen from above, measured along its LENGTH: sea at top → sea at bottom, land both sides; line = cmpFrac × strait length
+  setBG('linear-gradient(#2E86D6,#1D63AE)');g.save();const top=400,bot=1120,hw=48;
+  const C0=[[540,top],[500,520],[575,640],[515,760],[585,880],[525,1000],[560,bot]];
+  g.strokeStyle='rgba(255,255,255,0.25)';g.lineWidth=4;for(let i=0;i<5;i++){const o=(t*40+i*37)%120;g.beginPath();g.moveTo(200+o,300+i*20);g.lineTo(250+o,300+i*20);g.moveTo(700-o,1170+i*22);g.lineTo(750-o,1170+i*22);g.stroke()}
+  const land=(side,c)=>{g.fillStyle=c;g.beginPath();const ex=side<0?-40:W+40;g.moveTo(ex,top-30);C0.forEach(([x,y],i)=>{const yy=i===0?top-30:i===C0.length-1?bot+30:y;g.lineTo(x+side*hw+(i===0||i===C0.length-1?side*40:0),yy)});g.lineTo(ex,bot+30);g.closePath();g.fill();g.strokeStyle='#111';g.lineWidth=7;g.stroke()};
+  land(-1,'#6FBF5A');land(1,'#E6D58F');
+  txt(CFG.chT||'BLACK SEA',W/2,340,44,{sw:9});txt(CFG.chB||'SEA OF MARMARA',W/2,1200,40,{sw:9});
+  g.save();g.translate(150,760);g.rotate(-PI/2);txt(CFG.chL||'EUROPE',0,0,40,{sw:9});g.restore();g.save();g.translate(930,760);g.rotate(PI/2);txt(CFG.chR||'ASIA',0,0,40,{sw:9});g.restore();
+  // little original ferry crossing
+  const fy=700+((t*25)%160),fx=545;g.fillStyle='#fff';g.strokeStyle='#111';g.lineWidth=4;g.beginPath();g.moveTo(fx-22,fy-30);g.lineTo(fx-22,fy+30);g.lineTo(fx,fy+40);g.lineTo(fx+22,fy+30);g.lineTo(fx+22,fy-30);g.closePath();g.fill();g.stroke();
+  g.restore();
+  const ext=[...C0,[560,bot+170]];const Lm=C0.slice(1).reduce((a,p,i)=>a+Math.hypot(p[0]-C0[i][0],p[1]-C0[i][1]),0),Lt=Lm+170;
+  const q=dotsAlong(ext,k*Math.min(CFG.cmpFrac,1.2)*Lm/Lt,t,11);if(k>0.02)leader(q[0]+10,q[1]-44,1.0)}
+const CMP={strait:cmpStrait,hole:cmpHole,skyscraper:cmpSkyscraper,tennis:cmpTennis,field:cmpField,marathon:cmpMarathon,island:cmpIsland,everest:cmpEverest,pyramid:cmpPyramid,channel:cmpChannel,whale:cmpWhale,trench:cmpTrench,bus:cmpBus,obelisk:cmpObelisk,sky:cmpSky,bowling:cmpBowling,tower:cmpTower};
 // --- commenter name tags above the 3D line (this platform's commenters only) ---
 const _v3=new THREE.Vector3();
 function tagPill(s,x,y,fs,o={}){g.save();g.font=`800 ${fs}px Inter, NotoAr, NotoThai`;const w=g.measureText(s).width+fs*1.0,h=fs*1.6;

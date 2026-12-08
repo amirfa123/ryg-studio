@@ -131,3 +131,7 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 
 ## Day 19 (2026-12-07)
 - New comparison: `hole` (ground cross-section, thin drilled shaft + simple original drill rig, "BOTTOM OF THE HOLE"; cmpFrac = line / 12,262 m for the Kola Superdeep Borehole). Dots run DOWN at x=900; scale capped so the line ends above the cmpRef pill (y 1300). Use `popX:680,popY:400` so the pop word sits in the sky next to the rig.
+
+## Day 20 (2026-12-08)
+- New comparison: `strait` (a strait seen from above, measured along its LENGTH: sea at top → sea at bottom, land on both sides, little ferry; `chT`/`chB` sea labels (default BLACK SEA / SEA OF MARMARA), `chL`/`chR` land labels (default EUROPE / ASIA); cmpFrac = line / strait length, up to 1.2 runs past the end). Used for the Bosphorus ×1.03 with `popX:800,popY:520`. (`channel` = crossing a strait's WIDTH.)
+- `trench` as Puerto Rico Trench ×1.545 and `skyscraper` as Burj Khalifa ×1.002 render fine.
