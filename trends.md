@@ -226,7 +226,7 @@ Format: question — category (#topic) — science hook.
 14. ✅ 2026-12-07 **What should you do if your friend is choking?** — useful scenario (#firstaid)
     - Ask "can you cough or speak?" Then call 911, give 5 back blows and 5 abdominal thrusts (Red Cross), and repeat.
     - Never do blind finger sweeps.
-15. **What should you do if someone is following you?** — useful scenario (#safety)
+15. ✅ 2026-12-08 **What should you do if someone is following you?** — useful scenario (#safety)
     - Change direction or cross the street to confirm. Head to a busy, lit place or a store. Call 911 if you feel in danger. Don't go home if they could follow you there.
     - Fact-check against police safety guides.
 16. **What should you do if you find a stranger's phone or wallet?** — useful scenario / comedy (#lostandfound)
@@ -244,7 +244,7 @@ Format: question — category (#topic) — science hook.
     - Water bears dry into a "tun" and survive vacuum, radiation and −270 °C for short periods.
     - The new study says ~1,000 years on Mars. Verify.
     - Keep the focus on the tiny animal, Earth-side.
-20. **Why do reindeer eyes change color in winter?** — wildcard/animals (#reindeer, Christmas)
+20. ✅ 2026-12-08 (as "Why do reindeer eyes turn blue in winter?") **Why do reindeer eyes change color in winter?** — wildcard/animals (#reindeer, Christmas)
     - The reflective layer behind their eyes turns from gold in summer to blue in winter to catch more light in the dark Arctic. Verify.
     - A real Christmas fact almost nobody knows.
 
