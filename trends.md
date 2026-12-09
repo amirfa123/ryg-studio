@@ -211,7 +211,7 @@ Format: question — category (#topic) — science hook.
 10. ✅ 2026-12-09 (as "What actually happens to your body when you get frostbite?", no Minecraft tie-in) **What actually happens to your body when you get frostbite, like Minecraft's new Frost Zombies?** — body + gaming (#minecraft, 26.4 winter drop Dec 8)
     - Ice crystals form in the skin, blood vessels clamp shut, and the stages run frostnip → superficial → deep. The fix is slow warm water, never rubbing.
     - Different angle from numb fingers: this one is tissue freezing.
-11. **How long can a human actually go without food, like a Hunger Games tribute?** — pop culture + body (#hungergames, #1 at the box office)
+11. ✅ 2026-12-09 (as "How long could you survive without food, like a Hunger Games tribute?") **How long can a human actually go without food, like a Hunger Games tribute?** — pop culture + body (#hungergames, #1 at the box office)
     - The rule of threes. The body burns glycogen first, then fat, then muscle.
     - People have survived weeks without food, but only with water. Verify.
 
