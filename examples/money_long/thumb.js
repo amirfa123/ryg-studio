@@ -1,0 +1,10 @@
+const T0=0,TT=1;
+window.render=function(t){mbase();guy.outfit({chain:1});
+  showCash(1,-1.6,-1.55,-1.2,1.3);const S=scene('stage');putGuy(S.S,0.75,-1.55,0,-0.3);setBG('repeating-conic-gradient(from 0deg at 70% 45%,rgba(255,255,255,0.16) 0deg 10deg,rgba(255,255,255,0) 10deg 20deg),radial-gradient(circle at 70% 45%,#9DFF6B 0%,#2FA85A 45%,#0B3D22 100%)');
+  guy.pose({...guy.life(0),blink:false,expr:'shocked',mouth:'o',mouthSize:1.4,wide:true,armL:[1.3,0.8],armR:[1.3,-0.8],bendL:1.8,bendR:1.8,curlL:0.1,curlR:0.1});
+  S.shot([0.2,0.55,3.0],[0.45,0.35,0]);
+  for(let i=0;i<16;i++)if(i!==5&&i!==9)bill2D(hash(i*3.1)*W,hash(i*7.7)*H,0.5+hash(i)*0.4,hash(i*2)*3);
+  g.save();g.translate(W*0.26,H*0.33);g.rotate(-0.07);txt('$1M',0,0,330,{fill:'#5BE37A',sw:50,stroke:'#0A1A0E'});g.restore();
+  g.save();g.translate(W*0.26,H*0.68);g.rotate(-0.07);g.fillStyle='#FFD23F';rr(-400,-115,800,230,44);g.fill();g.strokeStyle='#111';g.lineWidth=16;g.stroke();txt('FOR ALL?!',0,8,150,{fill:'#111',stroke:0});g.restore();
+  sandwich2D(W*0.86,H*0.8,0.9);priceTag(W*0.84,H*0.6,0.9,'$1,000,000',RED,0.08);
+  };
