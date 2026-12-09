@@ -187,7 +187,7 @@ Format: question — category (#topic) — science hook.
    - Comedy gold with real plumbing physics.
 
 ### Pop culture / trending
-4. **How much electricity did 19 million people use watching Fortnite's finale?** — pop culture / gaming (#fortnite)
+4. ✅ 2026-12-09 **How much electricity did 19 million people use watching Fortnite's finale?** — pop culture / gaming (#fortnite)
    - A console or gaming PC plus TV draws ~150–300 W each, so the total is several gigawatts, about a few nuclear power plants' worth for 10 minutes. Verify the per-device watts.
    - Mention it was a record event (Drake reveal). Don't draw Drake or Fortnite characters.
 5. ✅ 2026-12-07 (as "Could a real giant climb over a wall, like in Attack on Titan?") **How tall would a wall need to be to stop real giants, like Fortnite's new wall and Attack on Titan?** — pop culture / what-if (#attackontitan)
@@ -208,7 +208,7 @@ Format: question — category (#topic) — science hook.
    - He's ~7'4" (2.24 m) with an ~8-ft wingspan, a standing reach near ~9'9", roughly a hand below the rim. Verify all three.
    - Your reach is ~7'6" plus a ~16–20 in vertical, so you'd lose by about a foot.
    - Unnamed player in a plain jersey.
-10. **What actually happens to your body when you get frostbite, like Minecraft's new Frost Zombies?** — body + gaming (#minecraft, 26.4 winter drop Dec 8)
+10. ✅ 2026-12-09 (as "What actually happens to your body when you get frostbite?", no Minecraft tie-in) **What actually happens to your body when you get frostbite, like Minecraft's new Frost Zombies?** — body + gaming (#minecraft, 26.4 winter drop Dec 8)
     - Ice crystals form in the skin, blood vessels clamp shut, and the stages run frostnip → superficial → deep. The fix is slow warm water, never rubbing.
     - Different angle from numb fingers: this one is tissue freezing.
 11. **How long can a human actually go without food, like a Hunger Games tribute?** — pop culture + body (#hungergames, #1 at the box office)
@@ -229,7 +229,7 @@ Format: question — category (#topic) — science hook.
 15. ✅ 2026-12-08 **What should you do if someone is following you?** — useful scenario (#safety)
     - Change direction or cross the street to confirm. Head to a busy, lit place or a store. Call 911 if you feel in danger. Don't go home if they could follow you there.
     - Fact-check against police safety guides.
-16. **What should you do if you find a stranger's phone or wallet?** — useful scenario / comedy (#lostandfound)
+16. ✅ 2026-12-09 (wallet) **What should you do if you find a stranger's phone or wallet?** — useful scenario / comedy (#lostandfound)
     - The wrong way is the funny bit. The right way: give it to staff or police; for a phone, wait for the owner to call, or use the emergency info on the lock screen.
 
 ### Body / everyday
