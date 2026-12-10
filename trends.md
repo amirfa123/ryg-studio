@@ -200,7 +200,7 @@ Format: question — category (#topic) — science hook.
 7. ✅ 2026-12-08 **Could a real person fly with an Iron Man-style jet suit?** — pop culture (#avengers, Doomsday Dec 18)
    - Real jet suits exist: 5 small jet engines, ~1,000+ hp, a speed record ~136 km/h, only a few minutes of fuel. Verify.
    - Original suit, no Marvel design.
-8. **How long could you survive in Dune's desert without a stillsuit?** — pop culture + body (#dune, Dec 18)
+8. ✅ 2026-12-10 (as "How long could you survive in Dune's desert without a stillsuit?") **How long could you survive in Dune's desert without a stillsuit?** — pop culture + body (#dune, Dec 18)
    - In extreme heat you can sweat ~1–1.5 L an hour, and losing ~10% of body water is a medical emergency. Verify.
    - Realistically you'd last a day or two with no water.
    - Original desert, no Dune designs.
@@ -240,7 +240,7 @@ Format: question — category (#topic) — science hook.
     - The adrenaline and fear response. Research suggests your brain records denser memories, so it *feels* slower when you look back. Verify (e.g. the free-fall experiment).
 
 ### Wildcard
-19. **Could a tardigrade really survive on Mars?** — wildcard/animals (#tardigrade, Dec 3 study)
+19. ✅ 2026-12-10 (as "Could a tiny tardigrade really survive on Mars?") **Could a tardigrade really survive on Mars?** — wildcard/animals (#tardigrade, Dec 3 study)
     - Water bears dry into a "tun" and survive vacuum, radiation and −270 °C for short periods.
     - The new study says ~1,000 years on Mars. Verify.
     - Keep the focus on the tiny animal, Earth-side.
