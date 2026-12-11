@@ -1,0 +1,9 @@
+const T0=0,TT=1;
+window.render=function(t){mbase();guy.outfit({headphones:1});const S=scene('stage');putGuy(S.S,0.75,-1.55,0,-0.3);setBG('repeating-conic-gradient(from 0deg at 70% 45%,rgba(255,255,255,0.14) 0deg 10deg,rgba(255,255,255,0) 10deg 20deg),radial-gradient(circle at 70% 45%,#FF6B6B 0%,#C21E3A 45%,#3A0610 100%)');
+  guy.pose({...guy.life(0),blink:false,expr:'shocked',mouth:'o',mouthSize:1.4,wide:true,armL:[1.3,0.8],armR:[1.3,-0.8],bendL:1.8,bendR:1.8,curlL:0.1,curlR:0.1});
+  S.shot([0.2,0.55,3.0],[0.45,0.35,0]);
+  bigPhone(W*0.86,H*0.68,0.55,0.18,()=>scrNoNet(0));
+  g.save();g.translate(W*0.27,H*0.3);g.rotate(-0.06);txt('NO',0,-60,200,{fill:'#fff',sw:36,stroke:'#111'});g.restore();
+  wifi2D(W*0.27,H*0.5,1.35,3,'#fff',1,0);
+  g.save();g.translate(W*0.26,H*0.8);g.rotate(-0.06);g.fillStyle='#FFD23F';rr(-400,-105,800,210,44);g.fill();g.strokeStyle='#111';g.lineWidth=16;g.stroke();txt('7 DAYS?!',0,8,150,{fill:'#111',stroke:0});g.restore();
+};
