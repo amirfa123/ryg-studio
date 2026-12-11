@@ -194,7 +194,7 @@ Format: question — category (#topic) — science hook.
    - The anime's walls are ~50 m; the Great Wall is mostly ~6–8 m. Verify both.
    - Square-cube law: a 15 m giant would weigh ~3,400× a human, so it might not even be able to climb.
    - Original giant and wall only.
-6. **Is it possible to rewind time, like in Fortnite's finale?** — pop culture / what-if (#fortnite)
+6. ✅ 2026-12-11 **Is it possible to rewind time, like in Fortnite's finale?** — pop culture / what-if (#fortnite)
    - Physics laws mostly work both ways, but entropy (eggs don't unscramble) gives time a one-way arrow.
    - Real "time travel": GPS clocks run ~38 µs/day fast compared with Earth's surface because of relativity. Verify.
 7. ✅ 2026-12-08 **Could a real person fly with an Iron Man-style jet suit?** — pop culture (#avengers, Doomsday Dec 18)
