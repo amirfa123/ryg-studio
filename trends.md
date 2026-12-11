@@ -178,7 +178,7 @@ Format: question — category (#topic) — science hook.
 1. ✅ 2026-12-07 **Could every person on Earth fit inside one city?** — crazy what-if (#earth)
    - ~8.2 billion people at ~0.25 m² each (shoulder to shoulder) ≈ ~2,000 km², roughly the size of one big metro area. Verify the area and the city comparison.
    - Then the twist: where do you put the bathrooms?
-2. **What would happen if everyone on Earth screamed at the same time?** — crazy what-if (#sound)
+2. ✅ 2026-12-11 **What would happen if everyone on Earth screamed at the same time?** — crazy what-if (#sound)
    - Sound spreads out and fades fast, and decibels add up logarithmically, not like normal numbers, so 8 billion screams spread around the planet don't make one planet-breaking blast. Verify the numbers.
    - Next to you it's just a loud crowd.
    - Funny, loud and very visual.
