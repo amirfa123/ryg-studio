@@ -182,7 +182,7 @@ Format: question — category (#topic) — science hook.
    - Sound spreads out and fades fast, and decibels add up logarithmically, not like normal numbers, so 8 billion screams spread around the planet don't make one planet-breaking blast. Verify the numbers.
    - Next to you it's just a loud crowd.
    - Funny, loud and very visual.
-3. **What would happen if everyone on Earth flushed the toilet at once?** — crazy what-if (#water)
+3. ✅ 2026-12-13 **What would happen if everyone on Earth flushed the toilet at once?** — crazy what-if (#water)
    - Pipes and treatment plants are sized for normal peak flow, not everyone at once (verify a real example of a "TV break flush" surge).
    - Comedy gold with real plumbing physics.
 
