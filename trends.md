@@ -264,7 +264,7 @@ Facebook first. YouTube only with a huge hook and thumbnail.
   7. Verdict.
 
   Thumbnail: a sea of tiny yellow people plus "8 BILLION AT ONCE?!".
-- **B. Could real superheroes exist? The science of Avengers: Doomsday** (post Dec 15–18). Chapters:
+- ✅ 2026-12-13 (long-form, as "Every Superpower Would Actually Wreck You") **B. Could real superheroes exist? The science of Avengers: Doomsday** (post Dec 15–18). Chapters:
   1. Super strength (the square-cube law).
   2. A bulletproof shield (we did a short; recap it).
   3. Jet suits.
