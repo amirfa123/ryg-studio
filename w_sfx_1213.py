@@ -1,0 +1,57 @@
+import sys;sys.path.insert(0,'.')
+from sfxlib import *
+def thud():x=tt(0.4);return (lp(nz(0.4),6)*1.2+np.sin(2*np.pi*70*x))*env(0.4,0.001,14)
+def tap():x=tt(0.08);return lp(nz(0.08),20)*env(0.08,0.0005,60)
+def chop():x=tt(0.12);return (lp(nz(0.12),30)*0.8+np.sin(2*np.pi*180*x)*0.6)*env(0.12,0.0005,45)
+def water(d=2.0):x=tt(d);return lp(nz(d),35)*(0.7+0.3*np.sin(2*np.pi*7*x))*np.minimum(1,x/0.1)*np.minimum(1,(d-x)/0.2)
+def splash():x=tt(0.6);return lp(nz(0.6),20)*env(0.6,0.01,7)
+def stroke():x=tt(0.35);return lp(nz(0.35),14)*np.sin(np.pi*x/0.35)**2
+def zapf(d=0.6):x=tt(d);f=900+600*np.sign(np.sin(2*np.pi*23*x));return (np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*0.3+lp(nz(d),40)*0.6)*np.minimum(1,x/0.01)*np.minimum(1,(d-x)/0.1)
+def tick():x=tt(0.05);return np.sin(2*np.pi*2400*x)*env(0.05,0.0005,80)
+def siren(d=1.2):x=tt(d);f=700+250*np.sin(2*np.pi*1.6*x);return np.sin(2*np.pi*np.cumsum(f)/SR)*0.5*np.minimum(1,x/0.05)*np.minimum(1,(d-x)/0.1)
+def roar(d=1.4):x=tt(d);return lp(nz(d),10)*np.minimum(1,x/0.6)*np.minimum(1,(d-x)/0.05)
+def crackle(d=1.0):x=tt(d);return nz(d)*(np.random.RandomState(3).rand(len(x))>0.985)*0.9
+def chime():return ding(1568,0.6)
+w=sys.argv[1]
+if w=='cut':
+    T=18.9;m=Mix(T,1213);C=[2.79,4.09,5.36,8.72,11.93,14.26,17.2]
+    for c in C:m.put(whoosh(0.5),c-0.08,0.3)
+    for k in [0.05,0.3,0.55]:m.put(chop(),k,0.12)
+    m.put(recordscratch(),0.75,0.12);m.put(bonk(),0.85,0.08);m.put(dundun(),1.2,0.08)
+    for k in np.arange(2.85,4.05,0.22):m.put(tap(),k,0.07)
+    m.put(airhorn(0.5),3.0,0.05);m.put(sadtrombone(),3.75,0.07)
+    for k in [4.35,4.85]:m.put(slide(500,900,0.2),k,0.05)
+    m.put(bruhnote(),4.9,0.08)
+    m.put(squish(0.4),5.5,0.08);m.put(slidewhistle(True,0.6),6.25,0.06);m.put(ding(1318,0.5),6.6,0.05)
+    m.put(water(3.1),8.75,0.12);m.put(bloop(),9.0,0.06);m.put(pop(800),10.05,0.08);m.put(bonk(),10.5,0.08)
+    m.put(pop(700),12.05,0.08);m.put(pop(900),12.7,0.08);m.put(shimmer(0.8),12.9,0.05);m.put(chime(),13.2,0.06);m.put(ooh(),13.4,0.05)
+    m.put(siren(1.6),14.3,0.05);m.put(vineboom(),14.3,0.25);m.put(pop(1000),16.05,0.08);m.put(ding(1046,0.6),16.1,0.05)
+    m.put(chop(),18.6,0.1)
+    m.save('w_cut/sfx.wav')
+if w=='swim':
+    T=17.75;m=Mix(T,1214);C=[3.45,6.95,10.75,13.85,16.05]
+    for c in C:m.put(whoosh(0.5),c-0.08,0.3)
+    m.put(wind(17.7),0,0.04)
+    for k in np.arange(0.0,T,0.6):m.put(stroke(),k,0.07)
+    m.put(splash(),0.3,0.08);m.put(airhorn(0.5),2.0,0.05)
+    for k in np.arange(3.9,6.5,0.18):m.put(tick(),k,0.05)
+    m.put(vineboom(),6.45,0.22)
+    m.put(ding(1318,0.6),7.3,0.05);m.put(slide(300,1100,1.2),7.4,0.04);m.put(dundun(),8.8,0.08);m.put(ooh(),9.2,0.05)
+    for k in np.arange(10.85,13.5,0.12):m.put(tick(),k,0.04)
+    m.put(bruhnote(),12.6,0.08);m.put(recordscratch(),13.0,0.08)
+    m.put(zapf(0.5),14.75,0.06);m.put(bonk(),14.8,0.08);m.put(zapf(0.5),15.25,0.05);m.put(sadtrombone(),15.3,0.06)
+    m.put(splash(),16.2,0.07)
+    m.save('w_swim/sfx.wav')
+if w=='star':
+    T=16.85;m=Mix(T,1215);C=[3.6,7.7,9.15,12.15,15.15]
+    for c in C:m.put(whoosh(0.5),c-0.08,0.3)
+    m.put(wind(16.8),0,0.04)
+    for k in [0.4,1.3,2.2,3.0,4.5,5.6,6.6]:m.put(slide(1800,900,0.3),k,0.03)
+    m.put(shimmer(0.8),0.6,0.05);m.put(ooh(),1.0,0.05)
+    m.put(crackle(1.0),5.8,0.06);m.put(pop(900),6.2,0.05);m.put(bruhnote(),7.0,0.07)
+    m.put(dundun(),7.75,0.1);m.put(roar(1.45),7.7,0.12)
+    m.put(slide(1200,300,2.0),9.4,0.05);m.put(roar(1.2),9.2,0.08)
+    m.put(thud(),11.6,0.4);m.put(vineboom(),11.62,0.2)
+    m.put(recordscratch(),12.2,0.09);m.put(shimmer(0.9),13.1,0.06);m.put(chime(),13.2,0.05);m.put(boing(),14.3,0.05);m.put(ooh(),14.4,0.05)
+    m.put(shimmer(0.7),16.1,0.04)
+    m.save('w_star/sfx.wav')
