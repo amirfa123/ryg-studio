@@ -155,7 +155,7 @@ Posts still alternate between ~250–290 and ~0–7 views (best: slip ice 281, s
 Format: question — category (#topic) — science hook.
 
 ### Pop culture / trending
-1. **Could anyone actually lift Thor's hammer?** — pop culture (#avengers, Doomsday Dec 18 + Fortnite Mjolnir)
+1. ✅ 2026-12-14 **Could anyone actually lift Thor's hammer?** — pop culture (#avengers, Doomsday Dec 18 + Fortnite Mjolnir)
    - Fans quote "the weight of a dying star". A teaspoon of neutron star is billions of tonnes, so Earth's ground would fail before your arms did.
    - The real-world twist: the heaviest weight ever deadlifted is ~500 kg. Verify the record.
    - Original hammer only, no Marvel design.
@@ -197,7 +197,7 @@ Format: question — category (#topic) — science hook.
     - Keep it light.
 
 ### Useful scenarios (finals, winter break, holidays)
-13. **What should you do if you accidentally send a text to the wrong person?** — useful scenario / comedy (#texting)
+13. ✅ 2026-12-14 **What should you do if you accidentally send a text to the wrong person?** — useful scenario / comedy (#texting)
     - Wrong first: panic, a 12-message spiral, throwing the phone.
     - Right: unsend within the window (iMessage allows 2 min, WhatsApp "delete for everyone"), send one short honest follow-up, and don't over-explain. Verify current unsend windows.
 14. **What should you do if you get stuck in an elevator?** — useful scenario (#elevator)
@@ -212,7 +212,7 @@ Format: question — category (#topic) — science hook.
     - Pick a meet-up spot before you go. Text, don't call (networks jam). Go to the spot or a staff/info booth. Don't wander the crowd.
 
 ### Body / everyday
-18. **Why do your cheeks turn red in the cold?** — body/everyday (#winter)
+18. ✅ 2026-12-14 **Why do your cheeks turn red in the cold?** — body/everyday (#winter)
     - Blood vessels clamp down in the cold, then open in bursts to keep skin from freezing (cold-induced vasodilation). Different from numb fingers and frostbite, which were about the clamping.
 19. **Why do you get sick more in winter?** — body/everyday (#winter)
     - It's not the cold itself: more indoor crowding, dry air that helps flu particles linger and dries your nose's defenses, and less sunlight/vitamin D. Verify.
