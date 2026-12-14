@@ -1,0 +1,55 @@
+import sys;sys.path.insert(0,'.')
+from sfxlib import *
+# Dec 14 10 AM run: elevator / dunes / nosleep
+def thud():x=tt(0.4);return (lp(nz(0.4),6)*1.2+np.sin(2*np.pi*70*x))*env(0.4,0.001,14)
+def tap():x=tt(0.08);return lp(nz(0.08),20)*env(0.08,0.0005,60)
+def rumble(d=1.2):x=tt(d);return lp(nz(d),8)*np.minimum(1,x/0.1)*np.minimum(1,(d-x)/0.3)*1.4
+def tick():x=tt(0.05);return np.sin(2*np.pi*2400*x)*env(0.05,0.0005,80)
+def buzz():x=tt(0.25);return np.sign(np.sin(2*np.pi*180*x))*0.3*env(0.25,0.005,10)
+def bell(d=1.0):x=tt(d);return (np.sign(np.sin(2*np.pi*900*x))*0.25+np.sin(2*np.pi*1350*x)*0.3)*(0.6+0.4*np.sign(np.sin(2*np.pi*18*x)))*np.minimum(1,(d-x)/0.1)
+def clunk():a=thud()*0.8;b=lp(nz(0.2),3)*env(0.2,0.001,20)*0.6;a[:len(b)]+=b;return a
+def slidedoor(d=0.7):x=tt(d);return lp(nz(d),4)*0.6*np.minimum(1,x/0.1)*np.minimum(1,(d-x)/0.2)+np.sin(2*np.pi*(120+60*x)*x)*0.15
+def hum(d,f=100):x=tt(d);return (np.sin(2*np.pi*f*x)+0.5*np.sin(2*np.pi*2*f*x)+0.25*np.sin(2*np.pi*3*f*x))*np.minimum(1,x/0.3)*np.minimum(1,(d-x)/0.3)*(1+0.15*np.sin(2*np.pi*4*x))
+def sand(d):x=tt(d);return lp(nz(d),2)*0.8*np.minimum(1,x/0.2)*np.minimum(1,(d-x)/0.3)
+def button():a=bloop(1.4)*0.6;b=tap();a[:len(b)]+=b;return a
+w=sys.argv[1]
+if w=='elevator':
+    T=18.45;m=Mix(T,1501)
+    for c in [2.82,4.04,6.02,8.76,10.36,12.88,16.91]:m.put(whoosh(0.45),c-0.08,0.28)
+    m.put(clunk(),0.55,0.35);m.put(rumble(0.8),0.6,0.12);m.put(buzz(),1.2,0.05);m.put(buzz(),2.0,0.05);m.put(dundun(),0.75,0.08)
+    for k in np.arange(3.0,4.0,0.14):m.put(lp(nz(0.1),10)*env(0.1,0.002,30),k,0.08)
+    m.put(stretch(0.9),3.0,0.06);m.put(pop(800),2.95,0.06);m.put(recordscratch(),3.55,0.07)
+    m.put(slidewhistle(True,0.4),4.2,0.05);m.put(boing(),4.55,0.05);m.put(boing(),5.0,0.04);m.put(bonk(),5.1,0.08);m.put(pop(700),4.15,0.06)
+    m.put(pop(750),6.1,0.06);m.put(button(),7.0,0.12);m.put(bell(1.6),7.2,0.05);m.put(ding(1318,0.5),8.0,0.04)
+    m.put(pop(650),8.85,0.06);m.put(wind(1.6),9.0,0.04);m.put(shimmer(0.7),10.4,0.05);m.put(ding(1046,0.5),11.0,0.04);m.put(thud(),11.9,0.08);m.put(ooh(),11.3,0.04)
+    m.put(pop(800),12.95,0.06);m.put(tick(),13.6,0.04);m.put(tick(),14.1,0.04);m.put(tick(),14.6,0.04);m.put(bloop(),14.6,0.05);m.put(buzz(),15.0,0.04)
+    m.put(slidedoor(0.7),15.6,0.15);m.put(ding(1568,0.6),15.55,0.06);m.put(airhorn(),15.75,0.05);m.put(ooh(),15.9,0.05)
+    m.put(clunk(),17.2,0.12)
+    m.save('w_elevator/sfx.wav')
+if w=='dunes':
+    T=18.15;m=Mix(T,1502)
+    for c in [3.68,6.48,9.08,11.52,14.28,16.44]:m.put(whoosh(0.45),c-0.08,0.28)
+    m.put(wind(3.5),0.0,0.05);m.put(hum(2.6,105),0.8,0.02);m.put(pop(800),0.25,0.05)
+    m.put(sand(2.6),4.0,0.07);m.put(slidewhistle(False,0.8),4.3,0.05);m.put(pop(700),3.8,0.06);m.put(boing(),6.2,0.04)
+    m.put(pop(650),6.55,0.06);m.put(sand(2.2),6.7,0.05);m.put(ding(1046,0.5),8.3,0.04)
+    m.put(vineboom(),9.1,0.16);m.put(hum(2.2,100),9.3,0.02);m.put(ooh(),9.5,0.04)
+    m.put(hum(2.7,100),11.55,0.04);m.put(rumble(2.4),11.6,0.06)
+    for k in np.arange(11.9,13.0,0.08):m.put(tick(),k,0.02)
+    m.put(airhorn(),13.0,0.04);m.put(ding(1318,0.5),13.1,0.04)
+    m.put(hum(2.0,95),14.3,0.025);m.put(wind(2.2),14.3,0.05);m.put(boing(),15.3,0.04);m.put(dundun(),14.5,0.07)
+    m.put(wind(1.7),16.44,0.05)
+    m.save('w_dunes/sfx.wav')
+if w=='nosleep':
+    T=17.0;m=Mix(T,1503)
+    for c in [2.96,6.32,8.64,10.32,12.44,15.28]:m.put(whoosh(0.45),c-0.08,0.28)
+    m.put(airhorn(),0.3,0.05);m.put(pop(800),1.2,0.06);m.put(bonk(),1.3,0.06);m.put(tick(),0.9,0.04);m.put(tick(),1.9,0.04)
+    for k in np.arange(3.1,6.1,0.11):m.put(tap(),k,0.04)
+    m.put(chaching(),5.4,0.06);m.put(ding(1568,0.4),4.8,0.04);m.put(bloop(1.2),3.5,0.04);m.put(bloop(0.9),4.2,0.04)
+    m.put(pop(700),6.4,0.06)
+    for i in range(5):m.put(pop(600+i*120),6.6+i*0.35,0.04)
+    m.put(shimmer(0.8),8.0,0.05);m.put(slidewhistle(True,0.5),8.7,0.05);m.put(boing(),9.1,0.04);m.put(thud(),9.4,0.08);m.put(bonk(),9.7,0.05)
+    for k in np.arange(10.4,11.9,0.13):m.put(lp(nz(0.05),8)*env(0.05,0.001,40),k,0.07)
+    m.put(dundun(),10.5,0.07);m.put(sadtrombone(),11.6,0.05)
+    m.put(shimmer(1.2),12.5,0.06);m.put(stretch(1.2),12.6,0.05);m.put(recordscratch(),13.8,0.07);m.put(vineboom(),13.95,0.14);m.put(bruhnote(),14.6,0.05)
+    m.put(airhorn(),15.5,0.03)
+    m.save('w_nosleep/sfx.wav')

@@ -159,7 +159,7 @@ Format: question — category (#topic) — science hook.
    - Fans quote "the weight of a dying star". A teaspoon of neutron star is billions of tonnes, so Earth's ground would fail before your arms did.
    - The real-world twist: the heaviest weight ever deadlifted is ~500 kg. Verify the record.
    - Original hammer only, no Marvel design.
-2. **Why do some sand dunes "sing", like the desert in Dune?** — pop culture / wildcard (#dune, Dec 18)
+2. ✅ 2026-12-14 **Why do some sand dunes "sing", like the desert in Dune?** — pop culture / wildcard (#dune, Dec 18)
    - Avalanching dry sand grains sync up and boom at ~70–105 Hz, loud enough to hear from far away (Mojave, Sahara). Verify.
    - Original desert.
 3. **Could a real person stretch like Luffy from One Piece?** — pop culture + body (#onepiece, Jump Festa Dec 19–20)
@@ -192,7 +192,7 @@ Format: question — category (#topic) — science hook.
 11. **How much would it cost to give everyone on Earth one Christmas present?** — crazy what-if, everyone family + holiday (#christmas)
     - 8.2B × a $10 gift = $82B, about one big tech company's quarterly profit. At ~0.5 m² of paper per gift, the wrapping alone is ~4,100 km², roughly the size of Rhode Island (verify).
     - It's about the gift and the people, not delivery speed (we already did Santa and presents speed).
-12. **What would happen if you never had to sleep again?** — crazy what-if (#sleep, finals)
+12. ✅ 2026-12-14 **What would happen if you never had to sleep again?** — crazy what-if (#sleep, finals)
     - Distinct from the sleep long-form: this is a fantasy "super-power", not deprivation. Extra ~2,900 hours a year, but memory consolidation, growth hormone and glymphatic cleaning happen in sleep, so the power would wreck you.
     - Keep it light.
 
@@ -200,7 +200,7 @@ Format: question — category (#topic) — science hook.
 13. ✅ 2026-12-14 **What should you do if you accidentally send a text to the wrong person?** — useful scenario / comedy (#texting)
     - Wrong first: panic, a 12-message spiral, throwing the phone.
     - Right: unsend within the window (iMessage allows 2 min, WhatsApp "delete for everyone"), send one short honest follow-up, and don't over-explain. Verify current unsend windows.
-14. **What should you do if you get stuck in an elevator?** — useful scenario (#elevator)
+14. ✅ 2026-12-14 **What should you do if you get stuck in an elevator?** — useful scenario (#elevator)
     - Press the alarm/call button and call 911 if no answer. Never pry the doors or climb out. Elevators have multiple cables and safety brakes. Stay calm; air is not running out.
     - Fact-check with elevator safety orgs.
 15. **What should you do if you think you have food poisoning?** — useful scenario (#holidays)
