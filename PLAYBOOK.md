@@ -120,8 +120,8 @@ Work in `w_<slug>/` at repo root (gitignored; the template's `../` imports need 
    - **Instagram + Facebook** (one post): providers instagram (type REEL, isAiGenerated false) + facebook (type REEL, title = the question). Text: `<Question> #trending #funfact #viral #reels #<topic>`
    - **TikTok** (regular shorts only): provider tiktok (isAigc false, PUBLIC_TO_EVERYONE, title = the question). Text: `<Question> #trending #funfact #viral #fyp #<topic>`
    - **YouTube**: provider youtube (type short, madeForKids false, category SCIENCE_TECHNOLOGY, isAiGeneratedContent false, tags = topic words).
-     - **Title (shown on Shorts — HARD LIMIT 100 characters, count it!):** `<Question> #shorts #<topic>` then add `#funfact`, `#viral`, `#trending` in that order only while the total stays ≤ 100 characters. E.g. `What would happen if you jumped out of a moving car like in GTA? #shorts #gta6 #funfact #viral` (95). If the question alone is long, keep at least `#shorts #<topic>`; shorten the question wording if needed — never exceed 100.
-     - **Description (text):** `<Question>` + one unique, natural sentence teasing the answer (different every video, written like a person, no hype words repeated across videos) + blank line + `#trending #funfact #viral #shorts #<topic>`.
+     - **Title (HARD LIMIT 100 characters) — CHANGED 2026-12-15:** `<Question> #<topic>` — the question plus ONE specific topic hashtag (optionally `#shorts`). **No more #funfact #viral #trending on YouTube** — the same generic hashtag stack on every upload looks mass-produced and does nothing for reach.
+     - **Description (text):** `<Question>` + 1–2 unique, natural sentences with a real fact from the video (written like a person, different every time) + blank line + `#<topic>` and at most one other specific tag. No generic hashtag block.
    - `<Question>` = the exact question with a capital first letter and a question mark, e.g. `What would happen if you fell into a black hole?` No emojis.
    - `#<topic>` = ONE hashtag for the subject, lowercase, no spaces (black hole → `#blackhole`, bees → `#bee`, Earth → `#earth`).
    - Long-form uses the same pattern without the platform tag (YouTube type video; Facebook type POST).
@@ -132,11 +132,21 @@ Owner's decision: do NOT apply AI-content labels anywhere. Always send isAiGener
 
 ## YouTube: only the BEST 3 shorts per day (trust-building phase)
 TikTok, Instagram and Facebook get all 6 regular shorts. **YouTube gets only 3 per day** (long-form is separate and doesn't count).
-- **~1 AM run:** schedule IG+FB and TikTok for all 3 videos as usual. Pick the **single best** of its 3 for YouTube and schedule it at ~11:00 (jittered).
+- **~1 AM run:** schedule IG+FB and TikTok for all 3 videos as usual. Pick the **single best** of its 3 for YouTube and schedule it at ~11:00 (jittered). **On days with no YouTube series edition (Day N % 3 != 0, Day N = days since 2026-11-19 + 1), also put its SECOND-best on YouTube at ~12:30.**
 - **~10 AM run:** schedule IG+FB and TikTok for its 3. Then pick the **best 1** from: its own 3 + the morning run's 2 videos that did NOT go to YouTube (their files are in ryg-videos/shorts/ dated today; topics.md says which went to YouTube). Schedule it on YouTube at ~19:00 (jittered). (The daily follower-line series video is YouTube's third short of the day at ~12:30.)
 - **"Best" =** (1) early performance: for morning videos already live on TikTok/Instagram, check Metricool analytics (views, likes, shares, watch time) and favor the strongest; (2) animation quality from your stills check (cleanest, most visually impressive, no awkward shots); (3) strongest hook / most trending topic (GTA 6 during the spotlight).
 - Before scheduling, count today's YouTube shorts in getScheduledPosts + already published; never exceed 3 per day.
 - Log in topics.md which videos went to YouTube (mark `[YT]`).
+
+## 🚨 YOUTUBE GROWTH RESET (2026-12-15 — owner: "videos at a standstill, do what you need")
+Data (Metricool, Nov 18 – Dec 14): subs went 1,250 → 1,720 in the first 10 days, then only ~+150 in 2 weeks; daily views fell from 10–30k to 2–4k. Every regular short now stops at ~1,000–1,700 views (YouTube's first test batch) because **average view duration is only 7–10 s** — viewers swipe away, so YouTube doesn't push further. The follower-line series gets **near-zero views every other day** (Day 14: 21, Day 15: 11, Day 18: 9, Day 20: 58, Day 22: 99, Day 23: 1) — the same template uploaded daily is being treated as repetitive. Long-forms get ~10 views each. What broke out: "everyone on Earth" (jump 18.6k, ocean 4k), dangerous animals (snake jaw 10k, alligator bite 7k), Moon crash 8.2k, Avengers half vanish 4.3k.
+Rules from now on:
+1. **Retention first (shorts):** target **15–22 s total** (script ~30–40 words). The FIRST FRAME must already show the most striking visual of the video (the payoff image / the danger / the giant crowd) with the question on screen — no slow intro, no logo beat. Cut every word that isn't needed. Each 2–3 s brings a new visual. End on the strongest image and loop cleanly.
+2. **Topic priority for YouTube picks:** (a) "everyone on Earth at once" — max 2 per week so it stays fresh; (b) dangerous animals / survival vs. nature; (c) huge space/Earth disasters (Moon, Sun, gravity); (d) big-fanbase pop culture (Avengers, anime, GTA, Fortnite) as human-scale science. Useful scenarios still go to IG/FB/TikTok daily, but only go to YouTube when they're the most dramatic of the day.
+3. **Follower-line series on YouTube: only every 3rd day** (Day N where N % 3 == 0), and each YouTube edition must look clearly different from the last one (new location/setting for the line, new comparison object, new camera move, different first frame). On other days the 12:30 YouTube slot goes to the morning run's SECOND-best short (so YouTube still gets 3 shorts/day). Instagram/Facebook keep the daily series.
+4. **No generic hashtag stacks on YouTube** (see Publishing). Vary the ending line too — "Which makes you wonder…" may be used at most twice a day; otherwise end on a punchy last fact that loops into the opening question.
+5. **Long-form: once a week only** (Saturday, 18:00) and only search-friendly topics people actually type into YouTube (e.g. "what if the Moon disappeared", "how long can you survive without water"). Title = the searched phrase. The weekly trend-research run checks whether long-form views improve; if a long-form gets < 100 views in its first week again, recommend pausing long-form entirely.
+6. Never misstate facts, never reupload the same video twice, never fake engagement (no bought views/subs, no comment bots, no sub-for-sub) — those get channels terminated.
 
 ## Avoid looking automated (YouTube is the #1 platform)
 YouTube demonetizes "generic or repetitive" mass-produced channels. Keep every upload clearly distinct:
@@ -147,7 +157,7 @@ YouTube demonetizes "generic or repetitive" mass-produced channels. Keep every u
 - Facts must be genuinely researched; the narration should add real insight, not filler.
 
 ## Daily slots (America/New_York)
-Shorts: **8:00, 11:00, 14:00, 17:00, 20:00, 22:00**. Long-form (every other day): **18:00** on YouTube (type video) + Facebook (type POST/REEL as appropriate).
+Shorts: **8:00, 11:00, 14:00, 17:00, 20:00, 22:00**. Long-form (**weekly, Saturdays** — changed 2026-12-15): **18:00** on YouTube (type video) + Facebook (type POST/REEL as appropriate).
 
 ## Long-form (~4–5 min, 16:9) — REWORKED 2026-11-28 (owner: "too much dead space — make it flashier, more clicky, more animation")
 - **Topic choice:** pick the idea most likely to resonate — check Metricool analytics for which shorts got the most views/engagement and go deeper on that theme (or the strongest idea in trends.md / ideas.md).
