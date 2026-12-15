@@ -162,7 +162,7 @@ Format: question — category (#topic) — science hook.
 2. ✅ 2026-12-14 **Why do some sand dunes "sing", like the desert in Dune?** — pop culture / wildcard (#dune, Dec 18)
    - Avalanching dry sand grains sync up and boom at ~70–105 Hz, loud enough to hear from far away (Mojave, Sahara). Verify.
    - Original desert.
-3. **Could a real person stretch like Luffy from One Piece?** — pop culture + body (#onepiece, Jump Festa Dec 19–20)
+3. ✅ 2026-12-15 **Could a real person stretch like Luffy from One Piece?** — pop culture + body (#onepiece, Jump Festa Dec 19–20)
    - Skin can stretch only ~30–40% or so before tearing (collagen/elastin); world-record skin stretchers are rare medical cases. Verify.
    - Show a rubber-band arm vs real arm side by side. No Luffy look.
 4. **Could a sword really slice a giant boulder, like in Demon Slayer?** — pop culture / what-if (#demonslayer, Jump Festa)
@@ -175,7 +175,7 @@ Format: question — category (#topic) — science hook.
 6. **What would happen if you woke up 7 feet 4 inches tall, like Wembanyama?** — pop culture / body (#nba, NBA Cup final)
    - Doorways are ~6'8"; standard beds are ~6'3"; airplane seats; your heart works harder; you'd need custom shoes (size ~20).
    - Funny human-scale problems. Verify the numbers. Unnamed player, plain jersey.
-7. **Is there a real insect as scary as the Hunger Games tracker jackers?** — pop culture + animals (#hungergames, "Panem forever" trend)
+7. ✅ 2026-12-15 **Is there a real insect as scary as the Hunger Games tracker jackers?** — pop culture + animals (#hungergames, "Panem forever" trend)
    - The Asian giant hornet: ~5 cm long, a ~6 mm stinger, venom that dissolves tissue. A few dozen can wipe out a hive of 30,000 honeybees in hours. Verify.
    - The useful twist: what to do if stung (walk away calmly; get help for many stings or swelling).
 8. **Why does GTA 6 look so real your brain gets fooled?** — pop culture + body (#gta6, Game of the Year)
@@ -206,7 +206,7 @@ Format: question — category (#topic) — science hook.
 15. **What should you do if you think you have food poisoning?** — useful scenario (#holidays)
     - Small sips of water or oral rehydration, rest, bland food later.
     - Get help for blood, high fever, signs of dehydration, or symptoms lasting more than ~3 days (CDC). Verify.
-16. **What should you do if you hit your head hard playing sports?** — useful scenario (#concussion)
+16. ✅ 2026-12-15 **What should you do if you hit your head hard playing sports?** — useful scenario (#concussion)
     - "When in doubt, sit it out." Signs: headache, confusion, nausea, light sensitivity. Tell a coach or parent. Get checked. No screens or sports until cleared (CDC HEADS UP).
 17. **What should you do if you get separated from your friends at a big concert or game?** — useful scenario (#concert)
     - Pick a meet-up spot before you go. Text, don't call (networks jam). Go to the spot or a staff/info booth. Don't wander the crowd.
