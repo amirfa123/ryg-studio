@@ -186,7 +186,7 @@ Format: question — category (#topic) — science hook.
    - Human grip averages ~40 kg; a gorilla's is estimated at several hundred kg (verify; estimates vary a lot). You could crush a coconut and break your phone every morning.
 
 ### Crazy "what would happen if…" (human-scale, funny)
-10. **What would happen if everyone on Earth sneezed at the same time?** — crazy what-if, everyone family (#sneeze)
+10. ✅ 2026-12-15 **What would happen if everyone on Earth sneezed at the same time?** — crazy what-if, everyone family (#sneeze)
     - A sneeze shoots droplets up to ~8 m at ~50 km/h (verify; numbers vary widely). 8.2 billion sneezes ≈ a planet-wide mist, but the air barely moves.
     - Comedy: "bless you" would take a day to say to everyone.
 11. **How much would it cost to give everyone on Earth one Christmas present?** — crazy what-if, everyone family + holiday (#christmas)
@@ -208,13 +208,13 @@ Format: question — category (#topic) — science hook.
     - Get help for blood, high fever, signs of dehydration, or symptoms lasting more than ~3 days (CDC). Verify.
 16. ✅ 2026-12-15 **What should you do if you hit your head hard playing sports?** — useful scenario (#concussion)
     - "When in doubt, sit it out." Signs: headache, confusion, nausea, light sensitivity. Tell a coach or parent. Get checked. No screens or sports until cleared (CDC HEADS UP).
-17. **What should you do if you get separated from your friends at a big concert or game?** — useful scenario (#concert)
+17. ✅ 2026-12-15 **What should you do if you get separated from your friends at a big concert or game?** — useful scenario (#concert)
     - Pick a meet-up spot before you go. Text, don't call (networks jam). Go to the spot or a staff/info booth. Don't wander the crowd.
 
 ### Body / everyday
 18. ✅ 2026-12-14 **Why do your cheeks turn red in the cold?** — body/everyday (#winter)
     - Blood vessels clamp down in the cold, then open in bursts to keep skin from freezing (cold-induced vasodilation). Different from numb fingers and frostbite, which were about the clamping.
-19. **Why do you get sick more in winter?** — body/everyday (#winter)
+19. ✅ 2026-12-15 **Why do you get sick more in winter?** — body/everyday (#winter)
     - It's not the cold itself: more indoor crowding, dry air that helps flu particles linger and dries your nose's defenses, and less sunlight/vitamin D. Verify.
 
 ### Wildcard
