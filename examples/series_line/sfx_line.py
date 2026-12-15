@@ -6,7 +6,7 @@ W=[w for w in json.load(open(f'{d}/words_raw.json'))['words'] if w.get('type','w
 wd=[re.sub(r"[^a-z']","",w['text'].lower()) for w in W]
 st=lambda w:W[wd.index(w)]['start']
 there,which,thats,andd,hit=st('there'),st('which'),st("that's"),st('and'),st('hit')
-num=W[wd.index('are')+1]['start'];io=wd.index('only');ia=wd.index('around',io);s6=W[min(ia+1,len(W)-1)]['start'];cta=st('comment') if 'comment' in wd else hit;cmpw=W[wd.index('and')-1]['start'];pctw=W[wd.index('only')+1]['start']
+num=W[wd.index('are')+1]['start'];io=wd.index('only');ia=wd.index('around',io);s6=W[min(ia+1,len(W)-1)]['start'];cta=st('be') if 'be' in wd else (st('comment') if 'comment' in wd else hit);cmpw=W[wd.index('and')-1]['start'];pctw=W[wd.index('only')+1]['start']
 def tick():x=tt(0.05);return np.sin(2*np.pi*2000*x)*env(0.05,0.0005,120)*0.6
 m=Mix(TT,7)
 m.put(shimmer(),0.05,0.35);m.put(pop(600),0.1,0.3);m.put(ooh(),1.6,0.2)

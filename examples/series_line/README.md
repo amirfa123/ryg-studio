@@ -135,3 +135,10 @@ Narration cue words the body/SFX look for: "There are <N>", "which", "That's", "
 ## Day 20 (2026-12-08)
 - New comparison: `strait` (a strait seen from above, measured along its LENGTH: sea at top → sea at bottom, land on both sides, little ferry; `chT`/`chB` sea labels (default BLACK SEA / SEA OF MARMARA), `chL`/`chR` land labels (default EUROPE / ASIA); cmpFrac = line / strait length, up to 1.2 runs past the end). Used for the Bosphorus ×1.03 with `popX:800,popY:520`. (`channel` = crossing a strait's WIDTH.)
 - `trench` as Puerto Rico Trench ×1.545 and `skyscraper` as Burj Khalifa ×1.002 render fine.
+
+## Day 27 (2026-12-15) — YouTube edition only every 3rd day, must look different each time
+- New cfg options: `scene:'snow'` (snowfield, snowy pines, icy path, falling snow overlay), `side:-1` (mirrors the S2/S3/S6 camera moves to the other side of the line), `cam0:{p,l}` (opening = loop frame) and `cam1:{p,l}` (where the S1 push ends). Defaults are unchanged for IG/FB. YT Day 27 used `cam0:{p:[-3.6,1.75,7.4],l:[0.55,1.0,-1.2]}`, `cam1:{p:[-2.9,1.55,6.2],l:[0.5,1.0,-1.4]}`.
+- New comparison: `ships` (simple original 4-funnel ocean liner, side view, stacked one per row; dots snake along the rows; extra partial ship drawn faded; cmpFrac = line / 269 m for Titanic). Use `popX:820,popY:1235`.
+- New `cfg.leadTag` replaces "FRONT OF THE LINE" on the leader's pill (IG: '🏆 FIRST TO COMMENT'; fallback leaders: 'LINE LEADER').
+- CTA cue is now the word "be" ("Be the first to comment…"), falling back to "comment"/"hit" (body.js + sfx_line.py), because "was first to comment" now appears earlier in the script.
+- Next YT editions: pick yet another setting (e.g. desert, night city, beach) + new comparison + new camera side/move; never reuse the previous YT edition's look.
