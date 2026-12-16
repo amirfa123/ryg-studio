@@ -1,0 +1,7 @@
+# Dec 16 shorts — 1 AM run
+Bodies use w_lib.js + c16.js (= c15b helpers): `cat c16.js x.js > ../../w_x/body.js`; then `./w_sheet3.sh w_x "t1,..."`. Side check: `node cap.js "w_x/video.html#side" stills ...`. SFX: w_sfx_1216.py (hippo / sword / food). Words: w_words_1216.py (word timings now come straight from creative_get_flow_run_status `words`, no transcription call needed).
+Lesson: 9:16 + fov 34–38 is only ~3.5 m wide at 10 m — for two subjects side by side put the camera 13–16 m away or use a 3/4 angle; check every scene still.
+
+1. **What should you do if you get food poisoning?** (#foodpoisoning) — 07:54. Night kitchen KT (tiles, fridge, takeout box with stink lines), chug-a-bottle fail (BOT prop oriented at mouthW), couch sips (CUP), rest + toast at counter, red warning stage with CDC list + thermometer on head, CLINIC facade (white plus on blue, no Red Cross emblem). Outfit: plain.
+2. **Could you outrun a hippo?** (#hippo) — 11:07 + YouTube 10:56 [YT]. Original makeHippo() (jaw open, gallop legs). Scrolling savanna SV, weigh stage WS (3,000 kg display), track TK with grandstand + speedometers, river RV (raft, ripples, rising hippo), golden-rule bank shot. Outfit: khaki snapback.
+3. **Could a sword really slice a boulder, like in Demon Slayer?** (#demonslayer) — 13:52 + YouTube 12:34 [YT]. Plain original sword held by two-hand IK (holdSword), granite canvas texture, misty mountain clearing MT, crystal magnifier, Mohs bars, chipped edge, quarry QY with wire saw + moving beads. Outfit: bandana → hardhat.

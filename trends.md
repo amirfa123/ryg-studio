@@ -165,7 +165,7 @@ Format: question — category (#topic) — science hook.
 3. ✅ 2026-12-15 **Could a real person stretch like Luffy from One Piece?** — pop culture + body (#onepiece, Jump Festa Dec 19–20)
    - Skin can stretch only ~30–40% or so before tearing (collagen/elastin); world-record skin stretchers are rare medical cases. Verify.
    - Show a rubber-band arm vs real arm side by side. No Luffy look.
-4. **Could a sword really slice a giant boulder, like in Demon Slayer?** — pop culture / what-if (#demonslayer, Jump Festa)
+4. ✅ 2026-12-16 **Could a sword really slice a giant boulder, like in Demon Slayer?** — pop culture / what-if (#demonslayer, Jump Festa)
    - Granite is far harder than steel to cut: real stone is cut with diamond saws or water jets at ~60,000 psi, not blades. Verify.
    - Original sword, no character.
 5. **What are the odds of winning 22 Fortnite games in a row?** — pop culture / math (#fortnite, Infinite Mjolnir unlock)
@@ -203,7 +203,7 @@ Format: question — category (#topic) — science hook.
 14. ✅ 2026-12-14 **What should you do if you get stuck in an elevator?** — useful scenario (#elevator)
     - Press the alarm/call button and call 911 if no answer. Never pry the doors or climb out. Elevators have multiple cables and safety brakes. Stay calm; air is not running out.
     - Fact-check with elevator safety orgs.
-15. **What should you do if you think you have food poisoning?** — useful scenario (#holidays)
+15. ✅ 2026-12-16 **What should you do if you think you have food poisoning?** — useful scenario (#holidays)
     - Small sips of water or oral rehydration, rest, bland food later.
     - Get help for blood, high fever, signs of dehydration, or symptoms lasting more than ~3 days (CDC). Verify.
 16. ✅ 2026-12-15 **What should you do if you hit your head hard playing sports?** — useful scenario (#concussion)
