@@ -172,7 +172,7 @@ Format: question — category (#topic) — science hook.
    - At a 1-in-100 win rate, 22 in a row is (1/100)²² = 1 in 10⁴⁴, more than all the grains of sand on Earth (~10¹⁸–10²⁰) many times over.
    - Even a pro at 1-in-5 needs ~1 in 2.4 quadrillion.
    - Original island stand-in.
-6. **What would happen if you woke up 7 feet 4 inches tall, like Wembanyama?** — pop culture / body (#nba, NBA Cup final)
+6. ✅ 2026-12-16 **What would happen if you woke up 7 feet 4 inches tall, like Wembanyama?** — pop culture / body (#nba, NBA Cup final)
    - Doorways are ~6'8"; standard beds are ~6'3"; airplane seats; your heart works harder; you'd need custom shoes (size ~20).
    - Funny human-scale problems. Verify the numbers. Unnamed player, plain jersey.
 7. ✅ 2026-12-15 **Is there a real insect as scary as the Hunger Games tracker jackers?** — pop culture + animals (#hungergames, "Panem forever" trend)
